@@ -12,4 +12,6 @@ Then open `http://127.0.0.1:4173`.
 
 ## GitHub Pages
 
-This is a buildless static site. Push the repository to GitHub and enable Pages from the `main` branch root.
+Live site: https://oceanembodiedai.github.io/
+
+This is a buildless static site deployed from the `main` branch root.
