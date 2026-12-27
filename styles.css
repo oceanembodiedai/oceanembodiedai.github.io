@@ -36,7 +36,7 @@
 #embodiment .body-image,#perception .body-image{width:100%}
 
 .outlook-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 0}
-.outlook-card{padding:20px;border:1px solid #dfe4eb;border-radius:24px;background:linear-gradient(180deg,#fff 0%,#f3f6fa 100%);box-shadow:0 8px 20px rgba(15,23,42,.04)}
+.outlook-card{padding:20px;border:2px solid #d8e0ea;border-radius:24px;background:linear-gradient(180deg,#fff 0%,#eef2f7 100%);box-shadow:0 10px 24px rgba(15,23,42,.08)}
 .outlook-card h3{margin:0 0 12px;color:#1e3a8a;font-family:var(--sans);font-size:clamp(17px,1.5vw,22px);font-weight:850;line-height:1.2;letter-spacing:-.02em}
 .outlook-card p{margin:0;color:#667085;font-size:15px;line-height:1.6}
 @media(max-width:900px){.outlook-cards{grid-template-columns:1fr}}
