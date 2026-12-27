@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#eef7f6" />
+  <meta name="description" content="Ocean Embodied AI is an open research platform for agents that sense, reason and act in the ocean." />
+  <title>Ocean Embodied AI — Intelligence that moves with the ocean</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav-wrap">
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Ocean Embodied AI</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#field">Fieldwork</a><a href="#platform">Platform</a><a href="#research">Research</a><a href="#datasets">Datasets</a><a href="#team">Team</a>
+        <a class="github" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.32-3.79-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.1 1.16A10.8 10.8 0 0 1 12 7.2c.96 0 1.92.13 2.82.38 2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.27-5.15 5.55.4.34.76 1.02.76 2.06v3.05c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="grid-bg" aria-hidden="true"></div><div class="orbit o1" aria-hidden="true"></div><div class="orbit o2" aria-hidden="true"></div>
+      <div class="wall" aria-hidden="true">
+        <div class="col"><div class="tile sonar"><b>SONAR / LIVE</b><span class="ring r1"></span><span class="ring r2"></span><span class="ping"></span></div><div class="tile kelp"><b>BIOME / SENSING</b><span class="stem s1"></span><span class="stem s2"></span><span class="stem s3"></span></div></div>
+        <div class="col shift"><div class="tile bathy"><b>BATHYMETRY / 1:1</b><span></span><span></span><span></span></div><div class="tile diver"><b>DEPTH / 280 M</b><span class="diver-dot"></span><span class="diver-body"></span></div></div>
+        <div class="col up"><div class="tile route"><b>ROUTE / AUTONOMOUS</b><span class="route-line"></span><i></i><i></i></div><div class="tile current"><b>CURRENT / 04</b><span class="wave"></span><span class="wave w2"></span></div></div>
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="hero-content page">
+        <div class="eyebrow"><span class="dot"></span>OPEN RESEARCH PLATFORM <span class="chip">OCEAN / EMBODIMENT</span></div>
+        <h1 id="hero-title">Intelligence that <em>moves</em> with the ocean.</h1>
+        <p class="lead">An open workspace for agents that sense, reason, and act in the world’s most dynamic environment.</p>
+        <div class="actions"><a class="button primary" href="#field">Explore the field <span>↗</span></a><a class="button secondary" href="#platform">View the platform</a><a class="button secondary" href="#research">Read the research</a></div>
+        <div class="metrics"><div><strong>18</strong><span>field environments</span></div><div><strong>4.8M</strong><span>sensor moments</span></div><div><strong>27</strong><span>open contributors</span></div></div>
+      </div>
+      <button class="motion" id="motion" type="button" aria-pressed="false">Pause motion</button>
+    </section>
+
+    <section class="section page" id="field" aria-labelledby="field-title">
+      <div class="section-head"><div><div class="eyebrow">FROM SIGNAL TO SITUATION</div><h2 id="field-title">A world of <em>living</em> experiments.</h2></div><p>Replay embodied agents navigating currents, habitats, and uncertain visibility. Every scene is a testable question.</p></div>
+      <div class="filters" role="group" aria-label="Filter field experiments"><button class="active" data-filter="all" aria-pressed="true">All scenes</button><button data-filter="navigation" aria-pressed="false">Navigation</button><button data-filter="manipulation" aria-pressed="false">Manipulation</button><button data-filter="ecology" aria-pressed="false">Ecology</button><button data-filter="inspection" aria-pressed="false">Inspection</button></div>
+      <div class="field-grid">
+        <button class="field-card" data-category="navigation" data-title="Find the thermal plume" data-detail="An AUV follows a changing thermal gradient to locate a hydrothermal vent without a map."><span class="scene thermal"><span></span><i></i></span><b>NAVIGATION / 01</b><strong>Find the thermal plume</strong><small>Gradient following · 280 m</small><mark>+</mark></button>
+        <button class="field-card" data-category="manipulation" data-title="Recover the sample" data-detail="A soft robotic gripper identifies and retrieves a fragile sample while the seafloor shifts beneath it."><span class="scene sample"><span></span><i></i></span><b>MANIPULATION / 02</b><strong>Recover the sample</strong><small>Soft grasping · Low visibility</small><mark>+</mark></button>
+        <button class="field-card" data-category="ecology" data-title="Map a kelp corridor" data-detail="A small fleet builds a shared map of a kelp forest while accounting for current and occlusion."><span class="scene forest"><span></span><i></i><em></em></span><b>ECOLOGY / 03</b><strong>Map a kelp corridor</strong><small>Multi-agent mapping · 12 km</small><mark>+</mark></button>
+        <button class="field-card" data-category="inspection" data-title="Listen for the fault" data-detail="An embodied agent combines hydrophone signals and tactile feedback to identify a fault in a subsea cable."><span class="scene cable"><span></span><i></i></span><b>INSPECTION / 04</b><strong>Listen for the fault</strong><small>Acoustic sensing · Cable route</small><mark>+</mark></button>
+        <button class="field-card" data-category="navigation" data-title="Return through the blue" data-detail="A glider learns a safe return path after its visual landmarks disappear in open water."><span class="scene blue"><span></span><i></i></span><b>NAVIGATION / 05</b><strong>Return through the blue</strong><small>Memory under drift · 6.4 km</small><mark>+</mark></button>
+        <button class="field-card" data-category="ecology" data-title="Count the night reef" data-detail="Low-light perception turns a slow pass over a coral reef into a reproducible ecological survey."><span class="scene reef"><span></span><i></i></span><b>ECOLOGY / 06</b><strong>Count the night reef</strong><small>Low-light vision · 1,240 frames</small><mark>+</mark></button>
+      </div>
+      <p class="note">Each scene is a small, inspectable unit of the Ocean Embodied AI benchmark. <a href="#datasets">Explore the datasets ↗</a></p>
+    </section>
+
+    <section class="platform" id="platform" aria-labelledby="platform-title"><div class="section page"><div class="section-head"><div><div class="eyebrow">A SHARED HARNESS / OPEN-ENDED RESEARCH</div><h2 id="platform-title">Build once. <em>Compose</em> across the ocean.</h2></div><p>Connect perception, memory, policy, and hardware through one observable agent loop.</p></div><div class="architecture"><div class="agent"><small>THE EMBODIED AGENT</small><strong>Observe → Reason → Act</strong><span>One loop across many bodies.</span></div><div class="arrow">sensor streams <b>↓</b> action feedback</div><div class="interface"><div><small>SHARED INTERFACE</small><strong>Ocean Skills API</strong></div><div class="tabs"><button class="active" data-panel="skills">Skills</button><button data-panel="memory">Memory</button><button data-panel="telemetry">Telemetry</button></div></div><div class="panel active" data-content="skills"><b>Skills</b><span>Map the current · sample the water · surface safely</span></div><div class="panel" data-content="memory"><b>Memory</b><span>Keep routes, events, and uncertain observations across dives</span></div><div class="panel" data-content="telemetry"><b>Telemetry</b><span>Stream state, actions, and outcomes into one trace</span></div><div class="services"><div><b>Environments</b><span>Simulation + field replay</span></div><div><b>Vehicles</b><span>ROVs · AUVs · gliders</span></div><div><b>Policies</b><span>Learned + language-guided</span></div><div><b>Toolchain</b><span>Perception · planning · data</span></div></div></div><div class="platform-links"><a href="#research">Browse the research ↗</a><a href="#datasets">Configure a mission ↗</a><a href="#team">Meet the contributors ↗</a></div></div></section>
+
+    <section class="section page" id="research" aria-labelledby="research-title"><div class="section-head"><div><div class="eyebrow">A FRAMEWORK FOR OCEAN EMBODIMENT</div><h2 id="research-title">Three ways to make an <em>agent</em> ocean-ready.</h2></div><p>Our research library follows the full loop from sensing the environment to changing how an agent learns from it.</p></div><div class="roles"><article><small>01 / SENSE</small><h3>Agent as observer</h3><p>Turn noisy images, depth, sound, and chemistry into a situation an agent can reason about.</p><span>Perception · world models <b>↗</b></span></article><article><small>02 / ACT</small><h3>Agent as navigator</h3><p>Translate intent into safe, efficient movement when the map, the light, and the current keep changing.</p><span>Planning · control <b>↗</b></span></article><article><small>03 / LEARN</small><h3>Agent as field scientist</h3><p>Retain what happened, diagnose the miss, and improve the next mission from real interaction.</p><span>Memory · self-evolution <b>↗</b></span></article></div><div class="paper"><div><small>FEATURED PREPRINT · 2026</small><h3>Ocean Embodied AI: A benchmark for agents that perceive, plan, and act below the surface.</h3></div><a href="#team">Read the research note ↗</a></div></section>
+
+    <section class="section page datasets" id="datasets" aria-labelledby="datasets-title"><div class="section-head"><div><div class="eyebrow">LEARN FROM BOTH SIDES OF THE EXPERIMENT</div><h2 id="datasets-title">Interaction becomes <em>evidence</em>.</h2></div><p>We publish the traces that help an agent get better, from the first uncertain observation to the mission debrief.</p></div><div class="data-grid"><article><span class="data-icon">∿</span><h3>Field interaction traces</h3><p>Images, sonar, touch, actions, and outcomes from missions in simulated and real ocean conditions.</p><b>Explore 4.8M sensor moments ↗</b></article><article><span class="data-icon">⌁</span><h3>Mission reasoning traces</h3><p>Readable records of the choices, tools, and feedback loops that turn raw signals into safe behavior.</p><b>Open the trace schema ↗</b></article></div></section>
+    <section class="cta" id="team"><div class="cta-orbit" aria-hidden="true"></div><div class="eyebrow">MAKE YOUR NEXT DIVE REUSABLE</div><h2>Bring your agent.<br /><em>Build with the ocean.</em></h2><a class="button primary" href="mailto:hello@oceanembodied.ai">Start a conversation <span>↗</span></a></section>
+  </main>
+  <footer class="page"><div><a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Ocean Embodied AI</a><p>An open research platform for embodied intelligence in the ocean.</p></div><nav><a href="#platform">Platform</a><a href="#research">Research</a><a href="#datasets">Datasets</a><a href="mailto:hello@oceanembodied.ai">Contact</a></nav><small>© 2026 Ocean Embodied AI contributors · Built for the open ocean.</small></footer>
+  <dialog id="dialog"><div class="dialog-head"><div><small>FIELD NOTE</small><h2 id="dialog-title">Scene detail</h2></div><button id="close" type="button" aria-label="Close">×</button></div><div class="dialog-art"></div><p id="dialog-text"></p><a href="#datasets">Open the data trace ↗</a></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
