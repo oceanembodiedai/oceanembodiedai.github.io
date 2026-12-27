@@ -3,65 +3,130 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#eef7f6" />
-  <meta name="description" content="Ocean Embodied AI is an open research platform for agents that sense, reason and act in the ocean." />
-  <title>Ocean Embodied AI — Intelligence that moves with the ocean</title>
+  <meta name="theme-color" content="#f7f8fb" />
+  <meta name="description" content="From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots." />
+  <title>From Autonomy to Embodied Intelligence — Underwater Robots Survey</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="nav-wrap">
-    <nav class="nav" id="nav" aria-label="Main navigation">
-      <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Ocean Embodied AI</a>
-      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <div class="nav-links" id="nav-links">
-        <a href="#field">Fieldwork</a><a href="#platform">Platform</a><a href="#research">Research</a><a href="#datasets">Datasets</a><a href="#team">Team</a>
-        <a class="github" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.32-3.79-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.1 1.16A10.8 10.8 0 0 1 12 7.2c.96 0 1.92.13 2.82.38 2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.27-5.15 5.55.4.34.76 1.02.76 2.06v3.05c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+  <div class="page" id="top">
+    <header class="hero">
+      <div class="eyebrow">UNDERWATER ROBOTS · EMBODIED AI · SURVEY</div>
+      <h1>From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots</h1>
+      <p class="subtitle">A survey of perception, world models, planning, control, and learning for robots that must reason and act below the surface.</p>
+      <div class="authors">
+        <p class="author-line">Xudong Wang<sup>*</sup>, Rui Mou<sup>*</sup>, Zebin Han<sup>*</sup>, Yang Xie<sup>*</sup>, Chenchen Fan<sup>*</sup>, Haitao Meng<sup>†</sup>, Qingfeng Yao<sup>†</sup>, Haoyu Zhao<sup>†</sup>, Chen Gao<sup>†</sup>, Xiyao Liu<sup>†</sup>, Zhi Han, Qi Lyu, Yunxiu Zhang, Longyu Jiang, Yang Chen, Qifeng Zhang, Li Wen, Si Liu, Xisheng Feng, Lianqing Liu, Fellow, IEEE, Alois Knoll, Life Fellow, IEEE, Shuicheng Yan, Fellow, IEEE</p>
+        <p class="author-note"><sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Corresponding author</p>
       </div>
+      <div class="links" aria-label="Survey links">
+        <a class="button primary" href="#abstract">Read the overview <span>↓</span></a>
+        <a class="button" href="https://github.com/oceanembodiedai/oceanembodiedai.github.io" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="button" href="#bibtex">BibTeX</a>
+        <a class="button" href="#resources">Project note</a>
+      </div>
+    </header>
+
+    <nav class="section-nav" aria-label="Survey sections">
+      <a href="#abstract">Abstract</a><a href="#timeline">Timeline</a><a href="#organization">Organization</a><a href="#taxonomy">Taxonomy</a><a href="#simulator">Systems</a><a href="#resources">Resources</a><a href="#challenges">Challenges</a><a href="#bibtex">Citation</a>
     </nav>
-  </header>
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="grid-bg" aria-hidden="true"></div><div class="orbit o1" aria-hidden="true"></div><div class="orbit o2" aria-hidden="true"></div>
-      <div class="wall" aria-hidden="true">
-        <div class="col"><div class="tile sonar"><b>SONAR / LIVE</b><span class="ring r1"></span><span class="ring r2"></span><span class="ping"></span></div><div class="tile kelp"><b>BIOME / SENSING</b><span class="stem s1"></span><span class="stem s2"></span><span class="stem s3"></span></div></div>
-        <div class="col shift"><div class="tile bathy"><b>BATHYMETRY / 1:1</b><span></span><span></span><span></span></div><div class="tile diver"><b>DEPTH / 280 M</b><span class="diver-dot"></span><span class="diver-body"></span></div></div>
-        <div class="col up"><div class="tile route"><b>ROUTE / AUTONOMOUS</b><span class="route-line"></span><i></i><i></i></div><div class="tile current"><b>CURRENT / 04</b><span class="wave"></span><span class="wave w2"></span></div></div>
-      </div>
-      <div class="shade" aria-hidden="true"></div>
-      <div class="hero-content page">
-        <div class="eyebrow"><span class="dot"></span>OPEN RESEARCH PLATFORM <span class="chip">OCEAN / EMBODIMENT</span></div>
-        <h1 id="hero-title">Intelligence that <em>moves</em> with the ocean.</h1>
-        <p class="lead">An open workspace for agents that sense, reason, and act in the world’s most dynamic environment.</p>
-        <div class="actions"><a class="button primary" href="#field">Explore the field <span>↗</span></a><a class="button secondary" href="#platform">View the platform</a><a class="button secondary" href="#research">Read the research</a></div>
-        <div class="metrics"><div><strong>18</strong><span>field environments</span></div><div><strong>4.8M</strong><span>sensor moments</span></div><div><strong>27</strong><span>open contributors</span></div></div>
-      </div>
-      <button class="motion" id="motion" type="button" aria-pressed="false">Pause motion</button>
-    </section>
 
-    <section class="section page" id="field" aria-labelledby="field-title">
-      <div class="section-head"><div><div class="eyebrow">FROM SIGNAL TO SITUATION</div><h2 id="field-title">A world of <em>living</em> experiments.</h2></div><p>Replay embodied agents navigating currents, habitats, and uncertain visibility. Every scene is a testable question.</p></div>
-      <div class="filters" role="group" aria-label="Filter field experiments"><button class="active" data-filter="all" aria-pressed="true">All scenes</button><button data-filter="navigation" aria-pressed="false">Navigation</button><button data-filter="manipulation" aria-pressed="false">Manipulation</button><button data-filter="ecology" aria-pressed="false">Ecology</button><button data-filter="inspection" aria-pressed="false">Inspection</button></div>
-      <div class="field-grid">
-        <button class="field-card" data-category="navigation" data-title="Find the thermal plume" data-detail="An AUV follows a changing thermal gradient to locate a hydrothermal vent without a map."><span class="scene thermal"><span></span><i></i></span><b>NAVIGATION / 01</b><strong>Find the thermal plume</strong><small>Gradient following · 280 m</small><mark>+</mark></button>
-        <button class="field-card" data-category="manipulation" data-title="Recover the sample" data-detail="A soft robotic gripper identifies and retrieves a fragile sample while the seafloor shifts beneath it."><span class="scene sample"><span></span><i></i></span><b>MANIPULATION / 02</b><strong>Recover the sample</strong><small>Soft grasping · Low visibility</small><mark>+</mark></button>
-        <button class="field-card" data-category="ecology" data-title="Map a kelp corridor" data-detail="A small fleet builds a shared map of a kelp forest while accounting for current and occlusion."><span class="scene forest"><span></span><i></i><em></em></span><b>ECOLOGY / 03</b><strong>Map a kelp corridor</strong><small>Multi-agent mapping · 12 km</small><mark>+</mark></button>
-        <button class="field-card" data-category="inspection" data-title="Listen for the fault" data-detail="An embodied agent combines hydrophone signals and tactile feedback to identify a fault in a subsea cable."><span class="scene cable"><span></span><i></i></span><b>INSPECTION / 04</b><strong>Listen for the fault</strong><small>Acoustic sensing · Cable route</small><mark>+</mark></button>
-        <button class="field-card" data-category="navigation" data-title="Return through the blue" data-detail="A glider learns a safe return path after its visual landmarks disappear in open water."><span class="scene blue"><span></span><i></i></span><b>NAVIGATION / 05</b><strong>Return through the blue</strong><small>Memory under drift · 6.4 km</small><mark>+</mark></button>
-        <button class="field-card" data-category="ecology" data-title="Count the night reef" data-detail="Low-light perception turns a slow pass over a coral reef into a reproducible ecological survey."><span class="scene reef"><span></span><i></i></span><b>ECOLOGY / 06</b><strong>Count the night reef</strong><small>Low-light vision · 1,240 frames</small><mark>+</mark></button>
-      </div>
-      <p class="note">Each scene is a small, inspectable unit of the Ocean Embodied AI benchmark. <a href="#datasets">Explore the datasets ↗</a></p>
-    </section>
+    <main>
+      <section class="card" id="abstract">
+        <div class="section-title"><div><p class="kicker">Abstract</p><h2>Embodied intelligence below the surface</h2></div><span class="section-count">01</span></div>
+        <p class="lead">Underwater robots operate where visibility is limited, dynamics are coupled, communication is intermittent, and every action changes what the robot can observe next. This survey traces the shift from isolated autonomy modules toward embodied intelligence, where perception, predictive world models, planning, control, and learning form one closed loop. We organize the field around the capabilities that make underwater robots dependable in open water.</p>
+        <div class="grid three overview-cards">
+          <article class="mini-card"><span class="icon">◌</span><h3>Underwater perception</h3><p>Turn light, sound, pressure, and contact into a situated representation under turbidity, color shift, and sparse labels.</p></article>
+          <article class="mini-card"><span class="icon">↝</span><h3>Predictive world models</h3><p>Imagine how currents, objects, and visibility will evolve so an agent can compare actions before it commits.</p></article>
+          <article class="mini-card"><span class="icon">◎</span><h3>Closed-loop autonomy</h3><p>Connect task intent to safe motion, recovery behaviors, and memory across long-horizon missions.</p></article>
+        </div>
+      </section>
 
-    <section class="platform" id="platform" aria-labelledby="platform-title"><div class="section page"><div class="section-head"><div><div class="eyebrow">A SHARED HARNESS / OPEN-ENDED RESEARCH</div><h2 id="platform-title">Build once. <em>Compose</em> across the ocean.</h2></div><p>Connect perception, memory, policy, and hardware through one observable agent loop.</p></div><div class="architecture"><div class="agent"><small>THE EMBODIED AGENT</small><strong>Observe → Reason → Act</strong><span>One loop across many bodies.</span></div><div class="arrow">sensor streams <b>↓</b> action feedback</div><div class="interface"><div><small>SHARED INTERFACE</small><strong>Ocean Skills API</strong></div><div class="tabs"><button class="active" data-panel="skills">Skills</button><button data-panel="memory">Memory</button><button data-panel="telemetry">Telemetry</button></div></div><div class="panel active" data-content="skills"><b>Skills</b><span>Map the current · sample the water · surface safely</span></div><div class="panel" data-content="memory"><b>Memory</b><span>Keep routes, events, and uncertain observations across dives</span></div><div class="panel" data-content="telemetry"><b>Telemetry</b><span>Stream state, actions, and outcomes into one trace</span></div><div class="services"><div><b>Environments</b><span>Simulation + field replay</span></div><div><b>Vehicles</b><span>ROVs · AUVs · gliders</span></div><div><b>Policies</b><span>Learned + language-guided</span></div><div><b>Toolchain</b><span>Perception · planning · data</span></div></div></div><div class="platform-links"><a href="#research">Browse the research ↗</a><a href="#datasets">Configure a mission ↗</a><a href="#team">Meet the contributors ↗</a></div></div></section>
+      <section class="card" id="timeline">
+        <div class="section-title"><div><p class="kicker">Timeline</p><h2>Autonomy becomes embodied</h2></div><span class="section-count">02</span></div>
+        <p class="lead">The field is moving from hand-designed autonomy toward agents that learn predictive structure, use it for decision-time reasoning, and improve through interaction with the ocean.</p>
+        <div class="timeline-rail" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="timeline-grid">
+          <article class="timebox"><p class="date">Before 2018</p><span class="pill">Classical autonomy</span><ul><li>Model-based navigation</li><li>Hand-crafted behaviors</li></ul></article>
+          <article class="timebox"><p class="date">2018–2021</p><span class="pill">Learned perception</span><ul><li>Visual and acoustic sensing</li><li>Imitation and reinforcement learning</li></ul></article>
+          <article class="timebox"><p class="date">2021–2024</p><span class="pill sim">Predictive models</span><ul><li>Latent dynamics and simulation</li><li>Planning through imagined rollouts</li></ul></article>
+          <article class="timebox"><p class="date">2024–today</p><span class="pill">Embodied intelligence</span><ul><li>Multimodal agent loops</li><li>Memory, tools, and field adaptation</li></ul></article>
+        </div>
+      </section>
 
-    <section class="section page" id="research" aria-labelledby="research-title"><div class="section-head"><div><div class="eyebrow">A FRAMEWORK FOR OCEAN EMBODIMENT</div><h2 id="research-title">Three ways to make an <em>agent</em> ocean-ready.</h2></div><p>Our research library follows the full loop from sensing the environment to changing how an agent learns from it.</p></div><div class="roles"><article><small>01 / SENSE</small><h3>Agent as observer</h3><p>Turn noisy images, depth, sound, and chemistry into a situation an agent can reason about.</p><span>Perception · world models <b>↗</b></span></article><article><small>02 / ACT</small><h3>Agent as navigator</h3><p>Translate intent into safe, efficient movement when the map, the light, and the current keep changing.</p><span>Planning · control <b>↗</b></span></article><article><small>03 / LEARN</small><h3>Agent as field scientist</h3><p>Retain what happened, diagnose the miss, and improve the next mission from real interaction.</p><span>Memory · self-evolution <b>↗</b></span></article></div><div class="paper"><div><small>FEATURED PREPRINT · 2026</small><h3>Ocean Embodied AI: A benchmark for agents that perceive, plan, and act below the surface.</h3></div><a href="#team">Read the research note ↗</a></div></section>
+      <section class="card" id="organization">
+        <div class="section-title"><div><p class="kicker">Survey organization</p><h2>One loop, three research lenses</h2></div><span class="section-count">03</span></div>
+        <p class="lead">We organize underwater robot intelligence around the questions an embodied agent must answer on every dive.</p>
+        <div class="organization-map">
+          <article><span class="org-num">01</span><h3>What is around me?</h3><p>Perception, representation, localization, and scene understanding.</p><div class="org-tags"><span>RGB / sonar</span><span>Depth</span><span>Touch</span></div></article>
+          <div class="map-arrow" aria-hidden="true">→</div>
+          <article><span class="org-num">02</span><h3>What will happen next?</h3><p>World models, uncertainty, simulation, and predictive state.</p><div class="org-tags"><span>Dynamics</span><span>Memory</span><span>Prediction</span></div></article>
+          <div class="map-arrow" aria-hidden="true">→</div>
+          <article><span class="org-num">03</span><h3>What should I do?</h3><p>Planning, control, recovery, and learning from consequences.</p><div class="org-tags"><span>Policy</span><span>Control</span><span>Adaptation</span></div></article>
+        </div>
+      </section>
 
-    <section class="section page datasets" id="datasets" aria-labelledby="datasets-title"><div class="section-head"><div><div class="eyebrow">LEARN FROM BOTH SIDES OF THE EXPERIMENT</div><h2 id="datasets-title">Interaction becomes <em>evidence</em>.</h2></div><p>We publish the traces that help an agent get better, from the first uncertain observation to the mission debrief.</p></div><div class="data-grid"><article><span class="data-icon">∿</span><h3>Field interaction traces</h3><p>Images, sonar, touch, actions, and outcomes from missions in simulated and real ocean conditions.</p><b>Explore 4.8M sensor moments ↗</b></article><article><span class="data-icon">⌁</span><h3>Mission reasoning traces</h3><p>Readable records of the choices, tools, and feedback loops that turn raw signals into safe behavior.</p><b>Open the trace schema ↗</b></article></div></section>
-    <section class="cta" id="team"><div class="cta-orbit" aria-hidden="true"></div><div class="eyebrow">MAKE YOUR NEXT DIVE REUSABLE</div><h2>Bring your agent.<br /><em>Build with the ocean.</em></h2><a class="button primary" href="mailto:hello@oceanembodied.ai">Start a conversation <span>↗</span></a></section>
-  </main>
-  <footer class="page"><div><a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Ocean Embodied AI</a><p>An open research platform for embodied intelligence in the ocean.</p></div><nav><a href="#platform">Platform</a><a href="#research">Research</a><a href="#datasets">Datasets</a><a href="mailto:hello@oceanembodied.ai">Contact</a></nav><small>© 2026 Ocean Embodied AI contributors · Built for the open ocean.</small></footer>
-  <dialog id="dialog"><div class="dialog-head"><div><small>FIELD NOTE</small><h2 id="dialog-title">Scene detail</h2></div><button id="close" type="button" aria-label="Close">×</button></div><div class="dialog-art"></div><p id="dialog-text"></p><a href="#datasets">Open the data trace ↗</a></dialog>
+      <section class="card" id="taxonomy">
+        <div class="section-title"><div><p class="kicker">Taxonomy</p><h2>Architectures for underwater embodied agents</h2></div><span class="section-count">04</span></div>
+        <p class="lead">The taxonomy separates systems by where prediction lives, how actions are generated, and how tightly the agent is coupled to its body and environment.</p>
+        <div class="taxonomy-grid">
+          <article class="tax-card"><div class="diagram modular"><i>observe</i><b>→</b><i>predict</i><b>→</b><i>act</i></div><div class="tax-body"><h3>Modular autonomy</h3><p>Perception, planning, and control are explicit modules with inspectable interfaces.</p><span class="tag">Predict then act</span><span class="tag">Reliable baselines</span></div></article>
+          <article class="tax-card"><div class="diagram latent"><i>state</i><b>↔</b><i>latent dynamics</i><b>↔</b><i>policy</i></div><div class="tax-body"><h3>Latent world modeling</h3><p>Compact predictive states reduce pixel-level decoding and support efficient control.</p><span class="tag">Latent dynamics</span><span class="tag">Long horizon</span></div></article>
+          <article class="tax-card"><div class="diagram unified"><i>vision</i><i>sonar</i><i>language</i><b>↓</b><strong>agent</strong></div><div class="tax-body"><h3>Unified multimodal agents</h3><p>Language, vision, sound, and proprioception meet inside one embodied policy.</p><span class="tag">VLA</span><span class="tag">Tool use</span></div></article>
+          <article class="tax-card"><div class="diagram fleet"><i>auv 01</i><i>auv 02</i><i>auv 03</i><b>↔</b><strong>shared memory</strong></div><div class="tax-body"><h3>Fleet intelligence</h3><p>Multiple vehicles share observations, route hypotheses, and task progress.</p><span class="tag">Multi-agent</span><span class="tag">Communication</span></div></article>
+          <article class="tax-card"><div class="diagram field"><i>field</i><b>↺</b><i>memory</i><b>↺</b><i>policy</i></div><div class="tax-body"><h3>Field-adaptive agents</h3><p>Mission traces become memory, diagnoses, and updates for the next deployment.</p><span class="tag">Continual learning</span><span class="tag">Recovery</span></div></article>
+        </div>
+      </section>
+
+      <section class="card" id="simulator">
+        <div class="section-title"><div><p class="kicker">Systems</p><h2>From perception to decision-time evaluation</h2></div><span class="section-count">05</span></div>
+        <p class="lead">A survey of underwater embodied intelligence must look at both sides of the loop. Robots need representations that survive difficult sensing, and they need evaluators that ask whether an action will remain safe in the water.</p>
+        <div class="system-grid">
+          <article class="system-card"><div class="system-figure"><div class="sensor-stack"><span class="sensor sonar">SONAR</span><span class="sensor rgb">RGB</span><span class="sensor depth">DEPTH</span><span class="sensor imu">IMU</span><b>situated state</b></div></div><div class="system-body"><h3>Perception in turbid water</h3><p>Cross-modal fusion can stabilize state estimation when any one sensor is noisy, sparse, or missing.</p><div><span class="tag">Cross-modal fusion</span><span class="tag">Uncertainty</span></div></div></article>
+          <article class="system-card"><div class="system-figure"><div class="rollout"><span>candidate A</span><span>candidate B</span><span>candidate C</span><b>score → execute</b></div></div><div class="system-body"><h3>Decision-time evaluation</h3><p>Predictive rollouts compare candidate actions before execution, exposing unsafe trajectories and recovery options.</p><div><span class="tag">Rollouts</span><span class="tag">Risk-aware control</span></div></div></article>
+        </div>
+      </section>
+
+      <section class="card" id="embodied">
+        <div class="section-title"><div><p class="kicker">Embodied foundation</p><h2>What makes a model ocean-ready?</h2></div><span class="section-count">06</span></div>
+        <div class="foundation-grid">
+          <article><span class="foundation-badge">01</span><h3>Imagination for navigation</h3><p>Generate plausible futures to choose routes through currents, occlusion, and changing landmarks.</p></article>
+          <article><span class="foundation-badge">02</span><h3>Action-conditioned prediction</h3><p>Predictions must change when the robot changes its thrust, viewpoint, grasp, or communication policy.</p></article>
+          <article><span class="foundation-badge">03</span><h3>Structure and contact</h3><p>Geometry, objects, cables, seabed contact, and hydrodynamics matter for manipulation and inspection.</p></article>
+          <article><span class="foundation-badge">04</span><h3>Fleet-scale priors</h3><p>Shared maps and mission traces can turn many short dives into a growing body of ocean experience.</p></article>
+        </div>
+      </section>
+
+      <section class="card" id="resources">
+        <div class="section-title"><div><p class="kicker">Resources</p><h2>Benchmarks and datasets for underwater embodiment</h2></div><span class="section-count">07</span></div>
+        <p class="lead">We highlight the dimensions that determine whether a resource supports real embodied reasoning rather than isolated perception scores.</p>
+        <div class="table-wrap"><table><thead><tr><th>Resource</th><th>Signals</th><th>Tasks</th><th>Embodied role</th></tr></thead><tbody><tr><td>Ocean scene replay</td><td>RGB · depth · sonar</td><td>Localization · mapping</td><td>Perception and state</td></tr><tr><td>Vehicle interaction logs</td><td>Actions · IMU · outcomes</td><td>Control · recovery</td><td>Policy learning</td></tr><tr><td>Hydrodynamic simulation</td><td>Pose · flow · contact</td><td>Planning · evaluation</td><td>Predictive rollout</td></tr><tr><td>Multi-AUV missions</td><td>Shared maps · messages</td><td>Coverage · search</td><td>Fleet intelligence</td></tr></tbody></table></div>
+        <p class="table-note">Signal coverage is described at a capability level. A check means the resource offers direct support, a dash means partial support, and a blank means the capability is outside the resource’s primary design.</p>
+      </section>
+
+      <section class="card" id="challenges">
+        <div class="section-title"><div><p class="kicker">Open challenges</p><h2>Toward actionable underwater intelligence</h2></div><span class="section-count">08</span></div>
+        <div class="challenge-list">
+          <article class="challenge"><div><h3>Action consistency</h3><p>Predicted futures should reflect the consequences of candidate actions, not only visual plausibility.</p></div></article>
+          <article class="challenge"><div><h3>Long-horizon stability</h3><p>Embodied tasks require reliable rollouts under compounding uncertainty, drift, and partial observability.</p></div></article>
+          <article class="challenge"><div><h3>Efficient inference</h3><p>Video-action reasoning must become light enough for practical control loops and edge hardware.</p></div></article>
+          <article class="challenge"><div><h3>Structured abstraction</h3><p>Object-centric, relational, symbolic, and latent states may be more useful than pixels for planning.</p></div></article>
+          <article class="challenge"><div><h3>Evaluation protocols</h3><p>Benchmarks should measure mission utility, safety, and recovery instead of future-frame realism alone.</p></div></article>
+        </div>
+      </section>
+
+      <section class="card" id="bibtex">
+        <div class="section-title"><div><p class="kicker">Citation</p><h2>BibTeX</h2></div><button class="button copy" id="copyBib" type="button">Copy</button></div>
+        <pre id="bibtexText">@article{wang2026autonomyembodiedunderwater,
+  title   = {From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots},
+  author  = {Wang, Xudong and Mou, Rui and Han, Zebin and Xie, Yang and Fan, Chenchen and Meng, Haitao and Yao, Qingfeng and Zhao, Haoyu and Gao, Chen and Liu, Xiyao and Han, Zhi and Lyu, Qi and Zhang, Yunxiu and Jiang, Longyu and Chen, Yang and Zhang, Qifeng and Wen, Li and Liu, Si and Feng, Xisheng and Liu, Lianqing and Knoll, Alois and Yan, Shuicheng},
+  year    = {2026}
+}</pre>
+        <p class="correspondence">Correspondence and project updates can be linked here once the paper and repository metadata are finalized.</p>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 Underwater Robots Survey Team · Ocean Embodied AI</footer>
+  </div>
   <script src="app.js"></script>
 </body>
 </html>

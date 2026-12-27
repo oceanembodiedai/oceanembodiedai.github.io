@@ -1,11 +1,21 @@
-const nav=document.querySelector('#nav'), menu=document.querySelector('#menu'), motion=document.querySelector('#motion');
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close':'Menu'});
-document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}));
-motion.addEventListener('click',()=>{const paused=document.body.classList.toggle('paused');motion.setAttribute('aria-pressed',paused);motion.textContent=paused?'Resume motion':'Pause motion'});
-const cards=[...document.querySelectorAll('.field-card')], filters=[...document.querySelectorAll('.filters button')];
-filters.forEach(f=>f.addEventListener('click',()=>{filters.forEach(x=>{const active=x===f;x.classList.toggle('active',active);x.setAttribute('aria-pressed',active)});cards.forEach(c=>c.hidden=f.dataset.filter!=='all'&&c.dataset.category!==f.dataset.filter)}));
-const dialog=document.querySelector('#dialog'), title=document.querySelector('#dialog-title'), text=document.querySelector('#dialog-text');
-cards.forEach(c=>c.addEventListener('click',()=>{title.textContent=c.dataset.title;text.textContent=c.dataset.detail;dialog.showModal()}));
-document.querySelector('#close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
-const tabs=[...document.querySelectorAll('.tabs button')], panels=[...document.querySelectorAll('.panel')];
-tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===t));panels.forEach(p=>p.classList.toggle('active',p.dataset.content===t.dataset.panel))}));
+const bib = document.querySelector('#bibtexText');
+const copy = document.querySelector('#copyBib');
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(bib.textContent);
+    copy.textContent = 'Copied';
+    copy.classList.add('copied');
+    setTimeout(() => { copy.textContent = 'Copy'; copy.classList.remove('copied'); }, 1800);
+  } catch {
+    copy.textContent = 'Select text';
+  }
+});
+const links = [...document.querySelectorAll('.section-nav a')];
+const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+  });
+}, { rootMargin: '-25% 0px -65% 0px' });
+sections.forEach(section => observer.observe(section));

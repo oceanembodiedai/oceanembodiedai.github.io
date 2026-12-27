@@ -1,6 +1,8 @@
-# Ocean Embodied AI
+# From Autonomy to Embodied Intelligence
 
-A static research landing page for Ocean Embodied AI, inspired by the information architecture of RoboAgentLab and reimagined with an ocean robotics visual language.
+Project page for **From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots**.
+
+This is a buildless static site inspired by the supplied survey landing-page template and adapted for underwater robotics and embodied intelligence.
 
 ## Run locally
 
@@ -8,10 +10,4 @@ A static research landing page for Ocean Embodied AI, inspired by the informatio
 python3 -m http.server 4173
 ```
 
-Then open `http://127.0.0.1:4173`.
-
-## GitHub Pages
-
-Live site: https://oceanembodiedai.github.io/
-
-This is a buildless static site deployed from the `main` branch root.
+Open `http://127.0.0.1:4173`.
