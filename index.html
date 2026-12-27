@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8fb" />
+  <meta name="description" content="From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots." />
+  <title>From Autonomy to Embodied Intelligence — Underwater Robots Survey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page" id="top">
+    <header class="hero">
+      <h2 class="hero-title" style="font-size:clamp(28px,6vw,46px) !important; font-family:Georgia, 'Times New Roman', serif; font-style:italic; font-weight:700; color:#f3ad6c !important; -webkit-text-fill-color:#f3ad6c; background-image:none">From Autonomy to Embodied Intelligence:<br/> A Survey for the New Era of Underwater Robots</h2>
+      <div class="authors">
+        <p class="author-line">Xudong Wang<sup>*</sup>, Rui Mou<sup>*</sup>, Zebin Han<sup>*</sup>, Yang Xie<sup>*</sup>, Chenchen Fan<sup>*</sup>, Haitao Meng<sup>†</sup>, Qingfeng Yao<sup>†</sup>, Haoyu Zhao<sup>†</sup></p>
+        <p class="author-line">Chen Gao<sup>†</sup>, Xiyao Liu<sup>†</sup>, Zhi Han, Qi Lyu, Yunxiu Zhang, Longyu Jiang, Yang Chen, Qifeng Zhang, Li Wen, Si Liu</p>
+        <p class="author-line">Xisheng Feng, Lianqing Liu, Fellow, IEEE, Alois Knoll, Life Fellow, IEEE, Shuicheng Yan, Fellow, IEEE</p>
+        <p class="author-note"><sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Significant Contributions &nbsp;·&nbsp; Corresponding author: Zhi Han</p>
+      </div>
+      <div class="institution-strip" aria-label="Collaborating institutions">
+        <img src="assets/institutions.png" alt="Shenyang Institute of Automation, CAS; University of Chinese Academy of Sciences; National University of Singapore; Beihang University; Southeast University; Technical University of Munich" />
+      </div>
+      <div class="links" aria-label="Survey links">
+        <a class="button primary" href="#abstract">Read the overview <span>↓</span></a>
+        <a class="button" href="https://github.com/oceanembodiedai/oceanembodiedai.github.io" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="button" href="#why-now">Project note</a>
+      </div>
+    </header>
+
+    <nav class="section-nav" aria-label="Survey sections">
+      <a href="#abstract">Abstract</a><a href="#timeline">Timeline</a><a href="#perception">Perception</a><a href="#navigation">Navigation</a><a href="#manipulation">Manipulation</a><a href="#why-now">Why now?</a><a href="#outlook">Outlook</a>
+    </nav>
+
+    <main>
+      <section class="card" id="abstract">
+        <div class="body-summary">
+          <h2>Survey Overview</h2>
+          <p>Underwater robots have expanded human access to the ocean, yet most still execute capabilities defined before deployment. The survey traces this transition from mission-centric autonomy toward embodied intelligence, where robots learn through autonomous exploration and physical interaction. It reviews the evolution of underwater robots and four foundations of embodied capability: embodiment, perception, navigation, and manipulation. It then explains why robotics and artificial intelligence are converging now, and proposes a lifecycle roadmap covering capability acquisition, continual evolution, and recovery.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/absract.png" target="_blank" rel="noopener"><img src="assets/absract.png" loading="lazy" decoding="async" alt="Overview of underwater robotics evolution, embodiment, perception, navigation, and manipulation."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="timeline">
+        <div class="body-summary">
+          <h2>The Evolution of Underwater Robots</h2>
+          <p>Underwater robotics has progressed through six mission stages: ocean observation, target search, mapping and sampling, large-scale surveys, adaptive exploration, and cooperative missions. Each stage increased the depth, scale, duration, or complexity of human exploration. Cameras, ROVs, AUVs, gliders, adaptive planners, and multi-robot teams have produced landmark discoveries and measurements. Despite this progress, most systems still execute predefined objectives with previously acquired knowledge. Autonomous exploration and physical interaction remain the next frontier for acquiring new capabilities.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/timeline.png" target="_blank" rel="noopener"><img src="assets/timeline.png" loading="lazy" decoding="async" alt="Timeline of underwater robotics from observation and mapping to adaptive exploration and cooperative missions."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="perception">
+        <div class="body-summary">
+          <h2>Underwater Perception</h2>
+          <p>Underwater perception connects an embodied robot with its environment, but every sensing modality has limits. Optical sensing suffers attenuation and scattering, acoustic sensing faces ambiguity and interference, fluid sensing is affected by motion and uncertain flow, and tactile sensing requires contact. Multimodal fusion combines complementary measurements for localization, reconstruction, and interaction. Simulators help generate controlled training data, yet accurate modeling, synchronization, uncertainty handling, and transfer from simulation to the real ocean remain difficult.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/perception.png" target="_blank" rel="noopener"><img src="assets/perception.png" loading="lazy" decoding="async" alt="Perception figure converted from PDF."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="navigation">
+        <div class="body-summary">
+          <h2>Underwater Navigation</h2>
+          <p>Navigation must handle large spatial scales, long missions, changing currents, accumulated localization error, and limited communication. The field has progressed from model-based motion autonomy to learning-based behavior autonomy and foundation-model-based task autonomy. Robots can now localize, plan, avoid obstacles, learn policies, and interpret semantic instructions. The remaining challenge is to make navigation actively seek valuable experience, so robots choose where to explore and interact instead of only following destinations specified by people.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/navigation.png" target="_blank" rel="noopener"><img src="assets/navigation.png" loading="lazy" decoding="async" alt="Navigation figure converted from PDF."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="manipulation">
+        <div class="body-summary">
+          <h2>Underwater Manipulation</h2>
+          <p>Underwater manipulation requires precise positioning, contact-force regulation, and reliable verification of task success. Free-floating vehicles drift under currents and arm reaction forces, while turbidity and occlusion can hide gripper slip or incomplete actions. Teleoperation provides force-aware demonstrations, automated controllers stabilize motion and contact, and learning methods acquire skills from demonstrations and interaction. Foundation and world models add language-guided planning and adaptation. Future systems must connect action outcomes to retries, learning, and safer autonomous physical work.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/manipulation.png" target="_blank" rel="noopener"><img src="assets/manipulation.png" loading="lazy" decoding="async" alt="Manipulation figure converted from PDF."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="why-now">
+        <div class="body-summary">
+          <h2>Why Embodied Intelligence Now?</h2>
+          <p>Conventional autonomy transfers perception, decisions, and actions from people to robots, but usually depends on fixed models, rules, or learned policies. Embodied intelligence adds continual self-evolution: robots use accumulated knowledge to explore, interact, evaluate outcomes, and update their capabilities. This opportunity now comes from converging advances in long-endurance and diverse embodiments, multimodal perception, task-level navigation, manipulation, onboard computing, and artificial intelligence. Together they create a loop in which underwater experience becomes reusable knowledge and progressively stronger capability.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/whynow.png" target="_blank" rel="noopener"><img src="assets/whynow.png" loading="lazy" decoding="async" alt="Why now figure converted from PDF."></a>
+        </figure>
+      </section>
+
+      <section class="card" id="outlook">
+        <div class="body-summary">
+          <h2>Towards New Underwater Embodied AI</h2>
+          <p>The survey proposes three complementary directions across the robot lifecycle. Before deployment, real-to-sim-to-real learning uses limited ocean data to build interactive digital twins and acquire initial capabilities efficiently. During deployment, lifelong self-evolving learning lets robots gather experience, retain useful knowledge, and develop skills for unfamiliar tasks. Over long-term operation, resilient policy learning helps recover essential functions after wear, sensor degradation, or damage. The common goal is safe, continual capability evolution under real underwater constraints.</p>
+        </div>
+        <figure class="body-image">
+          <a href="assets/outlook.png" target="_blank" rel="noopener"><img src="assets/outlook.png" loading="lazy" decoding="async" alt="Outlook figure converted from PDF."></a>
+        </figure>
+      </section>
+    </main>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
