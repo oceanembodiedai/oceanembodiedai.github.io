@@ -23,18 +23,42 @@ const parseBibEntries = text => {
   }
   return entries;
 };
+const embeddedReferenceText = window.__REFERENCE_BIB_TEXT__ || '';
 const referencePromise = fetch(referenceFile).then(response => {
   if (!response.ok) throw new Error(`Unable to load ${referenceFile}`);
   return response.text();
+}).catch(() => {
+  if (!embeddedReferenceText) throw new Error(`Unable to load ${referenceFile}`);
+  return embeddedReferenceText;
 }).then(text => ({ text, entries: parseBibEntries(text) }));
+const markCopied = button => {
+  button.textContent = 'Copied';
+  button.classList.add('copied');
+  setTimeout(() => { button.textContent = button.dataset.defaultLabel || 'Copy'; button.classList.remove('copied'); }, 1800);
+};
 const copyBibText = async (button, text) => {
   try {
-    await navigator.clipboard.writeText(text);
-    button.textContent = 'Copied';
-    button.classList.add('copied');
-    setTimeout(() => { button.textContent = button.dataset.defaultLabel || 'Copy'; button.classList.remove('copied'); }, 1800);
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      markCopied(button);
+      return;
+    }
+    throw new Error('Clipboard API unavailable');
   } catch {
-    button.textContent = 'Select text';
+    try {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      if (!document.execCommand('copy')) throw new Error('Copy command failed');
+      area.remove();
+      markCopied(button);
+    } catch {
+      button.textContent = 'Select text';
+    }
   }
 };
 const copy = document.querySelector('#copyBib');

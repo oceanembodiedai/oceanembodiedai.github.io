@@ -483,9 +483,9 @@
   "ferrera2019aqualoc": {
     "title": "AQUALOC: An underwater dataset for visual--inertial--pressure localization",
     "paper_url": "https://doi.org/10.1177/0278364919883346",
-    "github_url": null,
+    "github_url": "https://github.com/chintha/U-VIP-SLAM",
     "paper_url_source": "manual",
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "song2025oceansim": {
     "title": "Oceansim: A gpu-accelerated underwater robot perception simulation framework",
@@ -513,32 +513,32 @@
   "li2019underwater": {
     "title": "An underwater image enhancement benchmark dataset and beyond",
     "paper_url": "https://doi.org/10.1109/tip.2019.2955241",
-    "github_url": null,
+    "github_url": "https://github.com/Li-Chongyi/Water-Net_Code",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "levy2023seathru": {
     "title": "Seathru-nerf: Neural radiance fields in scattering media",
     "paper_url": "https://doi.org/10.1109/cvpr52729.2023.00014",
-    "github_url": null,
+    "github_url": "https://github.com/deborahLevy130/seathru_NeRF",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "yang2025seasplat": {
     "title": "Seasplat: Representing underwater scenes with 3d gaussian splatting and a physically grounded image formation model",
     "paper_url": "https://arxiv.org/abs/2409.17345",
-    "github_url": null,
+    "github_url": "https://github.com/dxyang/seasplat",
     "paper_url_source": "manual",
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "li2025watersplatting": {
     "title": "Watersplatting: Fast underwater 3d scene reconstruction using gaussian splatting",
     "paper_url": "https://arxiv.org/abs/2408.08206",
-    "github_url": null,
+    "github_url": "https://github.com/water-splatting/water-splatting",
     "paper_url_source": "manual",
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "zhou2025spatial": {
     "title": "Spatial residual for underwater object detection",
@@ -551,9 +551,9 @@
   "zhou2026semantic": {
     "title": "Semantic contrast for domain-robust underwater image quality assessment",
     "paper_url": "https://doi.org/10.1109/tpami.2026.3654426",
-    "github_url": null,
+    "github_url": "https://github.com/huise101/SCUIA",
     "crossref_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "zhou2026self": {
     "title": "Self-MAR: Self-Supervised Multi-Stage Autoregressive Model for Water-Related Optical Image Enhancement",
@@ -674,26 +674,26 @@
   "rahman2022svin2": {
     "title": "SVIn2: A multi-sensor fusion-based underwater SLAM system",
     "paper_url": "https://doi.org/10.1177/02783649221110259",
-    "github_url": null,
+    "github_url": "https://github.com/sharminrahman/SVIn2",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "cohen2022beamsnet": {
     "title": "BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation",
     "paper_url": "https://doi.org/10.1016/j.engappai.2022.105216",
-    "github_url": null,
+    "github_url": "https://github.com/ansfl/BeamsNet",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "qadri2024aoneus": {
     "title": "Aoneus: A neural rendering framework for acoustic-optical sensor fusion",
     "paper_url": "https://doi.org/10.1145/3641519.3657446",
-    "github_url": null,
+    "github_url": "https://github.com/kzhang2/aoneus",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "qu2024z": {
     "title": "Z-splat: Z-axis Gaussian splatting for camera-sonar fusion",
@@ -706,26 +706,26 @@
   "phung2025oasis": {
     "title": "OASIS: Real-time opti-acoustic sensing for intervention systems in unstructured environments",
     "paper_url": "https://doi.org/10.1109/iros60139.2025.11246656",
-    "github_url": null,
+    "github_url": "https://github.com/chaos-whoi/oasis_iros",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "collado2025opti": {
     "title": "Opti-acoustic scene reconstruction in highly turbid underwater environments",
     "paper_url": "https://doi.org/10.1109/iros60139.2025.11247733",
-    "github_url": null,
+    "github_url": "https://github.com/ivanacollg/sonar_camera_reconstruction",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "cao2025oa": {
     "title": "OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles",
     "paper_url": "https://doi.org/10.1109/lra.2025.3605091",
-    "github_url": null,
+    "github_url": "https://github.com/c237814486/OA-Stereo",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "phung2026sonar": {
     "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
@@ -767,10 +767,10 @@
   "islam2020fast": {
     "title": "Fast underwater image enhancement for improved visual perception",
     "paper_url": "https://doi.org/10.1109/lra.2020.2974710",
-    "github_url": null,
+    "github_url": "https://github.com/xahidbuffon/FUnIE-GAN",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "wu2025single": {
     "title": "Single-step latent diffusion for underwater image restoration",
@@ -1027,8 +1027,12 @@
   "gu2025usim": {
     "title": "USIM and U0: A vision-language-action dataset and model for general underwater robots",
     "paper_url": "https://arxiv.org/abs/2510.07869",
-    "github_url": null,
-    "github_url_source": "unverified"
+    "github_url": "https://github.com/VincentGu2000/u0env",
+    "github_url_source": "supplementary.tex",
+    "github_urls": [
+      "https://github.com/VincentGu2000/u0env",
+      "https://github.com/VincentGu2000/u0model"
+    ]
   },
   "wang2026underwatervla": {
     "title": "The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation",
@@ -1047,8 +1051,8 @@
   "zhu2026aquawam": {
     "title": "AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents",
     "paper_url": "https://arxiv.org/abs/2609.33299",
-    "github_url": null,
-    "github_url_source": "unverified"
+    "github_url": "https://github.com/cunhaozhu/AquaWAM",
+    "github_url_source": "supplementary.tex"
   },
   "buchholz2026world": {
     "title": "World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms",
@@ -1234,16 +1238,16 @@
   "liu2025self": {
     "title": "Self-improving autonomous underwater manipulation",
     "paper_url": "https://doi.org/10.1109/icra55743.2025.11128759",
-    "github_url": null,
+    "github_url": "https://github.com/cvlab-columbia/aquabot",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "li2026umi": {
     "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
     "paper_url": "https://arxiv.org/abs/2603.27012",
-    "github_url": null,
-    "github_url_source": "unverified"
+    "github_url": "https://github.com/umi-under-water/UMI_underwater",
+    "github_url_source": "supplementary.tex"
   },
   "jung2026swim": {
     "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
@@ -1260,8 +1264,8 @@
   "belov2026wasserman": {
     "title": "WasserMan: Benchmark for Underwater Manipulation Policy Learning",
     "paper_url": "https://arxiv.org/abs/2610.04536",
-    "github_url": null,
-    "github_url_source": "unverified"
+    "github_url": "https://github.com/dancher00/wasserman",
+    "github_url_source": "supplementary.tex"
   },
   "perez2026embodied": {
     "title": "Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation",
@@ -1317,5 +1321,59 @@
     "crossref_score": 0.46,
     "paper_url_source": "manual",
     "github_url_source": "unverified"
+  },
+  "SonarSplat": {
+    "title": "SonarSplat: Novel View Synthesis of Imaging Sonar via Gaussian Splatting",
+    "paper_url": null,
+    "github_url": "https://github.com/umfieldrobotics/sonar_splat",
+    "github_url_source": "supplementary.tex"
+  },
+  "campos2021orb": {
+    "title": "Orb-slam3: An accurate open-source library for visual, visual--inertial, and multimap slam",
+    "paper_url": null,
+    "github_url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+    "github_url_source": "supplementary.tex"
+  },
+  "huang2023contrastive": {
+    "title": "Contrastive semi-supervised learning for underwater image restoration via reliable bank",
+    "paper_url": null,
+    "github_url": "https://github.com/Huang-ShiRui/Semi-UIR",
+    "github_url_source": "supplementary.tex"
+  },
+  "kerbl20233d": {
+    "title": "3d gaussian splatting for real-time radiance field rendering.",
+    "paper_url": null,
+    "github_url": "https://github.com/graphdeco-inria/gaussian-splatting",
+    "github_url_source": "supplementary.tex"
+  },
+  "leutenegger2015keyframe": {
+    "title": "Keyframe-based visual--inertial odometry using nonlinear optimization",
+    "paper_url": null,
+    "github_url": "https://github.com/ethz-asl/okvis",
+    "github_url_source": "supplementary.tex"
+  },
+  "qadri2023neural": {
+    "title": "Neural implicit surface reconstruction using imaging sonar",
+    "paper_url": null,
+    "github_url": "https://github.com/rpl-cmu/neusis",
+    "github_url_source": "supplementary.tex"
+  },
+  "qin2018vins": {
+    "title": "Vins-mono: A robust and versatile monocular visual-inertial state estimator",
+    "paper_url": null,
+    "github_url": "https://github.com/HKUST-Aerial-Robotics/VINS-Mono",
+    "github_url_source": "supplementary.tex"
+  },
+  "wang2021neus": {
+    "title": "Neus: Learning neural implicit surfaces by volume rendering for multi-view reconstruction",
+    "paper_url": null,
+    "github_url": "https://github.com/Totoro97/NeuS",
+    "github_url_source": "supplementary.tex"
+  },
+  "xue2025oceangym": {
+    "title": "OceanGym: A Benchmark Environment for Underwater Embodied Agents",
+    "paper_url": null,
+    "github_url": "https://github.com/OceanGPT/OceanGym",
+    "github_url_source": "supplementary.tex"
   }
 }
