@@ -40,3 +40,43 @@
 .outlook-card h3{margin:0 0 12px;color:#1e3a8a;font-family:var(--sans);font-size:clamp(17px,1.5vw,22px);font-weight:850;line-height:1.2;letter-spacing:-.02em}
 .outlook-card p{margin:0;color:#667085;font-size:15px;line-height:1.6}
 @media(max-width:900px){.outlook-cards{grid-template-columns:1fr}}
+
+.demo-title{margin:18px 0 8px;color:#1e3a8a;font-family:var(--sans);font-size:13px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+
+.section-demos{grid-column:1/-1;margin-top:24px}
+.section-demos .demo-title{margin-top:0}
+.demo-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.demo-video{margin:0;overflow:hidden;border:1px solid #d8e0ea;border-radius:20px;background:#f3f6fa;box-shadow:0 8px 20px rgba(15,23,42,.05)}
+.demo-video video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0f172a}
+.demo-video figcaption{padding:10px 14px;color:#667085;font-size:12px;font-weight:750}
+@media(max-width:620px){.demo-video-grid{grid-template-columns:1fr}}
+
+.paper-table-wrap{grid-column:1/-1;margin-top:26px}
+.paper-table-heading{margin:0 0 10px;color:#1e3a8a;font-size:13px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.paper-table-count{color:#98a2b3;font:700 11px/1 var(--mono);letter-spacing:.04em}
+.paper-table{min-width:780px}
+.paper-table th,.paper-table td{padding:8px 10px;vertical-align:middle;line-height:1.3;font-size:13px}
+.paper-table td:first-child{min-width:280px;color:var(--text);font-weight:650}
+.paper-table td:nth-child(2){white-space:nowrap}
+.paper-table th{font-size:11px}
+.repo-link{color:var(--accent);font-weight:750;white-space:nowrap}
+.repo-empty{color:#98a2b3}
+.repo-link:hover{text-decoration:underline}
+.paper-link{color:var(--text);font-weight:650}
+.paper-link:hover{color:var(--accent);text-decoration:underline}
+.github-link{color:var(--accent);font-weight:750;white-space:nowrap;font-size:12px}
+.github-link:hover{text-decoration:underline}
+.bib-copy{min-height:30px;padding:5px 10px;font-size:12px;white-space:nowrap}
+.paper-table tbody tr:nth-child(n+6),.paper-row-extra{display:none}
+.paper-table-wrap.is-expanded .paper-table tbody tr:nth-child(n+6),.paper-table-wrap.is-expanded .paper-row-extra{display:table-row}
+.table-toggle{margin-top:12px;min-height:34px;padding:6px 12px;font-size:12px}
+@media(max-width:900px){.paper-table-wrap{margin-top:22px}}
+
+/* Keep all nine content-card headings consistent. */
+.card h2,.card .body-summary h2{font-size:clamp(24px,3.2vw,36px);color:#1e3a8a;background-image:none;-webkit-text-fill-color:#1e3a8a}
+.overview-video{position:relative}
+.video-play-button{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:72px;height:72px;padding:0;border:1px solid rgba(255,255,255,.75);border-radius:50%;background:rgba(15,23,42,.72);color:#fff;box-shadow:0 10px 28px rgba(15,23,42,.28);transform:translate(-50%,-50%);transition:opacity .2s,transform .2s,background .2s}
+.video-play-button span{font-size:25px;line-height:1;transform:translateX(2px)}
+.video-play-button:hover{background:rgba(30,58,138,.9);transform:translate(-50%,-50%) scale(1.06)}
+.overview-video.is-playing .video-play-button{opacity:0;pointer-events:none}
+@media(max-width:620px){.video-play-button{width:58px;height:58px}.video-play-button span{font-size:20px}}
