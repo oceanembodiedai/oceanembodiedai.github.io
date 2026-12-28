@@ -1,1195 +1,1321 @@
 {
   "salgado2010deep": {
     "title": "Deep water ROV design for the Mexican oil industry",
-    "paper_url": "https://www.semanticscholar.org/search?q=Deep%20water%20ROV%20design%20for%20the%20Mexican%20oil%20industry",
-    "github_url": "https://github.com/search?q=Deep+water+ROV+design+for+the+Mexican+oil+industry&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceanssyd.2010.5603516",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "bright2024animal": {
     "title": "Animal life in the shallow subseafloor crust at deep-sea hydrothermal vents",
-    "paper_url": "https://doi.org/10.3390/jmse13091737",
-    "github_url": "https://github.com/search?q=Animal+life+in+the+shallow+subseafloor+crust+at+deep-sea+hydrothermal+vents&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1038/s41467-024-52631-9",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "nakajoh2018development": {
     "title": "Development of full depth fiber optic cable ROV (UROV11K) system",
-    "paper_url": "https://www.semanticscholar.org/search?q=Development%20of%20full%20depth%20fiber%20optic%20cable%20ROV%20%28UROV11K%29%20system",
-    "github_url": "https://github.com/search?q=Development+of+full+depth+fiber+optic+cable+ROV+%28UROV11K%29+system&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.2018.8604795",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "ballard1991argo": {
     "title": "ARGO/JASON: a remotely operated survey and sampling system for full-ocean depth",
-    "paper_url": "https://www.semanticscholar.org/search?q=ARGO/JASON%3A%20a%20remotely%20operated%20survey%20and%20sampling%20system%20for%20full-ocean%20depth",
-    "github_url": "https://github.com/search?q=ARGO%2FJASON%3A+a+remotely+operated+survey+and+sampling+system+for+full-ocean+depth&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.1991.613909",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "kyo1995sea": {
     "title": "{The sea trial of ``KAIKO'', the full ocean depth research ROV}",
     "paper_url": "https://doi.org/10.1109/OCEANS.1995.528882",
-    "github_url": "https://github.com/search?q=%7BThe+sea+trial+of+%60%60KAIKO%27%27%2C+the+full+ocean+depth+research+ROV%7D&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "lu2025development": {
     "title": "Development and sea trial validation of a deep-sea element sensor based on laser-induced breakdown spectroscopy",
-    "paper_url": "https://www.semanticscholar.org/search?q=Development%20and%20sea%20trial%20validation%20of%20a%20deep-sea%20element%20sensor%20based%20on%20laser-induced%20breakdown%20spectroscopy",
-    "github_url": "https://github.com/search?q=Development+and+sea+trial+validation+of+a+deep-sea+element+sensor+based+on+laser-induced+breakdown+spectroscopy&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1039/d5ja00327j",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "vogt2018shipboard": {
     "title": "Shipboard design and fabrication of custom 3D-printed soft robotic manipulators for the investigation of delicate deep-sea organisms",
-    "paper_url": "https://www.semanticscholar.org/search?q=Shipboard%20design%20and%20fabrication%20of%20custom%203D-printed%20soft%20robotic%20manipulators%20for%20the%20investigation%20of%20delicate%20deep-sea%20organisms",
-    "github_url": "https://github.com/search?q=Shipboard+design+and+fabrication+of+custom+3D-printed+soft+robotic+manipulators+for+the+investigation+of+delicate+deep-sea+organisms&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1371/journal.pone.0200386",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "phung2023enhancing": {
     "title": "Enhancing scientific exploration of the deep sea through shared autonomy in remote manipulation",
-    "paper_url": "https://www.semanticscholar.org/search?q=Enhancing%20scientific%20exploration%20of%20the%20deep%20sea%20through%20shared%20autonomy%20in%20remote%20manipulation",
-    "github_url": "https://github.com/search?q=Enhancing+scientific+exploration+of+the+deep+sea+through+shared+autonomy+in+remote+manipulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.adi5227",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "sahoo2019advancements": {
     "title": "Advancements in the field of autonomous underwater vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=Advancements%20in%20the%20field%20of%20autonomous%20underwater%20vehicle",
-    "github_url": "https://github.com/search?q=Advancements+in+the+field+of+autonomous+underwater+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2019.04.011",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "ewart1981observation": {
     "title": "An observation of the horizontal and vertical diffusion of a passive tracer in the deep ocean",
-    "paper_url": "https://www.semanticscholar.org/search?q=An%20observation%20of%20the%20horizontal%20and%20vertical%20diffusion%20of%20a%20passive%20tracer%20in%20the%20deep%20ocean",
-    "github_url": "https://github.com/search?q=An+observation+of+the+horizontal+and+vertical+diffusion+of+a+passive+tracer+in+the+deep+ocean&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1029/JC086iC11p10974",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "bellingham1994second": {
     "title": "A second generation survey AUV",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20second%20generation%20survey%20AUV",
-    "github_url": "https://github.com/search?q=A+second+generation+survey+AUV&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/auv.1994.518619",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "allen1997remus": {
     "title": "REMUS: a small, low cost AUV; system description, field trials and performance results",
-    "paper_url": "https://www.semanticscholar.org/search?q=REMUS%3A%20a%20small%2C%20low%20cost%20AUV%3B%20system%20description%2C%20field%20trials%20and%20performance%20results",
-    "github_url": "https://github.com/search?q=REMUS%3A+a+small%2C+low+cost+AUV%3B+system+description%2C+field+trials+and+performance+results&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.1997.624126",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "marthiniussen2004hugin": {
     "title": "HUGIN-AUV concept and operational experiences to date",
-    "paper_url": "https://www.semanticscholar.org/search?q=HUGIN-AUV%20concept%20and%20operational%20experiences%20to%20date",
-    "github_url": "https://github.com/search?q=HUGIN-AUV+concept+and+operational+experiences+to+date&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.2004.1405571",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "jenkins2010observations": {
     "title": "Observations beneath Pine Island Glacier in West Antarctica and implications for its retreat",
-    "paper_url": "https://www.semanticscholar.org/search?q=Observations%20beneath%20Pine%20Island%20Glacier%20in%20West%20Antarctica%20and%20implications%20for%20its%20retreat",
-    "github_url": "https://github.com/search?q=Observations+beneath+Pine+Island+Glacier+in+West+Antarctica+and+implications+for+its+retreat&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/ngeo890",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "feng2021development": {
     "title": "Development of deep-sea autonomous underwater vehicle and its applications in resource survey",
-    "paper_url": "https://www.semanticscholar.org/search?q=Development%20of%20deep-sea%20autonomous%20underwater%20vehicle%20and%20its%20applications%20in%20resource%20survey",
-    "github_url": "https://github.com/search?q=Development+of+deep-sea+autonomous+underwater+vehicle+and+its+applications+in+resource+survey&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.11817/j.ysxb.1004.0609.2021-37984",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "wu2019hydrothermal": {
     "title": "A hydrothermal investigation system for the Qianlong-II autonomous underwater vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20hydrothermal%20investigation%20system%20for%20the%20Qianlong-II%20autonomous%20underwater%20vehicle",
-    "github_url": "https://github.com/search?q=A+hydrothermal+investigation+system+for+the+Qianlong-II+autonomous+underwater+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1007/s13131-019-1408-4",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "hobson2012tethys": {
     "title": "Tethys-class long range AUVs-extending the endurance of propeller-driven cruising AUVs from days to weeks",
-    "paper_url": "https://www.semanticscholar.org/search?q=Tethys-class%20long%20range%20AUVs-extending%20the%20endurance%20of%20propeller-driven%20cruising%20AUVs%20from%20days%20to%20weeks",
-    "github_url": "https://github.com/search?q=Tethys-class+long+range+AUVs-extending+the+endurance+of+propeller-driven+cruising+AUVs+from+days+to+weeks&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/AUV.2012.6380735",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "bradley2001power": {
     "title": "Power systems for autonomous underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=Power%20systems%20for%20autonomous%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=Power+systems+for+autonomous+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/48.972089",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "bowen2009nereus": {
     "title": "The Nereus hybrid underwater robotic vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=The%20Nereus%20hybrid%20underwater%20robotic%20vehicle",
-    "github_url": "https://github.com/search?q=The+Nereus+hybrid+underwater+robotic+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3723/ut.28.079",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "bowen2009field": {
     "title": "Field trials of the Nereus hybrid underwater robotic vehicle in the Challenger Deep of the Mariana Trench",
-    "paper_url": "https://doi.org/10.1109/OCEANS.2004.1405555",
-    "github_url": "https://github.com/search?q=Field+trials+of+the+Nereus+hybrid+underwater+robotic+vehicle+in+the+Challenger+Deep+of+the+Mariana+Trench&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.23919/OCEANS.2009.5422311",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "jakuba2018teleoperation": {
     "title": "Teleoperation and robotics under ice: Implications for planetary exploration",
-    "paper_url": "https://www.semanticscholar.org/search?q=Teleoperation%20and%20robotics%20under%20ice%3A%20Implications%20for%20planetary%20exploration",
-    "github_url": "https://github.com/search?q=Teleoperation+and+robotics+under+ice%3A+Implications+for+planetary+exploration&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/aero.2018.8396587",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "wang2024haidou": {
     "title": "The Haidou-1 hybrid underwater vehicle for the Mariana Trench science exploration to 10,908 m depth",
-    "paper_url": "https://www.semanticscholar.org/search?q=The%20Haidou-1%20hybrid%20underwater%20vehicle%20for%20the%20Mariana%20Trench%20science%20exploration%20to%2010%2C908%20m%20depth",
-    "github_url": "https://github.com/search?q=The+Haidou-1+hybrid+underwater+vehicle+for+the+Mariana+Trench+science+exploration+to+10%2C908+m+depth&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1002/rob.22307",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "yoerger2021hybrid": {
     "title": "A hybrid underwater robot for multidisciplinary investigation of the ocean twilight zone",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20hybrid%20underwater%20robot%20for%20multidisciplinary%20investigation%20of%20the%20ocean%20twilight%20zone",
-    "github_url": "https://github.com/search?q=A+hybrid+underwater+robot+for+multidisciplinary+investigation+of+the+ocean+twilight+zone&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.abe1901",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "rudnick2016ocean": {
     "title": "Ocean research enabled by underwater gliders",
     "paper_url": "https://doi.org/10.1146/annurev-marine-122414-033913",
-    "github_url": "https://github.com/search?q=Ocean+research+enabled+by+underwater+gliders&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "webb2001slocum": {
     "title": "SLOCUM: An underwater glider propelled by environmental energy",
-    "paper_url": "https://www.semanticscholar.org/search?q=SLOCUM%3A%20An%20underwater%20glider%20propelled%20by%20environmental%20energy",
-    "github_url": "https://github.com/search?q=SLOCUM%3A+An+underwater+glider+propelled+by+environmental+energy&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/48.972077",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "sherman2001autonomous": {
     "title": "The autonomous underwater glider\" Spray\"",
-    "paper_url": "https://doi.org/10.3390/jmse13091737",
-    "github_url": "https://github.com/search?q=The+autonomous+underwater+glider%22+Spray%22&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/48.972076",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "eriksen2001seaglider": {
     "title": "Seaglider: A long-range autonomous underwater vehicle for oceanographic research",
-    "paper_url": "https://doi.org/10.3390/jmse13091737",
-    "github_url": "https://github.com/search?q=Seaglider%3A+A+long-range+autonomous+underwater+vehicle+for+oceanographic+research&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/48.972073",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "glenn2011trans": {
     "title": "The Trans-Atlantic Slocum glider expeditions: A catalyst for undergraduate participation in ocean science and technology",
-    "paper_url": "https://www.semanticscholar.org/search?q=The%20Trans-Atlantic%20Slocum%20glider%20expeditions%3A%20A%20catalyst%20for%20undergraduate%20participation%20in%20ocean%20science%20and%20technology",
-    "github_url": "https://github.com/search?q=The+Trans-Atlantic+Slocum+glider+expeditions%3A+A+catalyst+for+undergraduate+participation+in+ocean+science+and+technology&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.4031/MTSJ.45.1.12",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "tan2025design": {
     "title": "{Design optimization and experiments of composite structure based pressure hull for full-ocean-depth underwater vehicles}",
     "paper_url": "https://doi.org/10.3390/jmse13091737",
-    "github_url": "https://github.com/search?q=%7BDesign+optimization+and+experiments+of+composite+structure+based+pressure+hull+for+full-ocean-depth+underwater+vehicles%7D&type=repositories"
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "triantafyllou1993optimal": {
     "title": "Optimal thrust development in oscillating foils with application to fish propulsion",
-    "paper_url": "https://www.semanticscholar.org/search?q=Optimal%20thrust%20development%20in%20oscillating%20foils%20with%20application%20to%20fish%20propulsion",
-    "github_url": "https://github.com/search?q=Optimal+thrust+development+in+oscillating+foils+with+application+to+fish+propulsion&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1006/jfls.1993.1012",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhong2021tunable": {
     "title": "Tunable stiffness enables fast and efficient swimming in fish-like robots",
-    "paper_url": "https://www.semanticscholar.org/search?q=Tunable%20stiffness%20enables%20fast%20and%20efficient%20swimming%20in%20fish-like%20robots",
-    "github_url": "https://github.com/search?q=Tunable+stiffness+enables+fast+and+efficient+swimming+in+fish-like+robots&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.abe4088",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhu2019tuna": {
     "title": "Tuna robotics: A high-frequency experimental platform exploring the performance space of swimming fishes",
-    "paper_url": "https://www.semanticscholar.org/search?q=Tuna%20robotics%3A%20A%20high-frequency%20experimental%20platform%20exploring%20the%20performance%20space%20of%20swimming%20fishes",
-    "github_url": "https://github.com/search?q=Tuna+robotics%3A+A+high-frequency+experimental+platform+exploring+the+performance+space+of+swimming+fishes&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.aax4615",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhang2026bionic": {
     "title": "Bionic jellyfish robot achieving enhanced steering maneuverability through asymmetric tentacles",
-    "paper_url": "https://www.semanticscholar.org/search?q=Bionic%20jellyfish%20robot%20achieving%20enhanced%20steering%20maneuverability%20through%20asymmetric%20tentacles",
-    "github_url": "https://github.com/search?q=Bionic+jellyfish+robot+achieving+enhanced+steering+maneuverability+through+asymmetric+tentacles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1177/02783649251377101",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "kruusmaa2014filose": {
     "title": "Filose for svenning: A flow sensing bioinspired robot",
-    "paper_url": "https://www.semanticscholar.org/search?q=Filose%20for%20svenning%3A%20A%20flow%20sensing%20bioinspired%20robot",
-    "github_url": "https://github.com/search?q=Filose+for+svenning%3A+A+flow+sensing+bioinspired+robot&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/mra.2014.2322287",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "nie2026bioinspired": {
     "title": "Bioinspired perception: Advancements for underwater robots",
-    "paper_url": "https://www.semanticscholar.org/search?q=Bioinspired%20perception%3A%20Advancements%20for%20underwater%20robots",
-    "github_url": "https://github.com/search?q=Bioinspired+perception%3A+Advancements+for+underwater+robots&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2026.125943",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "katzschmann2018exploration": {
     "title": "Exploration of underwater life with an acoustically controlled soft robotic fish",
-    "paper_url": "https://www.semanticscholar.org/search?q=Exploration%20of%20underwater%20life%20with%20an%20acoustically%20controlled%20soft%20robotic%20fish",
-    "github_url": "https://github.com/search?q=Exploration+of+underwater+life+with+an+acoustically+controlled+soft+robotic+fish&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.aar3449",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "liljeback2017eelume": {
     "title": "Eelume: A flexible and subsea resident IMR vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=Eelume%3A%20A%20flexible%20and%20subsea%20resident%20IMR%20vehicle",
-    "github_url": "https://github.com/search?q=Eelume%3A+A+flexible+and+subsea+resident+IMR+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceanse.2017.8084826",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "thandiackal2021emergence": {
     "title": "Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing",
-    "paper_url": "https://www.semanticscholar.org/search?q=Emergence%20of%20robust%20self-organized%20undulatory%20swimming%20based%20on%20local%20hydrodynamic%20force%20sensing",
-    "github_url": "https://github.com/search?q=Emergence+of+robust+self-organized+undulatory+swimming+based+on+local+hydrodynamic+force+sensing&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.abf6354",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "lee2025realizing": {
     "title": "Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics",
     "paper_url": "https://arxiv.org/abs/2506.05012",
-    "github_url": "https://github.com/search?q=Realizing+Robotic+Swimming+with+Unified+Fluid-Robot+Multiphysics&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "jun2015experience": {
     "title": "Experience on underwater artefact search using underwater walking robot Crabster CR200",
-    "paper_url": "https://www.semanticscholar.org/search?q=Experience%20on%20underwater%20artefact%20search%20using%20underwater%20walking%20robot%20Crabster%20CR200",
-    "github_url": "https://github.com/search?q=Experience+on+underwater+artefact+search+using+underwater+walking+robot+Crabster+CR200&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.23919/oceans.2015.7404618",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "picardi2020bioinspired": {
     "title": "Bioinspired underwater legged robot for seabed exploration with low environmental disturbance",
-    "paper_url": "https://www.semanticscholar.org/search?q=Bioinspired%20underwater%20legged%20robot%20for%20seabed%20exploration%20with%20low%20environmental%20disturbance",
-    "github_url": "https://github.com/search?q=Bioinspired+underwater+legged+robot+for+seabed+exploration+with+low+environmental+disturbance&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.aaz1012",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "wu2024underwater": {
     "title": "An underwater biomimetic robot that can swim, bipedal walk and grasp",
-    "paper_url": "https://www.semanticscholar.org/search?q=An%20underwater%20biomimetic%20robot%20that%20can%20swim%2C%20bipedal%20walk%20and%20grasp",
-    "github_url": "https://github.com/search?q=An+underwater+biomimetic+robot+that+can+swim%2C+bipedal+walk+and+grasp&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1007/s42235-024-00494-7",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "aguirregomezcorta2026review": {
     "title": "A review and case study on Underwater Legged Robot simulation",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20review%20and%20case%20study%20on%20Underwater%20Legged%20Robot%20simulation",
-    "github_url": "https://github.com/search?q=A+review+and+case+study+on+Underwater+Legged+Robot+simulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2026.127084",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "li2025numerical": {
     "title": "Numerical investigation of long-term sinkage behavior of underwater landing robots on seabed sediments",
-    "paper_url": "https://www.semanticscholar.org/search?q=Numerical%20investigation%20of%20long-term%20sinkage%20behavior%20of%20underwater%20landing%20robots%20on%20seabed%20sediments",
-    "github_url": "https://github.com/search?q=Numerical+investigation+of+long-term+sinkage+behavior+of+underwater+landing+robots+on+seabed+sediments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.120235",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "gruber2022advances": {
     "title": "Advances and future outlooks in soft robotics for minimally invasive marine biology",
-    "paper_url": "https://www.semanticscholar.org/search?q=Advances%20and%20future%20outlooks%20in%20soft%20robotics%20for%20minimally%20invasive%20marine%20biology",
-    "github_url": "https://github.com/search?q=Advances+and+future+outlooks+in+soft+robotics+for+minimally+invasive+marine+biology&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.abm6807",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "xie2023octopus": {
     "title": "Octopus-inspired sensorized soft arm for environmental interaction",
-    "paper_url": "https://www.semanticscholar.org/search?q=Octopus-inspired%20sensorized%20soft%20arm%20for%20environmental%20interaction",
-    "github_url": "https://github.com/search?q=Octopus-inspired+sensorized+soft+arm+for+environmental+interaction&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/scirobotics.adh7852",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "frey2022octopus": {
     "title": "Octopus-inspired adhesive skins for intelligent and rapidly switchable underwater adhesion",
-    "paper_url": "https://www.semanticscholar.org/search?q=Octopus-inspired%20adhesive%20skins%20for%20intelligent%20and%20rapidly%20switchable%20underwater%20adhesion",
-    "github_url": "https://github.com/search?q=Octopus-inspired+adhesive+skins+for+intelligent+and+rapidly+switchable+underwater+adhesion&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1126/sciadv.abq1905",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "del2026peripheral": {
     "title": "Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping",
-    "paper_url": "https://doi.org/10.55417/fr.2022045",
-    "github_url": "https://github.com/search?q=Peripheral+control+enabled+by+distributed+sensing+in+an+octopus-inspired+soft+robotic+arm+for+autonomous+underwater+grasping&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1038/s42256-026-01230-y",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "li2021self": {
     "title": "Self-powered soft robot in the Mariana Trench",
-    "paper_url": "https://www.semanticscholar.org/search?q=Self-powered%20soft%20robot%20in%20the%20Mariana%20Trench",
-    "github_url": "https://github.com/search?q=Self-powered+soft+robot+in+the+Mariana+Trench&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41586-020-03153-z",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "pan2025miniature": {
     "title": "Miniature deep-sea morphable robot with multimodal locomotion",
     "paper_url": "https://doi.org/10.1126/scirobotics.adp7821",
-    "github_url": "https://github.com/search?q=Miniature+deep-sea+morphable+robot+with+multimodal+locomotion&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "shi2025biomimetic": {
     "title": "Biomimetic underwater soft snake robot: Self-motion sensing and online gait control",
-    "paper_url": "https://www.semanticscholar.org/search?q=Biomimetic%20underwater%20soft%20snake%20robot%3A%20Self-motion%20sensing%20and%20online%20gait%20control",
-    "github_url": "https://github.com/search?q=Biomimetic+underwater+soft+snake+robot%3A+Self-motion+sensing+and+online+gait+control&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tro.2025.3530349",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "nakajima2015information": {
     "title": "Information processing via physical soft body",
-    "paper_url": "https://www.semanticscholar.org/search?q=Information%20processing%20via%20physical%20soft%20body",
-    "github_url": "https://github.com/search?q=Information+processing+via+physical+soft+body&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/srep10487",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "ribas2011girona": {
     "title": "Girona 500 AUV: From survey to intervention",
-    "paper_url": "https://www.semanticscholar.org/search?q=Girona%20500%20AUV%3A%20From%20survey%20to%20intervention",
-    "github_url": "https://github.com/search?q=Girona+500+AUV%3A+From+survey+to+intervention&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tmech.2011.2174065",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "manley2018aquanaut": {
     "title": "Aquanaut: A new tool for subsea inspection and intervention",
-    "paper_url": "https://www.semanticscholar.org/search?q=Aquanaut%3A%20A%20new%20tool%20for%20subsea%20inspection%20and%20intervention",
-    "github_url": "https://github.com/search?q=Aquanaut%3A+A+new+tool+for+subsea+inspection+and+intervention&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.2018.8604508",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "ackerman2019aquanaut": {
     "title": "{Meet Aquanaut, the underwater transformer}",
     "paper_url": "https://spectrum.ieee.org/meet-aquanaut-the-underwater-transformer",
-    "github_url": "https://github.com/search?q=%7BMeet+Aquanaut%2C+the+underwater+transformer%7D&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "baines2022multi": {
     "title": "Multi-environment robotic transitions through adaptive morphogenesis",
-    "paper_url": "https://www.semanticscholar.org/search?q=Multi-environment%20robotic%20transitions%20through%20adaptive%20morphogenesis",
-    "github_url": "https://github.com/search?q=Multi-environment+robotic+transitions+through+adaptive+morphogenesis&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41586-022-05188-w",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "zheng2025rs": {
     "title": "RS-ModCubes: Self-reconfigurable, scalable, modular cubic robots for underwater operations",
-    "paper_url": "https://www.semanticscholar.org/search?q=RS-ModCubes%3A%20Self-reconfigurable%2C%20scalable%2C%20modular%20cubic%20robots%20for%20underwater%20operations",
-    "github_url": "https://github.com/search?q=RS-ModCubes%3A+Self-reconfigurable%2C+scalable%2C+modular+cubic+robots+for+underwater+operations&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://dblp.org/rec/journals/ral/ZhengDHMMZZF25.html",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "kalwa2015morph": {
     "title": "The morph project: Actual results",
-    "paper_url": "https://www.semanticscholar.org/search?q=The%20morph%20project%3A%20Actual%20results",
-    "github_url": "https://github.com/search?q=The+morph+project%3A+Actual+results&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/OCEANS-GENOVA.2015.7271714",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "schettini2010underwater": {
     "title": "Underwater image processing: state of the art of restoration and image enhancement methods",
     "paper_url": "https://doi.org/10.1155/2010/746052",
-    "github_url": "https://github.com/search?q=Underwater+image+processing%3A+state+of+the+art+of+restoration+and+image+enhancement+methods&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "akkaynak2018revised": {
     "title": "A revised underwater image formation model",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20revised%20underwater%20image%20formation%20model",
-    "github_url": "https://github.com/search?q=A+revised+underwater+image+formation+model&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/cvpr.2018.00703",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "lurton2002introduction": {
     "title": "An introduction to underwater acoustics: principles and applications",
-    "paper_url": "https://www.semanticscholar.org/search?q=An%20introduction%20to%20underwater%20acoustics%3A%20principles%20and%20applications",
-    "github_url": "https://github.com/search?q=An+introduction+to+underwater+acoustics%3A+principles+and+applications&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1002/9780470061617",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "fossen2021handbook": {
     "title": "Handbook of marine craft hydrodynamics and motion control",
-    "paper_url": "https://www.semanticscholar.org/search?q=Handbook%20of%20marine%20craft%20hydrodynamics%20and%20motion%20control",
-    "github_url": "https://github.com/search?q=Handbook+of+marine+craft+hydrodynamics+and+motion+control&type=repositories",
+    "paper_url": "https://doi.org/10.1002/9781119994138",
+    "github_url": null,
     "crossref_score": 0.432,
-    "paper_url_source": "paper-search-fallback"
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "uwSun2025": {
     "title": "A review of touching-based underwater robotic perception and manipulation",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20review%20of%20touching-based%20underwater%20robotic%20perception%20and%20manipulation",
-    "github_url": "https://github.com/search?q=A+review+of+touching-based+underwater+robotic+perception+and+manipulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/machines13010041",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "ding2024robust": {
     "title": "Robust visual-based localization and mapping for underwater vehicles: A survey",
-    "paper_url": "https://www.semanticscholar.org/search?q=Robust%20visual-based%20localization%20and%20mapping%20for%20underwater%20vehicles%3A%20A%20survey",
-    "github_url": "https://github.com/search?q=Robust+visual-based+localization+and+mapping+for+underwater+vehicles%3A+A+survey&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.119274",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "ferrera2019aqualoc": {
     "title": "AQUALOC: An underwater dataset for visual--inertial--pressure localization",
-    "paper_url": "https://www.semanticscholar.org/search?q=AQUALOC%3A%20An%20underwater%20dataset%20for%20visual--inertial--pressure%20localization",
-    "github_url": "https://github.com/search?q=AQUALOC%3A+An+underwater+dataset+for+visual--inertial--pressure+localization&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1177/0278364919883346",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "song2025oceansim": {
     "title": "Oceansim: A gpu-accelerated underwater robot perception simulation framework",
-    "paper_url": "https://www.semanticscholar.org/search?q=Oceansim%3A%20A%20gpu-accelerated%20underwater%20robot%20perception%20simulation%20framework",
-    "github_url": "https://github.com/search?q=Oceansim%3A+A+gpu-accelerated+underwater+robot+perception+simulation+framework&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://arxiv.org/abs/2503.01074",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "ancuti2017color": {
     "title": "Color balance and fusion for underwater image enhancement",
-    "paper_url": "https://www.semanticscholar.org/search?q=Color%20balance%20and%20fusion%20for%20underwater%20image%20enhancement",
-    "github_url": "https://github.com/search?q=Color+balance+and+fusion+for+underwater+image+enhancement&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tip.2017.2759252",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "akkaynak2019sea": {
     "title": "Sea-thru: A method for removing water from underwater images",
-    "paper_url": "https://www.semanticscholar.org/search?q=Sea-thru%3A%20A%20method%20for%20removing%20water%20from%20underwater%20images",
-    "github_url": "https://github.com/search?q=Sea-thru%3A+A+method+for+removing+water+from+underwater+images&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/cvpr.2019.00178",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "li2019underwater": {
     "title": "An underwater image enhancement benchmark dataset and beyond",
-    "paper_url": "https://www.semanticscholar.org/search?q=An%20underwater%20image%20enhancement%20benchmark%20dataset%20and%20beyond",
-    "github_url": "https://github.com/search?q=An+underwater+image+enhancement+benchmark+dataset+and+beyond&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tip.2019.2955241",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "levy2023seathru": {
     "title": "Seathru-nerf: Neural radiance fields in scattering media",
-    "paper_url": "https://www.semanticscholar.org/search?q=Seathru-nerf%3A%20Neural%20radiance%20fields%20in%20scattering%20media",
-    "github_url": "https://github.com/search?q=Seathru-nerf%3A+Neural+radiance+fields+in+scattering+media&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/cvpr52729.2023.00014",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yang2025seasplat": {
     "title": "Seasplat: Representing underwater scenes with 3d gaussian splatting and a physically grounded image formation model",
-    "paper_url": "https://www.semanticscholar.org/search?q=Seasplat%3A%20Representing%20underwater%20scenes%20with%203d%20gaussian%20splatting%20and%20a%20physically%20grounded%20image%20formation%20model",
-    "github_url": "https://github.com/search?q=Seasplat%3A+Representing+underwater+scenes+with+3d+gaussian+splatting+and+a+physically+grounded+image+formation+model&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://arxiv.org/abs/2409.17345",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "li2025watersplatting": {
     "title": "Watersplatting: Fast underwater 3d scene reconstruction using gaussian splatting",
-    "paper_url": "https://www.semanticscholar.org/search?q=Watersplatting%3A%20Fast%20underwater%203d%20scene%20reconstruction%20using%20gaussian%20splatting",
-    "github_url": "https://github.com/search?q=Watersplatting%3A+Fast+underwater+3d+scene+reconstruction+using+gaussian+splatting&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://arxiv.org/abs/2408.08206",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "zhou2025spatial": {
     "title": "Spatial residual for underwater object detection",
-    "paper_url": "https://www.semanticscholar.org/search?q=Spatial%20residual%20for%20underwater%20object%20detection",
-    "github_url": "https://github.com/search?q=Spatial+residual+for+underwater+object+detection&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tpami.2025.3548652",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhou2026semantic": {
     "title": "Semantic contrast for domain-robust underwater image quality assessment",
     "paper_url": "https://doi.org/10.1109/tpami.2026.3654426",
-    "github_url": "https://github.com/search?q=Semantic+contrast+for+domain-robust+underwater+image+quality+assessment&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhou2026self": {
     "title": "Self-MAR: Self-Supervised Multi-Stage Autoregressive Model for Water-Related Optical Image Enhancement",
-    "paper_url": "https://www.semanticscholar.org/search?q=Self-MAR%3A%20Self-Supervised%20Multi-Stage%20Autoregressive%20Model%20for%20Water-Related%20Optical%20Image%20Enhancement",
-    "github_url": "https://github.com/search?q=Self-MAR%3A+Self-Supervised+Multi-Stage+Autoregressive+Model+for+Water-Related+Optical+Image+Enhancement&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3744172",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "guerneve2018three": {
     "title": "Three-dimensional reconstruction of underwater objects using wide-aperture imaging SONAR",
     "paper_url": "https://doi.org/10.1002/rob.21783",
-    "github_url": "https://github.com/search?q=Three-dimensional+reconstruction+of+underwater+objects+using+wide-aperture+imaging+SONAR&type=repositories",
-    "crossref_score": 0.977
+    "github_url": null,
+    "crossref_score": 0.977,
+    "github_url_source": "unverified"
   },
   "cho2017auv": {
     "title": "AUV-based underwater 3-D point cloud generation using acoustic lens-based multibeam sonar",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV-based%20underwater%203-D%20point%20cloud%20generation%20using%20acoustic%20lens-based%20multibeam%20sonar",
-    "github_url": "https://github.com/search?q=AUV-based+underwater+3-D+point+cloud+generation+using+acoustic+lens-based+multibeam+sonar&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/joe.2017.2751139",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "joe2022probabilistic": {
     "title": "Probabilistic 3D reconstruction using two sonar devices",
-    "paper_url": "https://www.semanticscholar.org/search?q=Probabilistic%203D%20reconstruction%20using%20two%20sonar%20devices",
-    "github_url": "https://github.com/search?q=Probabilistic+3D+reconstruction+using+two+sonar+devices&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/s22062094",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "feng2024differentiable": {
     "title": "Differentiable space carving for 3D reconstruction using imaging sonar",
-    "paper_url": "https://www.semanticscholar.org/search?q=Differentiable%20space%20carving%20for%203D%20reconstruction%20using%20imaging%20sonar",
-    "github_url": "https://github.com/search?q=Differentiable+space+carving+for+3D+reconstruction+using+imaging+sonar&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/lra.2024.3469778",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "jaber2025mv3d": {
     "title": "MV3D: multi-view 3D reconstruction of objects using forward-looking sonar",
-    "paper_url": "https://www.semanticscholar.org/search?q=MV3D%3A%20multi-view%203D%20reconstruction%20of%20objects%20using%20forward-looking%20sonar",
-    "github_url": "https://github.com/search?q=MV3D%3A+multi-view+3D+reconstruction+of+objects+using+forward-looking+sonar&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://www.dfki.de/en/web/research/projects-and-publications/publication/16038",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "asadnia2015artificial": {
     "title": "Artificial fish skin of self-powered micro-electromechanical systems hair cells for sensing hydrodynamic flow phenomena",
-    "paper_url": "https://www.semanticscholar.org/search?q=Artificial%20fish%20skin%20of%20self-powered%20micro-electromechanical%20systems%20hair%20cells%20for%20sensing%20hydrodynamic%20flow%20phenomena",
-    "github_url": "https://github.com/search?q=Artificial+fish+skin+of+self-powered+micro-electromechanical+systems+hair+cells+for+sensing+hydrodynamic+flow+phenomena&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1098/rsif.2015.0322",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "devries2015distributed": {
     "title": "Distributed flow estimation and closed-loop control of an underwater vehicle with a multi-modal artificial lateral line",
-    "paper_url": "https://www.semanticscholar.org/search?q=Distributed%20flow%20estimation%20and%20closed-loop%20control%20of%20an%20underwater%20vehicle%20with%20a%20multi-modal%20artificial%20lateral%20line",
-    "github_url": "https://github.com/search?q=Distributed+flow+estimation+and+closed-loop+control+of+an+underwater+vehicle+with+a+multi-modal+artificial+lateral+line&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1088/1748-3190/10/2/025002",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "rodwell2022embodied": {
     "title": "Embodied hydrodynamic sensing and estimation using Koopman modes in an underwater environment",
-    "paper_url": "https://www.semanticscholar.org/search?q=Embodied%20hydrodynamic%20sensing%20and%20estimation%20using%20Koopman%20modes%20in%20an%20underwater%20environment",
-    "github_url": "https://github.com/search?q=Embodied+hydrodynamic+sensing+and+estimation+using+Koopman+modes+in+an+underwater+environment&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.23919/acc53348.2022.9867211",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "lin2020compliant": {
     "title": "Compliant underwater manipulator with integrated tactile sensor for nonlinear force feedback control of an SMA actuation system",
-    "paper_url": "https://www.semanticscholar.org/search?q=Compliant%20underwater%20manipulator%20with%20integrated%20tactile%20sensor%20for%20nonlinear%20force%20feedback%20control%20of%20an%20SMA%20actuation%20system",
-    "github_url": "https://github.com/search?q=Compliant+underwater+manipulator+with+integrated+tactile+sensor+for+nonlinear+force+feedback+control+of+an+SMA+actuation+system&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.sna.2020.112221",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "xu2022bio1": {
     "title": "A bio-inspired and self-powered triboelectric tactile sensor for underwater vehicle perception",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20bio-inspired%20and%20self-powered%20triboelectric%20tactile%20sensor%20for%20underwater%20vehicle%20perception",
-    "github_url": "https://github.com/search?q=A+bio-inspired+and+self-powered+triboelectric+tactile+sensor+for+underwater+vehicle+perception&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41528-022-00160-0",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "liu2023tactile": {
     "title": "Tactile sensing for soft robotic manipulators in 50 MPa hydrostatic pressure environments",
-    "paper_url": "https://www.semanticscholar.org/search?q=Tactile%20sensing%20for%20soft%20robotic%20manipulators%20in%2050%20MPa%20hydrostatic%20pressure%20environments",
-    "github_url": "https://github.com/search?q=Tactile+sensing+for+soft+robotic+manipulators+in+50+MPa+hydrostatic+pressure+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1002/aisy.202300296",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "li2024palm": {
     "title": "A palm-like 3D tactile sensor based on liquid-metal triboelectric nanogenerator for underwater robot gripper",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20palm-like%203D%20tactile%20sensor%20based%20on%20liquid-metal%20triboelectric%20nanogenerator%20for%20underwater%20robot%20gripper",
-    "github_url": "https://github.com/search?q=A+palm-like+3D+tactile+sensor+based+on+liquid-metal+triboelectric+nanogenerator+for+underwater+robot+gripper&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1007/s12274-024-6903-3",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "ma2025geluw": {
     "title": "GelUW: A novel underwater vision-based tactile sensor for geometry perception",
-    "paper_url": "https://www.semanticscholar.org/search?q=GelUW%3A%20A%20novel%20underwater%20vision-based%20tactile%20sensor%20for%20geometry%20perception",
-    "github_url": "https://github.com/search?q=GelUW%3A+A+novel+underwater+vision-based+tactile+sensor+for+geometry+perception&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/jas.2025.125450",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zheng2025bioinspired": {
     "title": "A bioinspired deep-sea iontronic skin for underwater robotic tactile sensing",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20bioinspired%20deep-sea%20iontronic%20skin%20for%20underwater%20robotic%20tactile%20sensing",
-    "github_url": "https://github.com/search?q=A+bioinspired+deep-sea+iontronic+skin+for+underwater+robotic+tactile+sensing&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41528-025-00508-2",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "rahman2022svin2": {
     "title": "SVIn2: A multi-sensor fusion-based underwater SLAM system",
-    "paper_url": "https://www.semanticscholar.org/search?q=SVIn2%3A%20A%20multi-sensor%20fusion-based%20underwater%20SLAM%20system",
-    "github_url": "https://github.com/search?q=SVIn2%3A+A+multi-sensor+fusion-based+underwater+SLAM+system&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1177/02783649221110259",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "cohen2022beamsnet": {
     "title": "BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation",
-    "paper_url": "https://www.semanticscholar.org/search?q=BeamsNet%3A%20A%20data-driven%20approach%20enhancing%20Doppler%20velocity%20log%20measurements%20for%20autonomous%20underwater%20vehicle%20navigation",
-    "github_url": "https://github.com/search?q=BeamsNet%3A+A+data-driven+approach+enhancing+Doppler+velocity+log+measurements+for+autonomous+underwater+vehicle+navigation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.engappai.2022.105216",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "qadri2024aoneus": {
     "title": "Aoneus: A neural rendering framework for acoustic-optical sensor fusion",
-    "paper_url": "https://www.semanticscholar.org/search?q=Aoneus%3A%20A%20neural%20rendering%20framework%20for%20acoustic-optical%20sensor%20fusion",
-    "github_url": "https://github.com/search?q=Aoneus%3A+A+neural+rendering+framework+for+acoustic-optical+sensor+fusion&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1145/3641519.3657446",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "qu2024z": {
     "title": "Z-splat: Z-axis Gaussian splatting for camera-sonar fusion",
-    "paper_url": "https://www.semanticscholar.org/search?q=Z-splat%3A%20Z-axis%20Gaussian%20splatting%20for%20camera-sonar%20fusion",
-    "github_url": "https://github.com/search?q=Z-splat%3A+Z-axis+Gaussian+splatting+for+camera-sonar+fusion&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tpami.2024.3462290",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "phung2025oasis": {
     "title": "OASIS: Real-time opti-acoustic sensing for intervention systems in unstructured environments",
-    "paper_url": "https://www.semanticscholar.org/search?q=OASIS%3A%20Real-time%20opti-acoustic%20sensing%20for%20intervention%20systems%20in%20unstructured%20environments",
-    "github_url": "https://github.com/search?q=OASIS%3A+Real-time+opti-acoustic+sensing+for+intervention+systems+in+unstructured+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/iros60139.2025.11246656",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "collado2025opti": {
     "title": "Opti-acoustic scene reconstruction in highly turbid underwater environments",
-    "paper_url": "https://www.semanticscholar.org/search?q=Opti-acoustic%20scene%20reconstruction%20in%20highly%20turbid%20underwater%20environments",
-    "github_url": "https://github.com/search?q=Opti-acoustic+scene+reconstruction+in+highly+turbid+underwater+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/iros60139.2025.11247733",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "cao2025oa": {
     "title": "OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=OA-Stereo%3A%20Self-Supervised%20Opti-Acoustic%20Stereo%20for%20Robust%203D%20Perception%20of%20Underwater%20Vehicles",
-    "github_url": "https://github.com/search?q=OA-Stereo%3A+Self-Supervised+Opti-Acoustic+Stereo+for+Robust+3D+Perception+of+Underwater+Vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/lra.2025.3605091",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "phung2026sonar": {
     "title": "Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments",
     "paper_url": "https://arxiv.org/abs/2603.13585",
-    "github_url": "https://github.com/search?q=Sonar-MASt3R%3A+Real-Time+Opti-Acoustic+Fusion+in+Turbid%2C+Unstructured+Environments&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "cieslak2019stonefish": {
     "title": "Stonefish: An advanced open-source simulation tool designed for marine robotics, with a ros interface",
-    "paper_url": "https://www.semanticscholar.org/search?q=Stonefish%3A%20An%20advanced%20open-source%20simulation%20tool%20designed%20for%20marine%20robotics%2C%20with%20a%20ros%20interface",
-    "github_url": "https://github.com/search?q=Stonefish%3A+An+advanced+open-source+simulation+tool+designed+for+marine+robotics%2C+with+a+ros+interface&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceanse.2019.8867434",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "potokar2022holoocean": {
     "title": "Holoocean: An underwater robotics simulator",
-    "paper_url": "https://www.semanticscholar.org/search?q=Holoocean%3A%20An%20underwater%20robotics%20simulator",
-    "github_url": "https://github.com/search?q=Holoocean%3A+An+underwater+robotics+simulator&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/icra46639.2022.9812353",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhang2022dave": {
     "title": "Dave aquatic virtual environment: Toward a general underwater robotics simulator",
     "paper_url": "https://doi.org/10.1109/auv53081.2022.9965808",
-    "github_url": "https://github.com/search?q=Dave+aquatic+virtual+environment%3A+Toward+a+general+underwater+robotics+simulator&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "chu2025marinegym": {
     "title": "Marinegym: A high-performance reinforcement learning platform for underwater robotics",
-    "paper_url": "https://www.semanticscholar.org/search?q=Marinegym%3A%20A%20high-performance%20reinforcement%20learning%20platform%20for%20underwater%20robotics",
-    "github_url": "https://github.com/search?q=Marinegym%3A+A+high-performance+reinforcement+learning+platform+for+underwater+robotics&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/iros60139.2025.11246146",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "islam2020fast": {
     "title": "Fast underwater image enhancement for improved visual perception",
-    "paper_url": "https://www.semanticscholar.org/search?q=Fast%20underwater%20image%20enhancement%20for%20improved%20visual%20perception",
-    "github_url": "https://github.com/search?q=Fast+underwater+image+enhancement+for+improved+visual+perception&type=repositories",
-    "crossref_error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/lra.2020.2974710",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "wu2025single": {
     "title": "Single-step latent diffusion for underwater image restoration",
-    "paper_url": "https://www.semanticscholar.org/search?q=Single-step%20latent%20diffusion%20for%20underwater%20image%20restoration",
-    "github_url": "https://github.com/search?q=Single-step+latent+diffusion+for+underwater+image+restoration&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tpami.2025.3599775",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yu2026uis": {
     "title": "UIS-Mamba++: Iterative Graph Scan and Hidden State Modulation for Robust Underwater Instance Segmentation",
-    "paper_url": "https://www.semanticscholar.org/search?q=UIS-Mamba%2B%2B%3A%20Iterative%20Graph%20Scan%20and%20Hidden%20State%20Modulation%20for%20Robust%20Underwater%20Instance%20Segmentation",
-    "github_url": "https://github.com/search?q=UIS-Mamba%2B%2B%3A+Iterative+Graph+Scan+and+Hidden+State+Modulation+for+Robust+Underwater+Instance+Segmentation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3765826",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "paull2013auv": {
     "title": "AUV navigation and localization: A review",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV%20navigation%20and%20localization%3A%20A%20review",
-    "github_url": "https://github.com/search?q=AUV+navigation+and+localization%3A+A+review&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/joe.2013.2278891",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "sung2020underwater": {
     "title": "Underwater-sonar-image-based 3D point cloud reconstruction for high data utilization and object classification using a neural network",
-    "paper_url": "https://www.semanticscholar.org/search?q=Underwater-sonar-image-based%203D%20point%20cloud%20reconstruction%20for%20high%20data%20utilization%20and%20object%20classification%20using%20a%20neural%20network",
-    "github_url": "https://github.com/search?q=Underwater-sonar-image-based+3D+point+cloud+reconstruction+for+high+data+utilization+and+object+classification+using+a+neural+network&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/electronics9111763",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yuan2017gelsight": {
     "title": "Gelsight: High-resolution robot tactile sensors for estimating geometry and force",
-    "paper_url": "https://www.semanticscholar.org/search?q=Gelsight%3A%20High-resolution%20robot%20tactile%20sensors%20for%20estimating%20geometry%20and%20force",
-    "github_url": "https://github.com/search?q=Gelsight%3A+High-resolution+robot+tactile+sensors+for+estimating+geometry+and+force&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/s17122762",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "kim2026two": {
     "title": "Two-Stage Probabilistic 3D Reconstruction of Underwater Objects via Range-Adaptive Sonar and Optical Fusion in Turbid Environments",
-    "paper_url": "https://www.semanticscholar.org/search?q=Two-Stage%20Probabilistic%203D%20Reconstruction%20of%20Underwater%20Objects%20via%20Range-Adaptive%20Sonar%20and%20Optical%20Fusion%20in%20Turbid%20Environments",
-    "github_url": "https://github.com/search?q=Two-Stage+Probabilistic+3D+Reconstruction+of+Underwater+Objects+via+Range-Adaptive+Sonar+and+Optical+Fusion+in+Turbid+Environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1007/s12555-026-00045-2",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yang2026underwater": {
     "title": "Underwater 3D reconstruction via uncertainty-aware binocular-sonar fusion and local transformation refinement",
-    "paper_url": "https://www.semanticscholar.org/search?q=Underwater%203D%20reconstruction%20via%20uncertainty-aware%20binocular-sonar%20fusion%20and%20local%20transformation%20refinement",
-    "github_url": "https://github.com/search?q=Underwater+3D+reconstruction+via+uncertainty-aware+binocular-sonar+fusion+and+local+transformation+refinement&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.26599/c2st.2026.9700005",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "petillot2019underwater": {
     "title": "Underwater robots: From remotely operated vehicles to intervention-autonomous underwater vehicles",
     "paper_url": "https://doi.org/10.1109/mra.2019.2908063",
-    "github_url": "https://github.com/search?q=Underwater+robots%3A+From+remotely+operated+vehicles+to+intervention-autonomous+underwater+vehicles&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zeng2015survey": {
     "title": "A survey on path planning for persistent autonomy of autonomous underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20survey%20on%20path%20planning%20for%20persistent%20autonomy%20of%20autonomous%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=A+survey+on+path+planning+for+persistent+autonomy+of+autonomous+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2015.10.007",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "he2025review": {
     "title": "A review of path following, trajectory tracking, and formation control for autonomous underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=A%20review%20of%20path%20following%2C%20trajectory%20tracking%2C%20and%20formation%20control%20for%20autonomous%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=A+review+of+path+following%2C+trajectory+tracking%2C+and+formation+control+for+autonomous+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/drones9040286",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "stojanovic2008underwater": {
     "title": "Underwater acoustic communications: Design considerations on the physical layer",
-    "paper_url": "https://www.semanticscholar.org/search?q=Underwater%20acoustic%20communications%3A%20Design%20considerations%20on%20the%20physical%20layer",
-    "github_url": "https://github.com/search?q=Underwater+acoustic+communications%3A+Design+considerations+on+the+physical+layer&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/wons.2008.4459349",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "webster2012advances": {
     "title": "Advances in single-beacon one-way-travel-time acoustic navigation for underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=Advances%20in%20single-beacon%20one-way-travel-time%20acoustic%20navigation%20for%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=Advances+in+single-beacon+one-way-travel-time+acoustic+navigation+for+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1177/0278364912446166",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "barkby2012bathymetric": {
     "title": "Bathymetric particle filter SLAM using trajectory maps",
-    "paper_url": "https://www.semanticscholar.org/search?q=Bathymetric%20particle%20filter%20SLAM%20using%20trajectory%20maps",
-    "github_url": "https://github.com/search?q=Bathymetric+particle+filter+SLAM+using+trajectory+maps&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1177/0278364912459666",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "kim2013real": {
     "title": "Real-time visual SLAM for autonomous underwater hull inspection using visual saliency",
-    "paper_url": "https://www.semanticscholar.org/search?q=Real-time%20visual%20SLAM%20for%20autonomous%20underwater%20hull%20inspection%20using%20visual%20saliency",
-    "github_url": "https://github.com/search?q=Real-time+visual+SLAM+for+autonomous+underwater+hull+inspection+using+visual+saliency&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tro.2012.2235699",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "saback2019nonlinear": {
     "title": "Nonlinear model predictive control applied to an autonomous underwater vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=Nonlinear%20model%20predictive%20control%20applied%20to%20an%20autonomous%20underwater%20vehicle",
-    "github_url": "https://github.com/search?q=Nonlinear+model+predictive+control+applied+to+an+autonomous+underwater+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/joe.2019.2919860",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "ramos2018lagrangian": {
     "title": "Lagrangian coherent structure assisted path planning for transoceanic autonomous underwater vehicle missions",
-    "paper_url": "https://www.semanticscholar.org/search?q=Lagrangian%20coherent%20structure%20assisted%20path%20planning%20for%20transoceanic%20autonomous%20underwater%20vehicle%20missions",
-    "github_url": "https://github.com/search?q=Lagrangian+coherent+structure+assisted+path+planning+for+transoceanic+autonomous+underwater+vehicle+missions&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41598-018-23028-8",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "hernandez2019online": {
     "title": "Online motion planning for unexplored underwater environments using autonomous underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=Online%20motion%20planning%20for%20unexplored%20underwater%20environments%20using%20autonomous%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=Online+motion+planning+for+unexplored+underwater+environments+using+autonomous+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1002/rob.21827",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "vidal2020multisensor": {
     "title": "Multisensor online 3D view planning for autonomous underwater exploration",
-    "paper_url": "https://www.semanticscholar.org/search?q=Multisensor%20online%203D%20view%20planning%20for%20autonomous%20underwater%20exploration",
-    "github_url": "https://github.com/search?q=Multisensor+online+3D+view+planning+for+autonomous+underwater+exploration&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1002/rob.21951",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "carlucho2018adaptive": {
     "title": "Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=Adaptive%20low-level%20control%20of%20autonomous%20underwater%20vehicles%20using%20deep%20reinforcement%20learning",
-    "github_url": "https://github.com/search?q=Adaptive+low-level+control+of+autonomous+underwater+vehicles+using+deep+reinforcement+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.robot.2018.05.016",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "carlucho2018auv": {
     "title": "AUV position tracking control using end-to-end deep reinforcement learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV%20position%20tracking%20control%20using%20end-to-end%20deep%20reinforcement%20learning",
-    "github_url": "https://github.com/search?q=AUV+position+tracking+control+using+end-to-end+deep+reinforcement+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/oceans.2018.8604791",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "sun2020auv": {
     "title": "AUV 3D Path Planning Based on the Improved Hierarchical Deep Q Network.",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV%203D%20Path%20Planning%20Based%20on%20the%20Improved%20Hierarchical%20Deep%20Q%20Network.",
-    "github_url": "https://github.com/search?q=AUV+3D+Path+Planning+Based+on+the+Improved+Hierarchical+Deep+Q+Network.&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3390/jmse8020145",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "manderson2020vision": {
     "title": "Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles",
     "paper_url": "https://arxiv.org/abs/2006.16235",
-    "github_url": "https://github.com/search?q=Vision-based+goal-conditioned+policies+for+underwater+navigation+in+the+presence+of+obstacles&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "havenstrom2021deep": {
     "title": "Deep reinforcement learning controller for 3D path following and collision avoidance by autonomous underwater vehicles",
-    "paper_url": "https://www.semanticscholar.org/search?q=Deep%20reinforcement%20learning%20controller%20for%203D%20path%20following%20and%20collision%20avoidance%20by%20autonomous%20underwater%20vehicles",
-    "github_url": "https://github.com/search?q=Deep+reinforcement+learning+controller+for+3D+path+following+and+collision+avoidance+by+autonomous+underwater+vehicles&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.3389/frobt.2020.566037",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "chu2022path": {
     "title": "Path planning based on deep reinforcement learning for autonomous underwater vehicles under ocean current disturbance",
-    "paper_url": "https://www.semanticscholar.org/search?q=Path%20planning%20based%20on%20deep%20reinforcement%20learning%20for%20autonomous%20underwater%20vehicles%20under%20ocean%20current%20disturbance",
-    "github_url": "https://github.com/search?q=Path+planning+based+on+deep+reinforcement+learning+for+autonomous+underwater+vehicles+under+ocean+current+disturbance&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tiv.2022.3153352",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhang2022auv": {
     "title": "AUV path tracking with real-time obstacle avoidance via reinforcement learning under adaptive constraints",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV%20path%20tracking%20with%20real-time%20obstacle%20avoidance%20via%20reinforcement%20learning%20under%20adaptive%20constraints",
-    "github_url": "https://github.com/search?q=AUV+path+tracking+with+real-time+obstacle+avoidance+via+reinforcement+learning+under+adaptive+constraints&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2022.111453",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "jiang2022generative": {
     "title": "Generative adversarial interactive imitation learning for path following of autonomous underwater vehicle",
-    "paper_url": "https://www.semanticscholar.org/search?q=Generative%20adversarial%20interactive%20imitation%20learning%20for%20path%20following%20of%20autonomous%20underwater%20vehicle",
-    "github_url": "https://github.com/search?q=Generative+adversarial+interactive+imitation+learning+for+path+following+of+autonomous+underwater+vehicle&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2022.111971",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yang2022intelligent": {
     "title": "Intelligent path planning of underwater robot based on reinforcement learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=Intelligent%20path%20planning%20of%20underwater%20robot%20based%20on%20reinforcement%20learning",
-    "github_url": "https://github.com/search?q=Intelligent+path+planning+of+underwater+robot+based+on+reinforcement+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/tase.2022.3190901",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhang2023auv": {
     "title": "AUV 3D docking control using deep reinforcement learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=AUV%203D%20docking%20control%20using%20deep%20reinforcement%20learning",
-    "github_url": "https://github.com/search?q=AUV+3D+docking+control+using+deep+reinforcement+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2023.115021",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "chen2024imitation": {
     "title": "Imitation learning from imperfect demonstrations for AUV path tracking and obstacle avoidance",
-    "paper_url": "https://www.semanticscholar.org/search?q=Imitation%20learning%20from%20imperfect%20demonstrations%20for%20AUV%20path%20tracking%20and%20obstacle%20avoidance",
-    "github_url": "https://github.com/search?q=Imitation+learning+from+imperfect+demonstrations+for+AUV+path+tracking+and+obstacle+avoidance&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.117287",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "tang2024path": {
     "title": "Path planning of autonomous underwater vehicle in unknown environment based on improved deep reinforcement learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=Path%20planning%20of%20autonomous%20underwater%20vehicle%20in%20unknown%20environment%20based%20on%20improved%20deep%20reinforcement%20learning",
-    "github_url": "https://github.com/search?q=Path+planning+of+autonomous+underwater+vehicle+in+unknown+environment+based+on+improved+deep+reinforcement+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.117547",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "lin2024uivnav": {
     "title": "Uivnav: Underwater information-driven vision-based navigation via imitation learning",
     "paper_url": "https://doi.org/10.1109/icra57147.2024.10611203",
-    "github_url": "https://github.com/search?q=Uivnav%3A+Underwater+information-driven+vision-based+navigation+via+imitation+learning&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "yang2024oceanplan": {
     "title": "Oceanplan: Hierarchical planning and replanning for natural language auv piloting in large-scale unexplored ocean environments",
-    "paper_url": "https://www.semanticscholar.org/search?q=Oceanplan%3A%20Hierarchical%20planning%20and%20replanning%20for%20natural%20language%20auv%20piloting%20in%20large-scale%20unexplored%20ocean%20environments",
-    "github_url": "https://github.com/search?q=Oceanplan%3A+Hierarchical+planning+and+replanning+for+natural+language+auv+piloting+in+large-scale+unexplored+ocean+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1145/3699432.3699496",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "gu2025usim": {
     "title": "USIM and U0: A vision-language-action dataset and model for general underwater robots",
     "paper_url": "https://arxiv.org/abs/2510.07869",
-    "github_url": "https://github.com/search?q=USIM+and+U0%3A+A+vision-language-action+dataset+and+model+for+general+underwater+robots&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "wang2026underwatervla": {
     "title": "The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation",
-    "paper_url": "https://www.semanticscholar.org/search?q=The%20UnderwaterVLA%20dual-brain%20vision-language-action%20architecture%20enables%20robust%20autonomous%20underwater%20navigation",
-    "github_url": "https://github.com/search?q=The+UnderwaterVLA+dual-brain+vision-language-action+architecture+enables+robust+autonomous+underwater+navigation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1038/s41598-026-63051-8",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "zhao2026nereidvla": {
     "title": "NereidVLA: Learning to Understand and Navigate the Underwater World",
     "paper_url": "https://arxiv.org/abs/2611.24864",
-    "github_url": "https://github.com/search?q=NereidVLA%3A+Learning+to+Understand+and+Navigate+the+Underwater+World&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "zhu2026aquawam": {
     "title": "AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents",
     "paper_url": "https://arxiv.org/abs/2609.33299",
-    "github_url": "https://github.com/search?q=AquaWAM%3A+A+Dynamics-aware+World+Action+Model+for+Underwater+Embodied+Agents&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "buchholz2026world": {
     "title": "World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms",
     "paper_url": "https://arxiv.org/abs/2608.19661",
-    "github_url": "https://github.com/search?q=World-Model-Grounded+LLM+Planning+for+AUV+and+ASV+Navigation+Near+Offshore+Wind+Farms&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "mclain1996experiments": {
     "title": "Experiments in the coordinated control of an underwater arm/vehicle system",
     "paper_url": "https://doi.org/10.1007/BF00141156",
-    "github_url": "https://github.com/search?q=Experiments+in+the+coordinated+control+of+an+underwater+arm%2Fvehicle+system&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "bib-comment",
+    "github_url_source": "unverified"
   },
   "palomeras2016toward": {
     "title": "Toward persistent autonomous intervention in a subsea panel",
-    "paper_url": "https://doi.org/10.1007/BF00141156",
-    "github_url": "https://github.com/search?q=Toward+persistent+autonomous+intervention+in+a+subsea+panel&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1007/s10514-015-9511-7",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "palomeras2016auv": {
     "title": "I-AUV docking and panel intervention at sea",
-    "paper_url": "https://doi.org/10.1007/BF00141156",
-    "github_url": "https://github.com/search?q=I-AUV+docking+and+panel+intervention+at+sea&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087461/",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "khatib2016ocean": {
     "title": "Ocean one: A robotic avatar for oceanic discovery",
-    "paper_url": "https://doi.org/10.3390/s16101673",
-    "github_url": "https://github.com/search?q=Ocean+one%3A+A+robotic+avatar+for+oceanic+discovery&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/mra.2016.2613281",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "nishi2026mr": {
     "title": "MR-UBi: Mixed Reality-Based Underwater Robot Arm Teleoperation System with Reaction Torque Indicator via Bilateral Control",
-    "paper_url": "https://doi.org/10.3390/jmse14111027",
-    "github_url": "https://github.com/search?q=MR-UBi%3A+Mixed+Reality-Based+Underwater+Robot+Arm+Teleoperation+System+with+Reaction+Torque+Indicator+via+Bilateral+Control&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://arxiv.org/abs/2510.20407",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "di2020underwater": {
     "title": "Underwater intervention with remote supervision via satellite communication: Developed control architecture and experimental results within the dexrov project",
-    "paper_url": "https://doi.org/10.1109/mra.2016.2613281",
-    "github_url": "https://github.com/search?q=Underwater+intervention+with+remote+supervision+via+satellite+communication%3A+Developed+control+architecture+and+experimental+results+within+the+dexrov+project&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/tcst.2020.2971440",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "phung2024shared": {
     "title": "A shared autonomy system for precise and efficient remote underwater manipulation",
     "paper_url": "https://doi.org/10.1109/tro.2024.3431830",
-    "github_url": "https://github.com/search?q=A+shared+autonomy+system+for+precise+and+efficient+remote+underwater+manipulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "billings2022towards": {
     "title": "Towards automated sample collection and return in extreme underwater environments",
-    "paper_url": "https://doi.org/10.1109/tro.2024.3431830",
-    "github_url": "https://github.com/search?q=Towards+automated+sample+collection+and+return+in+extreme+underwater+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.55417/fr.2022045",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "simetti2014floating": {
     "title": "Floating underwater manipulation: Developed control methodology and experimental validation within the trident project",
     "paper_url": "https://doi.org/10.1002/rob.21497",
-    "github_url": "https://github.com/search?q=Floating+underwater+manipulation%3A+Developed+control+methodology+and+experimental+validation+within+the+trident+project&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "bib-comment",
+    "github_url_source": "unverified"
   },
   "pi2021twinbot": {
     "title": "Twinbot: Autonomous underwater cooperative transportation",
-    "paper_url": "https://doi.org/10.1109/ACCESS.2021.3063669",
-    "github_url": "https://github.com/search?q=Twinbot%3A+Autonomous+underwater+cooperative+transportation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/access.2021.3063669",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "youakim2020multirepresentation": {
     "title": "Multirepresentation, multiheuristic A* search-based motion planning for a free-floating underwater vehicle-manipulator system in unknown environment",
-    "paper_url": "https://doi.org/10.1002/rob.21497",
-    "github_url": "https://github.com/search?q=Multirepresentation%2C+multiheuristic+A%2A+search-based+motion+planning+for+a+free-floating+underwater+vehicle-manipulator+system+in+unknown+environment&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1002/rob.21923",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "trekel2025dynamic": {
     "title": "Dynamic end effector trajectory tracking for small-scale underwater vehicle-manipulator systems (uvms): Modeling, control, and experimental validation",
-    "paper_url": "https://doi.org/10.1109/iros.2018.8593542",
-    "github_url": "https://github.com/search?q=Dynamic+end+effector+trajectory+tracking+for+small-scale+underwater+vehicle-manipulator+systems+%28uvms%29%3A+Modeling%2C+control%2C+and+experimental+validation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/ICRA55743.2025.11128667",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "cieslak2018adaptive": {
     "title": "Adaptive admittance control in task-priority framework for contact force control in autonomous underwater floating manipulation",
-    "paper_url": "https://doi.org/10.1109/ACCESS.2021.3063669",
-    "github_url": "https://github.com/search?q=Adaptive+admittance+control+in+task-priority+framework+for+contact+force+control+in+autonomous+underwater+floating+manipulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/IROS.2018.8593542",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "wang2026differentiable": {
     "title": "Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots",
     "paper_url": "https://arxiv.org/abs/2611.25373",
-    "github_url": "https://github.com/search?q=Differentiable+Hydrodynamics+for+Whole-Body+MPC+of+Underwater+Robots&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "carrera2015learning": {
     "title": "Learning multiple strategies to perform a valve turning with underwater currents using an I-AUV",
     "paper_url": "https://doi.org/10.1109/oceans-genova.2015.7271609",
-    "github_url": "https://github.com/search?q=Learning+multiple+strategies+to+perform+a+valve+turning+with+underwater+currents+using+an+I-AUV&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "bib-comment",
+    "github_url_source": "unverified"
   },
   "havoutis2019learning": {
     "title": "Learning from demonstration for semi-autonomous teleoperation",
-    "paper_url": "https://doi.org/10.1109/oceans-genova.2015.7271609",
-    "github_url": "https://github.com/search?q=Learning+from+demonstration+for+semi-autonomous+teleoperation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1007/s10514-018-9745-2",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "chen2024synchronous": {
     "title": "A synchronous multi-agent reinforcement learning framework for UVMS grasping",
-    "paper_url": "https://doi.org/10.1007/s10514-018-9745-2",
-    "github_url": "https://github.com/search?q=A+synchronous+multi-agent+reinforcement+learning+framework+for+UVMS+grasping&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.118155",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "shen2023planning": {
     "title": "Planning and motion control for underwater bimanual soft manipulator in underwater grasping task",
-    "paper_url": "https://doi.org/10.1109/TMECH.2025.3563632",
-    "github_url": "https://github.com/search?q=Planning+and+motion+control+for+underwater+bimanual+soft+manipulator+in+underwater+grasping+task&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/TMECH.2023.3333317",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "wang2021learning": {
     "title": "Learning-based underwater autonomous grasping via 3D point cloud",
-    "paper_url": "https://doi.org/10.1016/j.oceaneng.2024.118155",
-    "github_url": "https://github.com/search?q=Learning-based+underwater+autonomous+grasping+via+3D+point+cloud&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.23919/oceans44145.2021.9706035",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "bagoren2025pugs": {
     "title": "Pugs: Perceptual uncertainty for grasp selection in underwater environments",
-    "paper_url": "https://doi.org/10.23919/OCEANS44145.2021.9706035",
-    "github_url": "https://github.com/search?q=Pugs%3A+Perceptual+uncertainty+for+grasp+selection+in+underwater+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/icra55743.2025.11128019",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "gao2024improved": {
     "title": "An improved SAC-based deep reinforcement learning framework for collaborative pushing and grasping in underwater environments",
-    "paper_url": "https://doi.org/10.1109/TMECH.2023.3333317",
-    "github_url": "https://github.com/search?q=An+improved+SAC-based+deep+reinforcement+learning+framework+for+collaborative+pushing+and+grasping+in+underwater+environments&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/tim.2024.3379048",
+    "github_url": null,
+    "paper_url_source": "crossref-title",
+    "github_url_source": "unverified"
   },
   "jiang2025underwater": {
     "title": "Underwater perception and autonomous operation for underwater vehicle-manipulator systems: Methodology and experiment",
-    "paper_url": "https://doi.org/10.1109/ACCESS.2026.3672494",
-    "github_url": "https://github.com/search?q=Underwater+perception+and+autonomous+operation+for+underwater+vehicle-manipulator+systems%3A+Methodology+and+experiment&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "paper_url": "https://doi.org/10.1109/TMECH.2025.3563632",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "wan2026adaptive": {
     "title": "An Adaptive Visual--Tactile Fusion Reinforcement Learning Method for Underwater Manipulator Grasping",
     "paper_url": "https://doi.org/10.3390/jmse14111027",
-    "github_url": "https://github.com/search?q=An+Adaptive+Visual--Tactile+Fusion+Reinforcement+Learning+Method+for+Underwater+Manipulator+Grasping&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "bib-comment",
+    "github_url_source": "unverified"
   },
   "you2026force": {
     "title": "Force-aware imitation learning for subsea robotic jumper pipe installation",
     "paper_url": "https://doi.org/10.1016/j.autcon.2026.107027",
-    "github_url": "https://github.com/search?q=Force-aware+imitation+learning+for+subsea+robotic+jumper+pipe+installation&type=repositories",
-    "crossref_score": 1.0
+    "github_url": null,
+    "crossref_score": 1.0,
+    "github_url_source": "unverified"
   },
   "tsunoori2026bi": {
     "title": "Bi-aqua: Bilateral control-based imitation learning for underwater robot arms via lighting-aware action chunking with transformers",
-    "paper_url": "https://www.semanticscholar.org/search?q=Bi-aqua%3A%20Bilateral%20control-based%20imitation%20learning%20for%20underwater%20robot%20arms%20via%20lighting-aware%20action%20chunking%20with%20transformers",
-    "github_url": "https://github.com/search?q=Bi-aqua%3A+Bilateral+control-based+imitation+learning+for+underwater+robot+arms+via+lighting-aware+action+chunking+with+transformers&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/iros61738.2026.11776730",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "liu2025self": {
     "title": "Self-improving autonomous underwater manipulation",
-    "paper_url": "https://www.semanticscholar.org/search?q=Self-improving%20autonomous%20underwater%20manipulation",
-    "github_url": "https://github.com/search?q=Self-improving+autonomous+underwater+manipulation&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1109/icra55743.2025.11128759",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "li2026umi": {
     "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
     "paper_url": "https://arxiv.org/abs/2603.27012",
-    "github_url": "https://github.com/search?q=UMI-Underwater%3A+Learning+Underwater+Manipulation+without+Underwater+Teleoperation&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "jung2026swim": {
     "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
     "paper_url": "https://arxiv.org/abs/2612.09232",
-    "github_url": "https://github.com/search?q=Swim-out-of-Sim%3A+Precise+and+Robust+Underwater+Manipulation+with+Sim-to-Real+Controller&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "kobayashi2026uloha": {
     "title": "ULOHA: An Underwater Bimanual Robot System for Robot Learning",
     "paper_url": "https://arxiv.org/abs/2609.19200",
-    "github_url": "https://github.com/search?q=ULOHA%3A+An+Underwater+Bimanual+Robot+System+for+Robot+Learning&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "belov2026wasserman": {
     "title": "WasserMan: Benchmark for Underwater Manipulation Policy Learning",
     "paper_url": "https://arxiv.org/abs/2610.04536",
-    "github_url": "https://github.com/search?q=WasserMan%3A+Benchmark+for+Underwater+Manipulation+Policy+Learning&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "perez2026embodied": {
     "title": "Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation",
     "paper_url": "https://arxiv.org/abs/2610.38199",
-    "github_url": "https://github.com/search?q=Embodied+at+Sea%3A+Imitation+Learning+for+Multi-Task+Underwater+Manipulation&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "tran2026towards": {
     "title": "Towards Autonomous Underwater Intervention through LLM-Generated Behavior Trees for Adaptive Task-Priority Control",
     "paper_url": "https://doi.org/10.1109/MetroSea71084.2026.11802437",
-    "github_url": "https://github.com/search?q=Towards+Autonomous+Underwater+Intervention+through+LLM-Generated+Behavior+Trees+for+Adaptive+Task-Priority+Control&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "bib-comment"
+    "github_url": null,
+    "paper_url_source": "bib-comment",
+    "github_url_source": "unverified"
   },
   "li2026aquacap": {
     "title": "AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy",
     "paper_url": "https://arxiv.org/abs/2609.23133",
-    "github_url": "https://github.com/search?q=AquaCap%3A+A+Training-Free+Underwater+Embodied+Agent+with+Code-as-Policy&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "ahmadzadeh2014online": {
     "title": "Online discovery of AUV control policies to overcome thruster failures",
-    "paper_url": "https://www.semanticscholar.org/search?q=Online%20discovery%20of%20AUV%20control%20policies%20to%20overcome%20thruster%20failures",
-    "github_url": "https://github.com/search?q=Online+discovery+of+AUV+control+policies+to+overcome+thruster+failures&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://eprints.whiterose.ac.uk/id/eprint/101402/",
+    "github_url": null,
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   },
   "zhang2016autonomous": {
     "title": "Autonomous four-dimensional mapping and tracking of a coastal upwelling front by an autonomous underwater vehicle",
     "paper_url": "https://doi.org/10.1002/rob.21617",
-    "github_url": "https://github.com/search?q=Autonomous+four-dimensional+mapping+and+tracking+of+a+coastal+upwelling+front+by+an+autonomous+underwater+vehicle&type=repositories",
-    "crossref_score": 0.991
+    "github_url": null,
+    "crossref_score": 0.991,
+    "github_url_source": "unverified"
   },
   "liu2026uw": {
     "title": "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
     "paper_url": "https://arxiv.org/abs/2612.23990",
-    "github_url": "https://github.com/search?q=UW-Evolve%3A+Failure-Driven+Recursive+Evolution+for+Underwater+Perception+and+Control&type=repositories"
+    "github_url": null,
+    "github_url_source": "unverified"
   },
   "wang2026lifelong2": {
     "title": "Lifelong language-conditioned robotic manipulation learning",
-    "paper_url": "https://www.semanticscholar.org/search?q=Lifelong%20language-conditioned%20robotic%20manipulation%20learning",
-    "github_url": "https://github.com/search?q=Lifelong+language-conditioned+robotic+manipulation+learning&type=repositories",
-    "crossref_error": "HTTP Error 429: Too Many Requests",
-    "paper_url_source": "paper-search-fallback"
+    "paper_url": "https://doi.org/10.1609/aaai.v40i22.38930",
+    "github_url": null,
+    "paper_url_source": "openalex",
+    "openalex_score": 1.0,
+    "github_url_source": "unverified"
   },
   "liu2026roboevo2": {
     "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-    "paper_url": "https://www.semanticscholar.org/search?q=RoboEvo%24%5E2%24%3A%20Recursive%20Robot%20Self-Improvement%20via%20Harness-Policy%20Co-Evolution",
-    "github_url": "https://github.com/search?q=RoboEvo%24%5E2%24%3A+Recursive+Robot+Self-Improvement+via+Harness-Policy+Co-Evolution&type=repositories",
+    "paper_url": "https://arxiv.org/abs/2611.34675",
+    "github_url": null,
     "crossref_score": 0.46,
-    "paper_url_source": "paper-search-fallback"
+    "paper_url_source": "manual",
+    "github_url_source": "unverified"
   }
 }
