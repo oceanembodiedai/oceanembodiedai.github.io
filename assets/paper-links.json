@@ -490,9 +490,9 @@
   "song2025oceansim": {
     "title": "Oceansim: A gpu-accelerated underwater robot perception simulation framework",
     "paper_url": "https://arxiv.org/abs/2503.01074",
-    "github_url": null,
+    "github_url": "https://github.com/umfieldrobotics/OceanSim",
     "paper_url_source": "manual",
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "ancuti2017color": {
     "title": "Color balance and fusion for underwater image enhancement",
@@ -736,33 +736,33 @@
   "cieslak2019stonefish": {
     "title": "Stonefish: An advanced open-source simulation tool designed for marine robotics, with a ros interface",
     "paper_url": "https://doi.org/10.1109/oceanse.2019.8867434",
-    "github_url": null,
+    "github_url": "https://github.com/patrykcieslak/stonefish",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "potokar2022holoocean": {
     "title": "Holoocean: An underwater robotics simulator",
     "paper_url": "https://doi.org/10.1109/icra46639.2022.9812353",
-    "github_url": null,
+    "github_url": "https://github.com/byu-holoocean/HoloOcean",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "zhang2022dave": {
     "title": "Dave aquatic virtual environment: Toward a general underwater robotics simulator",
     "paper_url": "https://doi.org/10.1109/auv53081.2022.9965808",
-    "github_url": null,
+    "github_url": "https://github.com/Field-Robotics-Lab/dave",
     "crossref_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "chu2025marinegym": {
     "title": "Marinegym: A high-performance reinforcement learning platform for underwater robotics",
     "paper_url": "https://doi.org/10.1109/iros60139.2025.11246146",
-    "github_url": null,
+    "github_url": "https://github.com/Marine-RL/MarineGym",
     "paper_url_source": "openalex",
     "openalex_score": 1.0,
-    "github_url_source": "unverified"
+    "github_url_source": "supplementary.tex"
   },
   "islam2020fast": {
     "title": "Fast underwater image enhancement for improved visual perception",
@@ -1375,5 +1375,107 @@
     "paper_url": null,
     "github_url": "https://github.com/OceanGPT/OceanGym",
     "github_url_source": "supplementary.tex"
+  },
+  "kermorgant2014dynamic": {
+    "title": "A dynamic simulator for underwater vehicle-manipulators",
+    "paper_url": null,
+    "github_url": "https://github.com/freefloating-gazebo/freefloating_gazebo",
+    "github_url_source": "supplementary.tex"
+  },
+  "manhaes2016uuv": {
+    "title": "UUV simulator: A gazebo-based package for underwater intervention and multi-robot simulation",
+    "paper_url": null,
+    "github_url": "https://github.com/uuvsimulator/uuv_simulator",
+    "github_url_source": "supplementary.tex"
+  },
+  "buche2026lotusim": {
+    "title": "LOTUSim: Multi-Domain Simulator for Marine Robotics",
+    "paper_url": null,
+    "github_url": "https://github.com/naval-group/LOTUSim",
+    "github_url_source": "supplementary.tex"
+  },
+  "perez2006overview": {
+    "title": "An overview of the marine systems simulator (MSS): A simulink toolbox for marine control systems",
+    "paper_url": null,
+    "github_url": "https://github.com/cybergalactic/MSS",
+    "github_url_source": "supplementary.tex"
+  },
+  "prats2012open": {
+    "title": "An open source tool for simulation and supervision of underwater intervention missions",
+    "paper_url": null,
+    "github_url": "https://github.com/uji-ros-pkg/underwater_simulation",
+    "github_url_source": "supplementary.tex"
+  },
+  "grimaldi2025stonefish": {
+    "title": "Stonefish: Supporting machine learning research in marine robotics",
+    "paper_url": null,
+    "github_url": "https://github.com/patrykcieslak/stonefish",
+    "github_url_source": "supplementary.tex"
+  },
+  "potokar2024holoocean": {
+    "title": "Holoocean: A full-featured marine robotics simulator for perception and autonomy",
+    "paper_url": null,
+    "github_url": "https://github.com/byu-holoocean/HoloOcean",
+    "github_url_source": "supplementary.tex"
+  },
+  "lonvcar2022marus": {
+    "title": "Marus-a marine robotics simulator",
+    "paper_url": null,
+    "github_url": "https://github.com/MARUSimulator/marus-core",
+    "github_url_source": "supplementary.tex"
+  },
+  "amer2023unav": {
+    "title": "Unav-sim: A visually realistic underwater robotics simulator and synthetic data-generation framework",
+    "paper_url": null,
+    "github_url": "https://github.com/open-airlab/UNav-Sim",
+    "github_url_source": "supplementary.tex"
+  },
+  "liu2022fishgym": {
+    "title": "Fishgym: A high-performance physics-based simulation framework for underwater robot learning",
+    "paper_url": null,
+    "github_url": "https://github.com/fish-gym/gym-fish",
+    "github_url_source": "supplementary.tex"
+  },
+  "lee2301aquarium": {
+    "title": "Aquarium: A fully differentiable fluid-structure interaction solver for robotics applications (2023)",
+    "paper_url": null,
+    "github_url": "https://github.com/RoboticExplorationLab/Aquarium.jl",
+    "github_url_source": "supplementary.tex"
+  },
+  "wang2023softzoo": {
+    "title": "Softzoo: A soft robot co-design benchmark for locomotion in diverse environments",
+    "paper_url": null,
+    "github_url": "https://github.com/zswang666/softzoo",
+    "github_url_source": "supplementary.tex"
+  },
+  "aldhaheri2025underwater": {
+    "title": "Underwater robotic simulators review for autonomous system development",
+    "paper_url": null,
+    "github_url": null,
+    "github_url_source": "unverified"
+  },
+  "ciuccoli2024underwater": {
+    "title": "Underwater simulators analysis for digital twinning",
+    "paper_url": null,
+    "github_url": null,
+    "github_url_source": "unverified"
+  },
+  "koenig2004design": {
+    "title": "Design and use paradigms for gazebo, an open-source multi-robot simulator",
+    "paper_url": null,
+    "github_url": null,
+    "github_url_source": "unverified"
+  },
+  "mittal2023orbit": {
+    "title": "Orbit: A unified simulation framework for interactive robot learning environments",
+    "paper_url": null,
+    "github_url": null,
+    "github_url_source": "unverified"
+  },
+  "todorov2012mujoco": {
+    "title": "Mujoco: A physics engine for model-based control",
+    "paper_url": null,
+    "github_url": null,
+    "github_url_source": "unverified"
   }
 }
