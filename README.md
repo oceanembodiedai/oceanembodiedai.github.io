@@ -1,240 +1,340 @@
-# Underwater Embodied Intelligence
+# <img src="assets/01-rov.png" alt="01 ROV" width="32" height="32"> <img src="assets/02-auv.png" alt="01 ROV" width="32" height="32"> <img src="assets/03-arv.png" alt="01 ROV" width="32" height="32"> <img src="assets/04-aug.png" alt="01 ROV" width="32" height="32"> The New Era of Underwater Robots <img src="assets/05-biomimetic-robot.png" alt="01 ROV" width="32" height="32"> <img src="assets/06-articulated-robot.png" alt="01 ROV" width="32" height="32"> <img src="assets/07-legged-robot.png" alt="01 ROV" width="32" height="32"> <img src="assets/08-soft-robot.png" alt="01 ROV" width="32" height="32">
 
-> A curated reading list and resource hub for **From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots**.
+## 👀 Introduction
 
-## 📢 Repository resources
+Underwater robots have progressed from tethered observation to autonomous mapping, adaptive exploration, multimodal perception, and physical manipulation. This survey traces that evolution toward underwater embodied intelligence, where robots use sensing, movement, and physical interaction to acquire and refine capabilities in unknown marine environments. It also outlines the role of real-to-sim-to-real learning, lifelong self-evolution, and resilient policy learning in future underwater systems.
 
-- `index.html` and `styles.css` contain the buildless project website.
-- [`assets/reference.bib`](assets/reference.bib) contains the source bibliography used by the paper tables and BibCopy buttons.
-- [`assets/paper-links.json`](assets/paper-links.json) stores the direct paper-page links used by the repository index.
-- [`assets/demo.mp4`](assets/demo.mp4), [`assets/perception1.mp4`](assets/perception1.mp4), [`assets/perception2.mp4`](assets/perception2.mp4), [`assets/navigation1.mp4`](assets/navigation1.mp4), [`assets/navigation2.mp4`](assets/navigation2.mp4), [`assets/manipulation1.mp4`](assets/manipulation1.mp4), and [`assets/manipulation2.mp4`](assets/manipulation2.mp4) provide the survey demonstrations.
+<picture>
+  <source srcset="assets/abstract.png" type="image/png">
+  <img src="assets/abstract.png" alt="Survey overview of underwater embodied intelligence" width="100%">
+</picture>
+
 
 ## 📒 Table of Contents
 
-- [Part 1. Underwater Robot Embodiment](#part-1-underwater-robot-embodiment)
-- [Part 2. Underwater Perception](#part-2-underwater-perception)
-- [Part 3. Underwater Navigation](#part-3-underwater-navigation)
-- [Part 4. Underwater Manipulation](#part-4-underwater-manipulation)
-- [Citation](#citation)
+- [Part 1. Introduction](#introduction)
+- [Part 2. The Evolution of Underwater Robots](#the-evolution-of-underwater-robots)
+- [Part 3. Underwater Robot Embodiment](#part-1-underwater-robot-embodiment)
+- [Part 4. Underwater Perception](#part-2-underwater-perception)
+- [Part 5. Underwater Navigation](#part-3-underwater-navigation)
+- [Part 6. Underwater Manipulation](#part-4-underwater-manipulation)
+- [Part 7. Why Embodied Intelligence Now?](#why-embodied-intelligence-now)
+- [Part 8. Towards New Underwater Embodied AI](#towards-new-underwater-embodied-ai)
+<!-- - [Citation](#citation) -->
 
-## 🔗 Link format
+## *The Evolution of Underwater Robots*
 
-Each entry links the paper title to a DOI, publisher page, repository page, or arXiv record stored locally in `assets/paper-links.json`. Repository links are shown only when a verified URL is available. BibTeX links jump to the corresponding entry in [`assets/reference.bib`](assets/reference.bib).
+
+### References
+* Spatial Residual for Underwater Object Detection [[Paper]](https://doi.org/10.1109/TPAMI.2025.3548652)<span style="color:#b39ddb"> · 2025</span>
+* Release of the GEBCO_2026 Grid [[Paper]](https://www.gebco.net/news/release-gebco2026-grid)<span style="color:#b39ddb"> · 2026</span>
+* Miniature deep-sea morphable robot with multimodal locomotion [[Paper]](https://doi.org/10.1126/scirobotics.adp7821)<span style="color:#b39ddb"> · 2025</span>
+* A bioinspired deep-sea iontronic skin for underwater robotic tactile sensing [[Paper]](https://doi.org/10.1038/s41528-025-00508-2)<span style="color:#b39ddb"> · 2025</span>
+* 1986 Return to the RMS Titanic [[Paper]](https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1986-return-to-the-rms-titanic/)<span style="color:#b39ddb"> · —</span>
+* The sea trial of ``KAIKO'', the full ocean depth research ROV [[Paper]](https://doi.org/10.1109/OCEANS.1995.528882)<span style="color:#b39ddb"> · 1995</span>
+* Observations beneath Pine Island Glacier in West Antarctica and implications for its retreat [[Paper]](https://doi.org/10.1038/ngeo890)<span style="color:#b39ddb"> · 2010</span>
+* Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives [[Paper]](https://doi.org/10.1109/TRO.2026.3734032)<span style="color:#b39ddb"> · 2026</span>
+* A Survey of Behavior Foundation Model: Next-Generation Whole-Body Control System of Humanoid Robots [[Paper]](https://doi.org/10.1109/TPAMI.2025.3649177)<span style="color:#b39ddb"> · 2026</span>
+* Open X-Embodiment: Robotic learning datasets and RT-X models [[Paper]](https://arxiv.org/abs/2310.08864)<span style="color:#b39ddb"> · 2023</span>
+* Rt-2: Vision-language-action models transfer web knowledge to robotic control [[Paper]](https://arxiv.org/abs/2307.15818)<span style="color:#b39ddb"> · 2023</span>
+* UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation [[Paper]](https://arxiv.org/abs/2603.27012)<span style="color:#b39ddb"> · 2026</span>
+* Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning [[Paper]](https://doi.org/10.1016/j.robot.2018.05.016)<span style="color:#b39ddb"> · 2018</span>
+* UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control [[Paper]](https://arxiv.org/abs/2612.23990)<span style="color:#b39ddb"> · 2026</span>
+* Self-improving autonomous underwater manipulation [[Paper]](https://doi.org/10.1109/icra55743.2025.11128759)<span style="color:#b39ddb"> · 2025</span>
+* Underwater Embodied Intelligence for Autonomous Robots: A Constraint-Coupled Perspective on Planning, Control, and Deployment [[Paper]](https://arxiv.org/abs/2603.07393)<span style="color:#b39ddb"> · 2026</span>
+* A review of touching-based underwater robotic perception and manipulation [[Paper]](https://doi.org/10.3390/machines13010041)<span style="color:#b39ddb"> · 2025</span>
+* A Deep Look [[Paper]](https://www.whoi.edu/ocean-learning-hub/multimedia/a-deep-look/)<span style="color:#b39ddb"> · 2017</span>
+* An observation of the horizontal and vertical diffusion of a passive tracer in the deep ocean [[Paper]](https://doi.org/10.1029/JC086iC11p10974)<span style="color:#b39ddb"> · 1981</span>
+* CURVIII [[Paper]](https://navalunderseamuseum.org/curv-iii/)<span style="color:#b39ddb"> · 2016</span>
+* HUGIN-AUV concept and operational experiences to date [[Paper]](https://doi.org/10.1109/oceans.2004.1405571)<span style="color:#b39ddb"> · 2004</span>
+* The Haidou-1 hybrid underwater vehicle for the Mariana Trench science exploration to 10,908 m depth [[Paper]](https://doi.org/10.1002/rob.22307)<span style="color:#b39ddb"> · 2024</span>
+* Successful 10,000-Meter Sea Trials of the Haidou-1 Full-Ocean-Depth Underwater Vehicle [[Paper]](https://sia.cas.cn/xwzx/kydt/202006/t20200609_5603801.html)<span style="color:#b39ddb"> · 2020</span>
+* The Trans-Atlantic Slocum glider expeditions: A catalyst for undergraduate participation in ocean science and technology [[Paper]](https://doi.org/10.4031/MTSJ.45.1.12)<span style="color:#b39ddb"> · 2011</span>
+* Observations beneath Pine Island Glacier in West Antarctica and implications for its retreat [[Paper]](https://doi.org/10.1038/ngeo890)<span style="color:#b39ddb"> · 2010</span>
+* Autonomous four-dimensional mapping and tracking of a coastal upwelling front by an autonomous underwater vehicle [[Paper]](https://doi.org/10.1002/rob.21617)<span style="color:#b39ddb"> · 2016</span>
+* A hybrid underwater robot for multidisciplinary investigation of the ocean twilight zone [[Paper]](https://doi.org/10.1126/scirobotics.abe1901)<span style="color:#b39ddb"> · 2021</span>
+* Autonomous Localization of Seafloor Fluid Flow Sources [[Paper]](https://oceanexplorer.noaa.gov/expedition/24autonomous-fluid-flow/)<span style="color:#b39ddb"> · 2024</span>
+* Deployable Artificial Intelligence for Exploration and Discovery in the Deep Sea [[Paper]](https://oceanexplorer.noaa.gov/expedition/25deployable-ai/)<span style="color:#b39ddb"> · 2026</span>
+* I-AUV docking and panel intervention at sea [[Paper]](https://pmc.ncbi.nlm.nih.gov/articles/PMC5087461/)<span style="color:#b39ddb"> · 2016</span>
+* OECI Multi-Vehicle Exploration: NA155 Expedition [[Paper]](https://nautiluslive.org/cruise/na155)<span style="color:#b39ddb"> · 2023</span>
+* Haidou-1 and Fendouzhe Complete Cooperative Hadal Scientific Exploration [[Paper]](https://rlab.sia.cas.cn/xwxx/kydt/202607/t20260731_852128.html)<span style="color:#b39ddb"> · 2026</span>
+* ARGO/JASON: a remotely operated survey and sampling system for full-ocean depth [[Paper]](https://doi.org/10.1109/oceans.1991.613909)<span style="color:#b39ddb"> · 1991</span>
+* Development and sea trial validation of a deep-sea element sensor based on laser-induced breakdown spectroscopy [[Paper]](https://doi.org/10.1039/d5ja00327j)<span style="color:#b39ddb"> · 2025</span>
+* The sea trial of ``KAIKO'', the full ocean depth research ROV [[Paper]](https://doi.org/10.1109/OCEANS.1995.528882)<span style="color:#b39ddb"> · 1995</span>
+* Animal life in the shallow subseafloor crust at deep-sea hydrothermal vents [[Paper]](https://doi.org/10.1038/s41467-024-52631-9)<span style="color:#b39ddb"> · 2024</span>
+* Ocean one: A robotic avatar for oceanic discovery [[Paper]](https://doi.org/10.1109/mra.2016.2613281)<span style="color:#b39ddb"> · 2016</span>
+* Development of full depth fiber optic cable ROV (UROV11K) system [[Paper]](https://doi.org/10.1109/oceans.2018.8604795)<span style="color:#b39ddb"> · 2018</span>
+* REMUS: a small, low cost AUV; system description, field trials and performance results [[Paper]](https://doi.org/10.1109/oceans.1997.624126)<span style="color:#b39ddb"> · 1997</span>
+* A hydrothermal investigation system for the Qianlong-II autonomous underwater vehicle [[Paper]](https://doi.org/10.1007/s13131-019-1408-4)<span style="color:#b39ddb"> · 2019</span>
+* Tethys-class long range AUVs-extending the endurance of propeller-driven cruising AUVs from days to weeks [[Paper]](https://doi.org/10.1109/AUV.2012.6380735)<span style="color:#b39ddb"> · 2012</span>
+* The Nereus hybrid underwater robotic vehicle [[Paper]](https://doi.org/10.3723/ut.28.079)<span style="color:#b39ddb"> · 2009</span>
+* Teleoperation and robotics under ice: Implications for planetary exploration [[Paper]](https://doi.org/10.1109/aero.2018.8396587)<span style="color:#b39ddb"> · 2018</span>
+* SLOCUM: An underwater glider propelled by environmental energy [[Paper]](https://doi.org/10.1109/48.972077)<span style="color:#b39ddb"> · 2001</span>
+* The autonomous underwater glider" Spray" [[Paper]](https://doi.org/10.1109/48.972076)<span style="color:#b39ddb"> · 2001</span>
+* Seaglider: A long-range autonomous underwater vehicle for oceanographic research [[Paper]](https://doi.org/10.1109/48.972073)<span style="color:#b39ddb"> · 2001</span>
+* Design optimization and experiments of composite structure based pressure hull for full-ocean-depth underwater vehicles [[Paper]](https://doi.org/10.3390/jmse13091737)<span style="color:#b39ddb"> · 2025</span>
+* Filose for svenning: A flow sensing bioinspired robot [[Paper]](https://doi.org/10.1109/mra.2014.2322287)<span style="color:#b39ddb"> · 2014</span>
+* Bionic jellyfish robot achieving enhanced steering maneuverability through asymmetric tentacles [[Paper]](https://doi.org/10.1177/02783649251377101)<span style="color:#b39ddb"> · 2026</span>
+* Exploration of underwater life with an acoustically controlled soft robotic fish [[Paper]](https://doi.org/10.1126/scirobotics.aar3449)<span style="color:#b39ddb"> · 2018</span>
+* Tunable stiffness enables fast and efficient swimming in fish-like robots [[Paper]](https://doi.org/10.1126/scirobotics.abe4088)<span style="color:#b39ddb"> · 2021</span>
+* Eelume: A flexible and subsea resident IMR vehicle [[Paper]](https://doi.org/10.1109/oceanse.2017.8084826)<span style="color:#b39ddb"> · 2017</span>
+* Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing [[Paper]](https://doi.org/10.1126/scirobotics.abf6354)<span style="color:#b39ddb"> · 2021</span>
+* Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics [[Paper]](https://arxiv.org/abs/2506.05012)<span style="color:#b39ddb"> · 2025</span>
+* Experience on underwater artefact search using underwater walking robot Crabster CR200 [[Paper]](https://doi.org/10.23919/oceans.2015.7404618)<span style="color:#b39ddb"> · 2015</span>
+* An underwater biomimetic robot that can swim, bipedal walk and grasp [[Paper]](https://doi.org/10.1007/s42235-024-00494-7)<span style="color:#b39ddb"> · 2024</span>
+* Bioinspired underwater legged robot for seabed exploration with low environmental disturbance [[Paper]](https://doi.org/10.1126/scirobotics.aaz1012)<span style="color:#b39ddb"> · 2020</span>
+* Shipboard design and fabrication of custom 3D-printed soft robotic manipulators for the investigation of delicate deep-sea organisms [[Paper]](https://doi.org/10.1371/journal.pone.0200386)<span style="color:#b39ddb"> · 2018</span>
+* Self-powered soft robot in the Mariana Trench [[Paper]](https://doi.org/10.1038/s41586-020-03153-z)<span style="color:#b39ddb"> · 2021</span>
+* Biomimetic underwater soft snake robot: Self-motion sensing and online gait control [[Paper]](https://doi.org/10.1109/tro.2025.3530349)<span style="color:#b39ddb"> · 2025</span>
+* Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping [[Paper]](https://doi.org/10.1038/s42256-026-01230-y)<span style="color:#b39ddb"> · 2026</span>
+* Aquanaut: A new tool for subsea inspection and intervention [[Paper]](https://doi.org/10.1109/oceans.2018.8604508)<span style="color:#b39ddb"> · 2018</span>
+* Multi-environment robotic transitions through adaptive morphogenesis [[Paper]](https://doi.org/10.1038/s41586-022-05188-w)<span style="color:#b39ddb"> · 2022</span>
 
 ## Part 1. Underwater Robot Embodiment
 
-**58 references** extracted from the corresponding survey section.
+### References
 
-- [Deep water ROV design for the Mexican oil industry](https://doi.org/10.1109/oceanssyd.2010.5603516) · `2010` · *OCEANS'10 IEEE SYDNEY* · Repository: — · [BibTeX](assets/reference.bib#L1720)
-- [Animal life in the shallow subseafloor crust at deep-sea hydrothermal vents](https://doi.org/10.1038/s41467-024-52631-9) · `2024` · *Nat. Commun.* · Repository: — · [BibTeX](assets/reference.bib#L464)
-- [Development of full depth fiber optic cable ROV (UROV11K) system](https://doi.org/10.1109/oceans.2018.8604795) · `2018` · *OCEANS 2018 MTS/IEEE Charleston* · Repository: — · [BibTeX](assets/reference.bib#L120)
-- [ARGO/JASON: a remotely operated survey and sampling system for full-ocean depth](https://doi.org/10.1109/oceans.1991.613909) · `1991` · *—* · Repository: — · [BibTeX](assets/reference.bib#L53)
-- [The sea trial of ``KAIKO'', the full ocean depth research ROV](https://doi.org/10.1109/OCEANS.1995.528882) · `1995` · *Proc. OCEANS '95 MTS/IEEE* · Repository: — · [BibTeX](assets/reference.bib#L812)
-- [Development and sea trial validation of a deep-sea element sensor based on laser-induced breakdown spectroscopy](https://doi.org/10.1039/d5ja00327j) · `2025` · *J. Anal. At. Spectrom.* · Repository: — · [BibTeX](assets/reference.bib#L78)
-- [Shipboard design and fabrication of custom 3D-printed soft robotic manipulators for the investigation of delicate deep-sea organisms](https://doi.org/10.1371/journal.pone.0200386) · `2018` · *PloS one* · Repository: — · [BibTeX](assets/reference.bib#L1232)
-- [Enhancing scientific exploration of the deep sea through shared autonomy in remote manipulation](https://doi.org/10.1126/scirobotics.adi5227) · `2023` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1392)
-- [Advancements in the field of autonomous underwater vehicle](https://doi.org/10.1016/j.oceaneng.2019.04.011) · `2019` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L95)
-- [An observation of the horizontal and vertical diffusion of a passive tracer in the deep ocean](https://doi.org/10.1029/JC086iC11p10974) · `1981` · *J. Geophys. Res. Oceans* · Repository: — · [BibTeX](assets/reference.bib#L318)
-- [A second generation survey AUV](https://doi.org/10.1109/auv.1994.518619) · `1994` · *IEEE/OES AUV* · Repository: — · [BibTeX](assets/reference.bib#L335)
-- [REMUS: a small, low cost AUV; system description, field trials and performance results](https://doi.org/10.1109/oceans.1997.624126) · `1997` · *Oceans* · Repository: — · [BibTeX](assets/reference.bib#L882)
-- [HUGIN-AUV concept and operational experiences to date](https://doi.org/10.1109/oceans.2004.1405571) · `2004` · *Oceans' 04 MTS/IEEE Techno-Ocean'04 (IEEE Cat. No. 04CH37600)* · Repository: — · [BibTeX](assets/reference.bib#L1854)
-- [Observations beneath Pine Island Glacier in West Antarctica and implications for its retreat](https://doi.org/10.1038/ngeo890) · `2010` · *Nat. Geosci.* · Repository: — · [BibTeX](assets/reference.bib#L1947)
-- [Development of deep-sea autonomous underwater vehicle and its applications in resource survey](https://doi.org/10.11817/j.ysxb.1004.0609.2021-37984) · `2021` · *Chin. J. Nonferrous Met* · Repository: — · [BibTeX](assets/reference.bib#L351)
-- [A hydrothermal investigation system for the Qianlong-II autonomous underwater vehicle](https://doi.org/10.1007/s13131-019-1408-4) · `2019` · *Acta Oceanol. Sin.* · Repository: — · [BibTeX](assets/reference.bib#L359)
-- [Tethys-class long range AUVs-extending the endurance of propeller-driven cruising AUVs from days to weeks](https://doi.org/10.1109/AUV.2012.6380735) · `2012` · *2012 IEEE/OES autonomous underwater vehicles (AUV)* · Repository: — · [BibTeX](assets/reference.bib#L918)
-- [Power systems for autonomous underwater vehicles](https://doi.org/10.1109/48.972089) · `2001` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L378)
-- [The Nereus hybrid underwater robotic vehicle](https://doi.org/10.3723/ut.28.079) · `2009` · *Underw. Technol.* · Repository: — · [BibTeX](assets/reference.bib#L554)
-- [Field trials of the Nereus hybrid underwater robotic vehicle in the Challenger Deep of the Mariana Trench](https://doi.org/10.23919/OCEANS.2009.5422311) · `2009` · *OCEANS 2009* · Repository: — · [BibTeX](assets/reference.bib#L838)
-- [Teleoperation and robotics under ice: Implications for planetary exploration](https://doi.org/10.1109/aero.2018.8396587) · `2018` · *AeroConf* · Repository: — · [BibTeX](assets/reference.bib#L847)
-- [The Haidou-1 hybrid underwater vehicle for the Mariana Trench science exploration to 10,908 m depth](https://doi.org/10.1002/rob.22307) · `2024` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L856)
-- [A hybrid underwater robot for multidisciplinary investigation of the ocean twilight zone](https://doi.org/10.1126/scirobotics.abe1901) · `2021` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1992)
-- [Ocean research enabled by underwater gliders](https://doi.org/10.1146/annurev-marine-122414-033913) · `2016` · *Annu. Rev. Mar. Sci.* · Repository: — · [BibTeX](assets/reference.bib#L389)
-- [SLOCUM: An underwater glider propelled by environmental energy](https://doi.org/10.1109/48.972077) · `2001` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L411)
-- [The autonomous underwater glider" Spray"](https://doi.org/10.1109/48.972076) · `2001` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L422)
-- [Seaglider: A long-range autonomous underwater vehicle for oceanographic research](https://doi.org/10.1109/48.972073) · `2001` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L433)
-- [The Trans-Atlantic Slocum glider expeditions: A catalyst for undergraduate participation in ocean science and technology](https://doi.org/10.4031/MTSJ.45.1.12) · `2011` · *Mar. Technol. Soc. J.* · Repository: — · [BibTeX](assets/reference.bib#L1874)
-- [Design optimization and experiments of composite structure based pressure hull for full-ocean-depth underwater vehicles](https://doi.org/10.3390/jmse13091737) · `2025` · *J. Mar. Sci. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L444)
-- [Optimal thrust development in oscillating foils with application to fish propulsion](https://doi.org/10.1006/jfls.1993.1012) · `1993` · *J. Fluids Struct.* · Repository: — · [BibTeX](assets/reference.bib#L494)
-- [Tunable stiffness enables fast and efficient swimming in fish-like robots](https://doi.org/10.1126/scirobotics.abe4088) · `2021` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1424)
-- [Tuna robotics: A high-frequency experimental platform exploring the performance space of swimming fishes](https://doi.org/10.1126/scirobotics.aax4615) · `2019` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1435)
-- [Bionic jellyfish robot achieving enhanced steering maneuverability through asymmetric tentacles](https://doi.org/10.1177/02783649251377101) · `2026` · *Int. J. Robot. Res.* · Repository: — · [BibTeX](assets/reference.bib#L235)
-- [Filose for svenning: A flow sensing bioinspired robot](https://doi.org/10.1109/mra.2014.2322287) · `2014` · *IEEE Robot. Autom. Mag.* · Repository: — · [BibTeX](assets/reference.bib#L1468)
-- [Bioinspired perception: Advancements for underwater robots](https://doi.org/10.1016/j.oceaneng.2026.125943) · `2026` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L648)
-- [Exploration of underwater life with an acoustically controlled soft robotic fish](https://doi.org/10.1126/scirobotics.aar3449) · `2018` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1533)
-- [Eelume: A flexible and subsea resident IMR vehicle](https://doi.org/10.1109/oceanse.2017.8084826) · `2017` · *Oceans 2017-Aberdeen* · Repository: — · [BibTeX](assets/reference.bib#L505)
-- [Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing](https://doi.org/10.1126/scirobotics.abf6354) · `2021` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1500)
-- [Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics](https://arxiv.org/abs/2506.05012) · `2025` · *arXiv preprint arXiv:2506.05012* · Repository: — · [BibTeX](assets/reference.bib#L1736)
-- [Experience on underwater artefact search using underwater walking robot Crabster CR200](https://doi.org/10.23919/oceans.2015.7404618) · `2015` · *OCEANS 2015-MTS/IEEE Washington* · Repository: — · [BibTeX](assets/reference.bib#L514)
-- [Bioinspired underwater legged robot for seabed exploration with low environmental disturbance](https://doi.org/10.1126/scirobotics.aaz1012) · `2020` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1167)
-- [An underwater biomimetic robot that can swim, bipedal walk and grasp](https://doi.org/10.1007/s42235-024-00494-7) · `2024` · *J. Bionic Eng.* · Repository: — · [BibTeX](assets/reference.bib#L523)
-- [A review and case study on Underwater Legged Robot simulation](https://doi.org/10.1016/j.oceaneng.2026.127084) · `2026` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L667)
-- [Numerical investigation of long-term sinkage behavior of underwater landing robots on seabed sediments](https://doi.org/10.1016/j.oceaneng.2024.120235) · `2025` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L657)
-- [Advances and future outlooks in soft robotics for minimally invasive marine biology](https://doi.org/10.1126/scirobotics.abm6807) · `2022` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1210)
-- [Octopus-inspired sensorized soft arm for environmental interaction](https://doi.org/10.1126/scirobotics.adh7852) · `2023` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L308)
-- [Octopus-inspired adhesive skins for intelligent and rapidly switchable underwater adhesion](https://doi.org/10.1126/sciadv.abq1905) · `2022` · *Sci. Adv.* · Repository: — · [BibTeX](assets/reference.bib#L1343)
-- [Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping](https://doi.org/10.1038/s42256-026-01230-y) · `2026` · *Nat. Mach. Intell.* · Repository: — · [BibTeX](assets/reference.bib#L1376)
-- [Self-powered soft robot in the Mariana Trench](https://doi.org/10.1038/s41586-020-03153-z) · `2021` · *Nature* · Repository: — · [BibTeX](assets/reference.bib#L298)
-- [Miniature deep-sea morphable robot with multimodal locomotion](https://doi.org/10.1126/scirobotics.adp7821) · `2025` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L2415)
-- [Biomimetic underwater soft snake robot: Self-motion sensing and online gait control](https://doi.org/10.1109/tro.2025.3530349) · `2025` · *IEEE Trans. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L266)
-- [Information processing via physical soft body](https://doi.org/10.1038/srep10487) · `2015` · *Sci. Rep.* · Repository: — · [BibTeX](assets/reference.bib#L1446)
-- [Girona 500 AUV: From survey to intervention](https://doi.org/10.1109/tmech.2011.2174065) · `2011` · *IEEE/ASME Trans. Mechatronics* · Repository: — · [BibTeX](assets/reference.bib#L1125)
-- [Aquanaut: A new tool for subsea inspection and intervention](https://doi.org/10.1109/oceans.2018.8604508) · `2018` · *OCEANS 2018 MTS/IEEE Charleston* · Repository: — · [BibTeX](assets/reference.bib#L1158)
-- [Meet Aquanaut, the underwater transformer](https://spectrum.ieee.org/meet-aquanaut-the-underwater-transformer) · `—` · *—* · Repository: — · [BibTeX](assets/reference.bib#L805)
-- [Multi-environment robotic transitions through adaptive morphogenesis](https://doi.org/10.1038/s41586-022-05188-w) · `2022` · *Nature* · Repository: — · [BibTeX](assets/reference.bib#L1624)
-- [RS-ModCubes: Self-reconfigurable, scalable, modular cubic robots for underwater operations](https://dblp.org/rec/journals/ral/ZhengDHMMZZF25.html) · `2025` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L1604)
-- [The morph project: Actual results](https://doi.org/10.1109/OCEANS-GENOVA.2015.7271714) · `2015` · *OCEANS 2015-Genova* · Repository: — · [BibTeX](assets/reference.bib#L1615)
+* Deep water ROV design for the Mexican oil industry [[Paper]](https://doi.org/10.1109/oceanssyd.2010.5603516)<span style="color:#b39ddb"> · 2010</span>
+* Animal life in the shallow subseafloor crust at deep-sea hydrothermal vents [[Paper]](https://doi.org/10.1038/s41467-024-52631-9)<span style="color:#b39ddb"> · 2024</span>
+* Development of full depth fiber optic cable ROV (UROV11K) system [[Paper]](https://doi.org/10.1109/oceans.2018.8604795)<span style="color:#b39ddb"> · 2018</span>
+* ARGO/JASON: a remotely operated survey and sampling system for full-ocean depth [[Paper]](https://doi.org/10.1109/oceans.1991.613909)<span style="color:#b39ddb"> · 1991</span>
+* The sea trial of ``KAIKO'', the full ocean depth research ROV [[Paper]](https://doi.org/10.1109/OCEANS.1995.528882)<span style="color:#b39ddb"> · 1995</span>
+* Development and sea trial validation of a deep-sea element sensor based on laser-induced breakdown spectroscopy [[Paper]](https://doi.org/10.1039/d5ja00327j)<span style="color:#b39ddb"> · 2025</span>
+* Shipboard design and fabrication of custom 3D-printed soft robotic manipulators for the investigation of delicate deep-sea organisms [[Paper]](https://doi.org/10.1371/journal.pone.0200386)<span style="color:#b39ddb"> · 2018</span>
+* Enhancing scientific exploration of the deep sea through shared autonomy in remote manipulation [[Paper]](https://doi.org/10.1126/scirobotics.adi5227)<span style="color:#b39ddb"> · 2023</span>
+* Advancements in the field of autonomous underwater vehicle [[Paper]](https://doi.org/10.1016/j.oceaneng.2019.04.011)<span style="color:#b39ddb"> · 2019</span>
+* An observation of the horizontal and vertical diffusion of a passive tracer in the deep ocean [[Paper]](https://doi.org/10.1029/JC086iC11p10974)<span style="color:#b39ddb"> · 1981</span>
+* A second generation survey AUV [[Paper]](https://doi.org/10.1109/auv.1994.518619)<span style="color:#b39ddb"> · 1994</span>
+* REMUS: a small, low cost AUV; system description, field trials and performance results [[Paper]](https://doi.org/10.1109/oceans.1997.624126)<span style="color:#b39ddb"> · 1997</span>
+* HUGIN-AUV concept and operational experiences to date [[Paper]](https://doi.org/10.1109/oceans.2004.1405571)<span style="color:#b39ddb"> · 2004</span>
+* Observations beneath Pine Island Glacier in West Antarctica and implications for its retreat [[Paper]](https://doi.org/10.1038/ngeo890)<span style="color:#b39ddb"> · 2010</span>
+* Development of deep-sea autonomous underwater vehicle and its applications in resource survey [[Paper]](https://doi.org/10.11817/j.ysxb.1004.0609.2021-37984)<span style="color:#b39ddb"> · 2021</span>
+* A hydrothermal investigation system for the Qianlong-II autonomous underwater vehicle [[Paper]](https://doi.org/10.1007/s13131-019-1408-4)<span style="color:#b39ddb"> · 2019</span>
+* Tethys-class long range AUVs-extending the endurance of propeller-driven cruising AUVs from days to weeks [[Paper]](https://doi.org/10.1109/AUV.2012.6380735)<span style="color:#b39ddb"> · 2012</span>
+* Power systems for autonomous underwater vehicles [[Paper]](https://doi.org/10.1109/48.972089)<span style="color:#b39ddb"> · 2001</span>
+* The Nereus hybrid underwater robotic vehicle [[Paper]](https://doi.org/10.3723/ut.28.079)<span style="color:#b39ddb"> · 2009</span>
+* Field trials of the Nereus hybrid underwater robotic vehicle in the Challenger Deep of the Mariana Trench [[Paper]](https://doi.org/10.23919/OCEANS.2009.5422311)<span style="color:#b39ddb"> · 2009</span>
+* Teleoperation and robotics under ice: Implications for planetary exploration [[Paper]](https://doi.org/10.1109/aero.2018.8396587)<span style="color:#b39ddb"> · 2018</span>
+* The Haidou-1 hybrid underwater vehicle for the Mariana Trench science exploration to 10,908 m depth [[Paper]](https://doi.org/10.1002/rob.22307)<span style="color:#b39ddb"> · 2024</span>
+* A hybrid underwater robot for multidisciplinary investigation of the ocean twilight zone [[Paper]](https://doi.org/10.1126/scirobotics.abe1901)<span style="color:#b39ddb"> · 2021</span>
+* Ocean research enabled by underwater gliders [[Paper]](https://doi.org/10.1146/annurev-marine-122414-033913)<span style="color:#b39ddb"> · 2016</span>
+* SLOCUM: An underwater glider propelled by environmental energy [[Paper]](https://doi.org/10.1109/48.972077)<span style="color:#b39ddb"> · 2001</span>
+* The autonomous underwater glider" Spray" [[Paper]](https://doi.org/10.1109/48.972076)<span style="color:#b39ddb"> · 2001</span>
+* Seaglider: A long-range autonomous underwater vehicle for oceanographic research [[Paper]](https://doi.org/10.1109/48.972073)<span style="color:#b39ddb"> · 2001</span>
+* The Trans-Atlantic Slocum glider expeditions: A catalyst for undergraduate participation in ocean science and technology [[Paper]](https://doi.org/10.4031/MTSJ.45.1.12)<span style="color:#b39ddb"> · 2011</span>
+* Design optimization and experiments of composite structure based pressure hull for full-ocean-depth underwater vehicles [[Paper]](https://doi.org/10.3390/jmse13091737)<span style="color:#b39ddb"> · 2025</span>
+* Optimal thrust development in oscillating foils with application to fish propulsion [[Paper]](https://doi.org/10.1006/jfls.1993.1012)<span style="color:#b39ddb"> · 1993</span>
+* Tunable stiffness enables fast and efficient swimming in fish-like robots [[Paper]](https://doi.org/10.1126/scirobotics.abe4088)<span style="color:#b39ddb"> · 2021</span>
+* Tuna robotics: A high-frequency experimental platform exploring the performance space of swimming fishes [[Paper]](https://doi.org/10.1126/scirobotics.aax4615)<span style="color:#b39ddb"> · 2019</span>
+* Bionic jellyfish robot achieving enhanced steering maneuverability through asymmetric tentacles [[Paper]](https://doi.org/10.1177/02783649251377101)<span style="color:#b39ddb"> · 2026</span>
+* Filose for svenning: A flow sensing bioinspired robot [[Paper]](https://doi.org/10.1109/mra.2014.2322287)<span style="color:#b39ddb"> · 2014</span>
+* Bioinspired perception: Advancements for underwater robots [[Paper]](https://doi.org/10.1016/j.oceaneng.2026.125943)<span style="color:#b39ddb"> · 2026</span>
+* Exploration of underwater life with an acoustically controlled soft robotic fish [[Paper]](https://doi.org/10.1126/scirobotics.aar3449)<span style="color:#b39ddb"> · 2018</span>
+* Eelume: A flexible and subsea resident IMR vehicle [[Paper]](https://doi.org/10.1109/oceanse.2017.8084826)<span style="color:#b39ddb"> · 2017</span>
+* Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing [[Paper]](https://doi.org/10.1126/scirobotics.abf6354)<span style="color:#b39ddb"> · 2021</span>
+* Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics [[Paper]](https://arxiv.org/abs/2506.05012)<span style="color:#b39ddb"> · 2025</span>
+* Experience on underwater artefact search using underwater walking robot Crabster CR200 [[Paper]](https://doi.org/10.23919/oceans.2015.7404618)<span style="color:#b39ddb"> · 2015</span>
+* Bioinspired underwater legged robot for seabed exploration with low environmental disturbance [[Paper]](https://doi.org/10.1126/scirobotics.aaz1012)<span style="color:#b39ddb"> · 2020</span>
+* An underwater biomimetic robot that can swim, bipedal walk and grasp [[Paper]](https://doi.org/10.1007/s42235-024-00494-7)<span style="color:#b39ddb"> · 2024</span>
+* A review and case study on Underwater Legged Robot simulation [[Paper]](https://doi.org/10.1016/j.oceaneng.2026.127084)<span style="color:#b39ddb"> · 2026</span>
+* Numerical investigation of long-term sinkage behavior of underwater landing robots on seabed sediments [[Paper]](https://doi.org/10.1016/j.oceaneng.2024.120235)<span style="color:#b39ddb"> · 2025</span>
+* Advances and future outlooks in soft robotics for minimally invasive marine biology [[Paper]](https://doi.org/10.1126/scirobotics.abm6807)<span style="color:#b39ddb"> · 2022</span>
+* Octopus-inspired sensorized soft arm for environmental interaction [[Paper]](https://doi.org/10.1126/scirobotics.adh7852)<span style="color:#b39ddb"> · 2023</span>
+* Octopus-inspired adhesive skins for intelligent and rapidly switchable underwater adhesion [[Paper]](https://doi.org/10.1126/sciadv.abq1905)<span style="color:#b39ddb"> · 2022</span>
+* Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping [[Paper]](https://doi.org/10.1038/s42256-026-01230-y)<span style="color:#b39ddb"> · 2026</span>
+* Self-powered soft robot in the Mariana Trench [[Paper]](https://doi.org/10.1038/s41586-020-03153-z)<span style="color:#b39ddb"> · 2021</span>
+* Miniature deep-sea morphable robot with multimodal locomotion [[Paper]](https://doi.org/10.1126/scirobotics.adp7821)<span style="color:#b39ddb"> · 2025</span>
+* Biomimetic underwater soft snake robot: Self-motion sensing and online gait control [[Paper]](https://doi.org/10.1109/tro.2025.3530349)<span style="color:#b39ddb"> · 2025</span>
+* Information processing via physical soft body [[Paper]](https://doi.org/10.1038/srep10487)<span style="color:#b39ddb"> · 2015</span>
+* Girona 500 AUV: From survey to intervention [[Paper]](https://doi.org/10.1109/tmech.2011.2174065)<span style="color:#b39ddb"> · 2011</span>
+* Aquanaut: A new tool for subsea inspection and intervention [[Paper]](https://doi.org/10.1109/oceans.2018.8604508)<span style="color:#b39ddb"> · 2018</span>
+* Meet Aquanaut, the underwater transformer [[Paper]](https://spectrum.ieee.org/meet-aquanaut-the-underwater-transformer)<span style="color:#b39ddb"> · —</span>
+* Multi-environment robotic transitions through adaptive morphogenesis [[Paper]](https://doi.org/10.1038/s41586-022-05188-w)<span style="color:#b39ddb"> · 2022</span>
+* RS-ModCubes: Self-reconfigurable, scalable, modular cubic robots for underwater operations [[Paper]](https://dblp.org/rec/journals/ral/ZhengDHMMZZF25.html)<span style="color:#b39ddb"> · 2025</span>
+* The morph project: Actual results [[Paper]](https://doi.org/10.1109/OCEANS-GENOVA.2015.7271714)<span style="color:#b39ddb"> · 2015</span>
 
 ## Part 2. Underwater Perception
 
-**52 references** extracted from the corresponding survey section.
+### References
 
-- [Underwater image processing: state of the art of restoration and image enhancement methods](https://doi.org/10.1155/2010/746052) · `2010` · *EURASIP J. Adv. Signal Process.* · Repository: — · [BibTeX](assets/reference.bib#L3367)
-- [A revised underwater image formation model](https://doi.org/10.1109/cvpr.2018.00703) · `2018` · *CVPR* · Repository: — · [BibTeX](assets/reference.bib#L3389)
-- [An introduction to underwater acoustics: principles and applications](https://doi.org/10.1002/9780470061617) · `2002` · *—* · Repository: — · [BibTeX](assets/reference.bib#L3444)
-- [Handbook of marine craft hydrodynamics and motion control](https://doi.org/10.1002/9781119994138) · `2021` · *—* · Repository: — · [BibTeX](assets/reference.bib#L3545)
-- [A review of touching-based underwater robotic perception and manipulation](https://doi.org/10.3390/machines13010041) · `2025` · *Machines* · Repository: — · [BibTeX](assets/reference.bib#L2093)
-- [Robust visual-based localization and mapping for underwater vehicles: A survey](https://doi.org/10.1016/j.oceaneng.2024.119274) · `2024` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3595)
-- [AQUALOC: An underwater dataset for visual--inertial--pressure localization](https://doi.org/10.1177/0278364919883346) · `2019` · *Int. J. Robot. Res.* · Repository: — · [BibTeX](assets/reference.bib#L3744)
-- [Oceansim: A gpu-accelerated underwater robot perception simulation framework](https://arxiv.org/abs/2503.01074) · `2025` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L3923)
-- [Color balance and fusion for underwater image enhancement](https://doi.org/10.1109/tip.2017.2759252) · `2017` · *IEEE Trans. Image Process.* · Repository: — · [BibTeX](assets/reference.bib#L3666)
-- [Sea-thru: A method for removing water from underwater images](https://doi.org/10.1109/cvpr.2019.00178) · `2019` · *CVPR* · Repository: — · [BibTeX](assets/reference.bib#L3398)
-- [An underwater image enhancement benchmark dataset and beyond](https://doi.org/10.1109/tip.2019.2955241) · `2019` · *IEEE Trans. Image Process.* · Repository: — · [BibTeX](assets/reference.bib#L3721)
-- [Seathru-nerf: Neural radiance fields in scattering media](https://doi.org/10.1109/cvpr52729.2023.00014) · `2023` · *CVPR* · Repository: — · [BibTeX](assets/reference.bib#L3407)
-- [Seasplat: Representing underwater scenes with 3d gaussian splatting and a physically grounded image formation model](https://arxiv.org/abs/2409.17345) · `2025` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L3426)
-- [Watersplatting: Fast underwater 3d scene reconstruction using gaussian splatting](https://arxiv.org/abs/2408.08206) · `2025` · *3DV* · Repository: — · [BibTeX](assets/reference.bib#L3435)
-- [Spatial residual for underwater object detection](https://doi.org/10.1109/tpami.2025.3548652) · `2025` · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4491)
-- [Semantic contrast for domain-robust underwater image quality assessment](https://doi.org/10.1109/tpami.2026.3654426) · `2026` · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4502)
-- [Self-MAR: Self-Supervised Multi-Stage Autoregressive Model for Water-Related Optical Image Enhancement](https://doi.org/10.1109/tpami.2026.3744172) · `2026` · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4518)
-- [Three-dimensional reconstruction of underwater objects using wide-aperture imaging SONAR](https://doi.org/10.1002/rob.21783) · `2018` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L3789)
-- [AUV-based underwater 3-D point cloud generation using acoustic lens-based multibeam sonar](https://doi.org/10.1109/joe.2017.2751139) · `2017` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3688)
-- [Probabilistic 3D reconstruction using two sonar devices](https://doi.org/10.3390/s22062094) · `2022` · *Sensors* · Repository: — · [BibTeX](assets/reference.bib#L3699)
-- [Differentiable space carving for 3D reconstruction using imaging sonar](https://doi.org/10.1109/lra.2024.3469778) · `2024` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L3811)
-- [MV3D: multi-view 3D reconstruction of objects using forward-looking sonar](https://www.dfki.de/en/web/research/projects-and-publications/publication/16038) · `2025` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L3710)
-- [Artificial fish skin of self-powered micro-electromechanical systems hair cells for sensing hydrodynamic flow phenomena](https://doi.org/10.1098/rsif.2015.0322) · `2015` · *J. R. Soc. Interface* · Repository: — · [BibTeX](assets/reference.bib#L3552)
-- [Distributed flow estimation and closed-loop control of an underwater vehicle with a multi-modal artificial lateral line](https://doi.org/10.1088/1748-3190/10/2/025002) · `2015` · *Bioinspir. Biomim.* · Repository: — · [BibTeX](assets/reference.bib#L3562)
-- [Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing](https://doi.org/10.1126/scirobotics.abf6354) · `2021` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1500)
-- [Embodied hydrodynamic sensing and estimation using Koopman modes in an underwater environment](https://doi.org/10.23919/acc53348.2022.9867211) · `2022` · *ACC* · Repository: — · [BibTeX](assets/reference.bib#L3647)
-- [Compliant underwater manipulator with integrated tactile sensor for nonlinear force feedback control of an SMA actuation system](https://doi.org/10.1016/j.sna.2020.112221) · `2020` · *Sens. Actuators A Phys.* · Repository: — · [BibTeX](assets/reference.bib#L3656)
-- [A bio-inspired and self-powered triboelectric tactile sensor for underwater vehicle perception](https://doi.org/10.1038/s41528-022-00160-0) · `2022` · *npj Flex. Electron.* · Repository: — · [BibTeX](assets/reference.bib#L3840)
-- [Tactile sensing for soft robotic manipulators in 50 MPa hydrostatic pressure environments](https://doi.org/10.1002/aisy.202300296) · `2023` · *Adv. Intell. Syst.* · Repository: — · [BibTeX](assets/reference.bib#L1365)
-- [A palm-like 3D tactile sensor based on liquid-metal triboelectric nanogenerator for underwater robot gripper](https://doi.org/10.1007/s12274-024-6903-3) · `2024` · *Nano Res.* · Repository: — · [BibTeX](assets/reference.bib#L3767)
-- [GelUW: A novel underwater vision-based tactile sensor for geometry perception](https://doi.org/10.1109/jas.2025.125450) · `2025` · *IEEE/CAA J. Autom. Sinica* · Repository: — · [BibTeX](assets/reference.bib#L3616)
-- [A bioinspired deep-sea iontronic skin for underwater robotic tactile sensing](https://doi.org/10.1038/s41528-025-00508-2) · `2025` · *npj Flex. Electron.* · Repository: — · [BibTeX](assets/reference.bib#L2426)
-- [SVIn2: A multi-sensor fusion-based underwater SLAM system](https://doi.org/10.1177/02783649221110259) · `2022` · *Int. J. Robot. Res.* · Repository: — · [BibTeX](assets/reference.bib#L3755)
-- [BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation](https://doi.org/10.1016/j.engappai.2022.105216) · `2022` · *Engineering Applications of Artificial Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4046)
-- [Aoneus: A neural rendering framework for acoustic-optical sensor fusion](https://doi.org/10.1145/3641519.3657446) · `2024` · *SIGGRAPH* · Repository: — · [BibTeX](assets/reference.bib#L3482)
-- [Z-splat: Z-axis Gaussian splatting for camera-sonar fusion](https://doi.org/10.1109/tpami.2024.3462290) · `2024` · *IEEE Trans. Pattern Anal. Mach. Intell.* · Repository: — · [BibTeX](assets/reference.bib#L3490)
-- [OASIS: Real-time opti-acoustic sensing for intervention systems in unstructured environments](https://doi.org/10.1109/iros60139.2025.11246656) · `2025` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L3501)
-- [Opti-acoustic scene reconstruction in highly turbid underwater environments](https://doi.org/10.1109/iros60139.2025.11247733) · `2025` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L3510)
-- [OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles](https://doi.org/10.1109/lra.2025.3605091) · `2025` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L3519)
-- [Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments](https://arxiv.org/abs/2603.13585) · `2026` · *arXiv preprint arXiv:2603.13585* · Repository: — · [BibTeX](assets/reference.bib#L3527)
-- [Stonefish: An advanced open-source simulation tool designed for marine robotics, with a ros interface](https://doi.org/10.1109/oceanse.2019.8867434) · `2019` · *OCEANS 2019-Marseille* · Repository: — · [BibTeX](assets/reference.bib#L3891)
-- [Holoocean: An underwater robotics simulator](https://doi.org/10.1109/icra46639.2022.9812353) · `2022` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L3629)
-- [Dave aquatic virtual environment: Toward a general underwater robotics simulator](https://doi.org/10.1109/auv53081.2022.9965808) · `2022` · *IEEE/OES AUV* · Repository: — · [BibTeX](assets/reference.bib#L3638)
-- [Marinegym: A high-performance reinforcement learning platform for underwater robotics](https://doi.org/10.1109/iros60139.2025.11246146) · `2025` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L3914)
-- [Fast underwater image enhancement for improved visual perception](https://doi.org/10.1109/lra.2020.2974710) · `2020` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L3677)
-- [Single-step latent diffusion for underwater image restoration](https://doi.org/10.1109/tpami.2025.3599775) · `2025` · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4483)
-- [UIS-Mamba++: Iterative Graph Scan and Hidden State Modulation for Robust Underwater Instance Segmentation](https://doi.org/10.1109/tpami.2026.3765826) · `2026` · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4510)
-- [AUV navigation and localization: A review](https://doi.org/10.1109/joe.2013.2278891) · `2013` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3078)
-- [Underwater-sonar-image-based 3D point cloud reconstruction for high data utilization and object classification using a neural network](https://doi.org/10.3390/electronics9111763) · `2020` · *Electronics* · Repository: — · [BibTeX](assets/reference.bib#L3800)
-- [Gelsight: High-resolution robot tactile sensors for estimating geometry and force](https://doi.org/10.3390/s17122762) · `2017` · *Sensors* · Repository: — · [BibTeX](assets/reference.bib#L3584)
-- [Two-Stage Probabilistic 3D Reconstruction of Underwater Objects via Range-Adaptive Sonar and Optical Fusion in Turbid Environments](https://doi.org/10.1007/s12555-026-00045-2) · `2026` · *Int. J. Control Autom. Syst.* · Repository: — · [BibTeX](assets/reference.bib#L3534)
-- [Underwater 3D reconstruction via uncertainty-aware binocular-sonar fusion and local transformation refinement](https://doi.org/10.26599/c2st.2026.9700005) · `2026` · *C2 Sci. Technol.* · Repository: — · [BibTeX](assets/reference.bib#L3778)
+* Underwater image processing: state of the art of restoration and image enhancement methods [[Paper]](https://doi.org/10.1155/2010/746052)<span style="color:#b39ddb"> · 2010</span>
+* A revised underwater image formation model [[Paper]](https://doi.org/10.1109/cvpr.2018.00703)<span style="color:#b39ddb"> · 2018</span>
+* An introduction to underwater acoustics: principles and applications [[Paper]](https://doi.org/10.1002/9780470061617)<span style="color:#b39ddb"> · 2002</span>
+* Handbook of marine craft hydrodynamics and motion control [[Paper]](https://doi.org/10.1002/9781119994138)<span style="color:#b39ddb"> · 2021</span>
+* A review of touching-based underwater robotic perception and manipulation [[Paper]](https://doi.org/10.3390/machines13010041)<span style="color:#b39ddb"> · 2025</span>
+* Robust visual-based localization and mapping for underwater vehicles: A survey [[Paper]](https://doi.org/10.1016/j.oceaneng.2024.119274)<span style="color:#b39ddb"> · 2024</span>
+* AQUALOC: An underwater dataset for visual--inertial--pressure localization [[Paper]](https://doi.org/10.1177/0278364919883346)<span style="color:#b39ddb"> · 2019</span>
+* Oceansim: A gpu-accelerated underwater robot perception simulation framework [[Paper]](https://arxiv.org/abs/2503.01074)<span style="color:#b39ddb"> · 2025</span>
+* Color balance and fusion for underwater image enhancement [[Paper]](https://doi.org/10.1109/tip.2017.2759252)<span style="color:#b39ddb"> · 2017</span>
+* Sea-thru: A method for removing water from underwater images [[Paper]](https://doi.org/10.1109/cvpr.2019.00178)<span style="color:#b39ddb"> · 2019</span>
+* An underwater image enhancement benchmark dataset and beyond [[Paper]](https://doi.org/10.1109/tip.2019.2955241)<span style="color:#b39ddb"> · 2019</span>
+* Seathru-nerf: Neural radiance fields in scattering media [[Paper]](https://doi.org/10.1109/cvpr52729.2023.00014)<span style="color:#b39ddb"> · 2023</span>
+* Seasplat: Representing underwater scenes with 3d gaussian splatting and a physically grounded image formation model [[Paper]](https://arxiv.org/abs/2409.17345)<span style="color:#b39ddb"> · 2025</span>
+* Watersplatting: Fast underwater 3d scene reconstruction using gaussian splatting [[Paper]](https://arxiv.org/abs/2408.08206)<span style="color:#b39ddb"> · 2025</span>
+* Spatial residual for underwater object detection [[Paper]](https://doi.org/10.1109/tpami.2025.3548652)<span style="color:#b39ddb"> · 2025</span>
+* Semantic contrast for domain-robust underwater image quality assessment [[Paper]](https://doi.org/10.1109/tpami.2026.3654426)<span style="color:#b39ddb"> · 2026</span>
+* Self-MAR: Self-Supervised Multi-Stage Autoregressive Model for Water-Related Optical Image Enhancement [[Paper]](https://doi.org/10.1109/tpami.2026.3744172)<span style="color:#b39ddb"> · 2026</span>
+* Three-dimensional reconstruction of underwater objects using wide-aperture imaging SONAR [[Paper]](https://doi.org/10.1002/rob.21783)<span style="color:#b39ddb"> · 2018</span>
+* AUV-based underwater 3-D point cloud generation using acoustic lens-based multibeam sonar [[Paper]](https://doi.org/10.1109/joe.2017.2751139)<span style="color:#b39ddb"> · 2017</span>
+* Probabilistic 3D reconstruction using two sonar devices [[Paper]](https://doi.org/10.3390/s22062094)<span style="color:#b39ddb"> · 2022</span>
+* Differentiable space carving for 3D reconstruction using imaging sonar [[Paper]](https://doi.org/10.1109/lra.2024.3469778)<span style="color:#b39ddb"> · 2024</span>
+* MV3D: multi-view 3D reconstruction of objects using forward-looking sonar [[Paper]](https://www.dfki.de/en/web/research/projects-and-publications/publication/16038)<span style="color:#b39ddb"> · 2025</span>
+* Artificial fish skin of self-powered micro-electromechanical systems hair cells for sensing hydrodynamic flow phenomena [[Paper]](https://doi.org/10.1098/rsif.2015.0322)<span style="color:#b39ddb"> · 2015</span>
+* Distributed flow estimation and closed-loop control of an underwater vehicle with a multi-modal artificial lateral line [[Paper]](https://doi.org/10.1088/1748-3190/10/2/025002)<span style="color:#b39ddb"> · 2015</span>
+* Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing [[Paper]](https://doi.org/10.1126/scirobotics.abf6354)<span style="color:#b39ddb"> · 2021</span>
+* Embodied hydrodynamic sensing and estimation using Koopman modes in an underwater environment [[Paper]](https://doi.org/10.23919/acc53348.2022.9867211)<span style="color:#b39ddb"> · 2022</span>
+* Compliant underwater manipulator with integrated tactile sensor for nonlinear force feedback control of an SMA actuation system [[Paper]](https://doi.org/10.1016/j.sna.2020.112221)<span style="color:#b39ddb"> · 2020</span>
+* A bio-inspired and self-powered triboelectric tactile sensor for underwater vehicle perception [[Paper]](https://doi.org/10.1038/s41528-022-00160-0)<span style="color:#b39ddb"> · 2022</span>
+* Tactile sensing for soft robotic manipulators in 50 MPa hydrostatic pressure environments [[Paper]](https://doi.org/10.1002/aisy.202300296)<span style="color:#b39ddb"> · 2023</span>
+* A palm-like 3D tactile sensor based on liquid-metal triboelectric nanogenerator for underwater robot gripper [[Paper]](https://doi.org/10.1007/s12274-024-6903-3)<span style="color:#b39ddb"> · 2024</span>
+* GelUW: A novel underwater vision-based tactile sensor for geometry perception [[Paper]](https://doi.org/10.1109/jas.2025.125450)<span style="color:#b39ddb"> · 2025</span>
+* A bioinspired deep-sea iontronic skin for underwater robotic tactile sensing [[Paper]](https://doi.org/10.1038/s41528-025-00508-2)<span style="color:#b39ddb"> · 2025</span>
+* SVIn2: A multi-sensor fusion-based underwater SLAM system [[Paper]](https://doi.org/10.1177/02783649221110259)<span style="color:#b39ddb"> · 2022</span>
+* BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation [[Paper]](https://doi.org/10.1016/j.engappai.2022.105216)<span style="color:#b39ddb"> · 2022</span>
+* Aoneus: A neural rendering framework for acoustic-optical sensor fusion [[Paper]](https://doi.org/10.1145/3641519.3657446)<span style="color:#b39ddb"> · 2024</span>
+* Z-splat: Z-axis Gaussian splatting for camera-sonar fusion [[Paper]](https://doi.org/10.1109/tpami.2024.3462290)<span style="color:#b39ddb"> · 2024</span>
+* OASIS: Real-time opti-acoustic sensing for intervention systems in unstructured environments [[Paper]](https://doi.org/10.1109/iros60139.2025.11246656)<span style="color:#b39ddb"> · 2025</span>
+* Opti-acoustic scene reconstruction in highly turbid underwater environments [[Paper]](https://doi.org/10.1109/iros60139.2025.11247733)<span style="color:#b39ddb"> · 2025</span>
+* OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles [[Paper]](https://doi.org/10.1109/lra.2025.3605091)<span style="color:#b39ddb"> · 2025</span>
+* Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments [[Paper]](https://arxiv.org/abs/2603.13585)<span style="color:#b39ddb"> · 2026</span>
+* Stonefish: An advanced open-source simulation tool designed for marine robotics, with a ros interface [[Paper]](https://doi.org/10.1109/oceanse.2019.8867434)<span style="color:#b39ddb"> · 2019</span>
+* Holoocean: An underwater robotics simulator [[Paper]](https://doi.org/10.1109/icra46639.2022.9812353)<span style="color:#b39ddb"> · 2022</span>
+* Dave aquatic virtual environment: Toward a general underwater robotics simulator [[Paper]](https://doi.org/10.1109/auv53081.2022.9965808)<span style="color:#b39ddb"> · 2022</span>
+* Marinegym: A high-performance reinforcement learning platform for underwater robotics [[Paper]](https://doi.org/10.1109/iros60139.2025.11246146)<span style="color:#b39ddb"> · 2025</span>
+* Fast underwater image enhancement for improved visual perception [[Paper]](https://doi.org/10.1109/lra.2020.2974710)<span style="color:#b39ddb"> · 2020</span>
+* Single-step latent diffusion for underwater image restoration [[Paper]](https://doi.org/10.1109/tpami.2025.3599775)<span style="color:#b39ddb"> · 2025</span>
+* UIS-Mamba++: Iterative Graph Scan and Hidden State Modulation for Robust Underwater Instance Segmentation [[Paper]](https://doi.org/10.1109/tpami.2026.3765826)<span style="color:#b39ddb"> · 2026</span>
+* AUV navigation and localization: A review [[Paper]](https://doi.org/10.1109/joe.2013.2278891)<span style="color:#b39ddb"> · 2013</span>
+* Underwater-sonar-image-based 3D point cloud reconstruction for high data utilization and object classification using a neural network [[Paper]](https://doi.org/10.3390/electronics9111763)<span style="color:#b39ddb"> · 2020</span>
+* Gelsight: High-resolution robot tactile sensors for estimating geometry and force [[Paper]](https://doi.org/10.3390/s17122762)<span style="color:#b39ddb"> · 2017</span>
+* Two-Stage Probabilistic 3D Reconstruction of Underwater Objects via Range-Adaptive Sonar and Optical Fusion in Turbid Environments [[Paper]](https://doi.org/10.1007/s12555-026-00045-2)<span style="color:#b39ddb"> · 2026</span>
+* Underwater 3D reconstruction via uncertainty-aware binocular-sonar fusion and local transformation refinement [[Paper]](https://doi.org/10.26599/c2st.2026.9700005)<span style="color:#b39ddb"> · 2026</span>
 
 ## Part 3. Underwater Navigation
 
-**31 references** extracted from the corresponding survey section.
+### References
 
-- [Underwater robots: From remotely operated vehicles to intervention-autonomous underwater vehicles](https://doi.org/10.1109/mra.2019.2908063) · `2019` · *IEEE Robot. Autom. Mag.* · Repository: — · [BibTeX](assets/reference.bib#L3066)
-- [A survey on path planning for persistent autonomy of autonomous underwater vehicles](https://doi.org/10.1016/j.oceaneng.2015.10.007) · `2015` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3100)
-- [AUV navigation and localization: A review](https://doi.org/10.1109/joe.2013.2278891) · `2013` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3078)
-- [A review of path following, trajectory tracking, and formation control for autonomous underwater vehicles](https://doi.org/10.3390/drones9040286) · `2025` · *Drones* · Repository: — · [BibTeX](assets/reference.bib#L3123)
-- [Underwater acoustic communications: Design considerations on the physical layer](https://doi.org/10.1109/wons.2008.4459349) · `2008` · *WONS* · Repository: — · [BibTeX](assets/reference.bib#L3090)
-- [Advances in single-beacon one-way-travel-time acoustic navigation for underwater vehicles](https://doi.org/10.1177/0278364912446166) · `2012` · *Int. J. Robot. Res.* · Repository: — · [BibTeX](assets/reference.bib#L3223)
-- [Bathymetric particle filter SLAM using trajectory maps](https://doi.org/10.1177/0278364912459666) · `2012` · *Int. J. Robot. Res.* · Repository: — · [BibTeX](assets/reference.bib#L3234)
-- [Real-time visual SLAM for autonomous underwater hull inspection using visual saliency](https://doi.org/10.1109/tro.2012.2235699) · `2013` · *IEEE Trans. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L3245)
-- [Nonlinear model predictive control applied to an autonomous underwater vehicle](https://doi.org/10.1109/joe.2019.2919860) · `2019` · *IEEE J. Ocean. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3256)
-- [Lagrangian coherent structure assisted path planning for transoceanic autonomous underwater vehicle missions](https://doi.org/10.1038/s41598-018-23028-8) · `2018` · *Sci. Rep.* · Repository: — · [BibTeX](assets/reference.bib#L3267)
-- [Online motion planning for unexplored underwater environments using autonomous underwater vehicles](https://doi.org/10.1002/rob.21827) · `2019` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L3111)
-- [Multisensor online 3D view planning for autonomous underwater exploration](https://doi.org/10.1002/rob.21951) · `2020` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L3278)
-- [Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning](https://doi.org/10.1016/j.robot.2018.05.016) · `2018` · *Robot. Auton. Syst.* · Repository: — · [BibTeX](assets/reference.bib#L3156)
-- [AUV position tracking control using end-to-end deep reinforcement learning](https://doi.org/10.1109/oceans.2018.8604791) · `2018` · *OCEANS 2018 MTS/IEEE Charleston* · Repository: — · [BibTeX](assets/reference.bib#L3166)
-- [AUV 3D Path Planning Based on the Improved Hierarchical Deep Q Network.](https://doi.org/10.3390/jmse8020145) · `2020` · *J. Mar. Sci. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3289)
-- [Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles](https://arxiv.org/abs/2006.16235) · `2020` · *arXiv preprint arXiv:2006.16235* · Repository: — · [BibTeX](assets/reference.bib#L3195)
-- [Deep reinforcement learning controller for 3D path following and collision avoidance by autonomous underwater vehicles](https://doi.org/10.3389/frobt.2020.566037) · `2021` · *Front. Robot. AI* · Repository: — · [BibTeX](assets/reference.bib#L3299)
-- [Path planning based on deep reinforcement learning for autonomous underwater vehicles under ocean current disturbance](https://doi.org/10.1109/tiv.2022.3153352) · `2022` · *IEEE Trans. Intell. Veh.* · Repository: — · [BibTeX](assets/reference.bib#L3309)
-- [AUV path tracking with real-time obstacle avoidance via reinforcement learning under adaptive constraints](https://doi.org/10.1016/j.oceaneng.2022.111453) · `2022` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3320)
-- [Generative adversarial interactive imitation learning for path following of autonomous underwater vehicle](https://doi.org/10.1016/j.oceaneng.2022.111971) · `2022` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3330)
-- [Intelligent path planning of underwater robot based on reinforcement learning](https://doi.org/10.1109/tase.2022.3190901) · `2022` · *IEEE Trans. Autom. Sci. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3175)
-- [AUV 3D docking control using deep reinforcement learning](https://doi.org/10.1016/j.oceaneng.2023.115021) · `2023` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3203)
-- [Imitation learning from imperfect demonstrations for AUV path tracking and obstacle avoidance](https://doi.org/10.1016/j.oceaneng.2024.117287) · `2024` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3340)
-- [Path planning of autonomous underwater vehicle in unknown environment based on improved deep reinforcement learning](https://doi.org/10.1016/j.oceaneng.2024.117547) · `2024` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3213)
-- [Uivnav: Underwater information-driven vision-based navigation via imitation learning](https://doi.org/10.1109/icra57147.2024.10611203) · `2024` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L3186)
-- [Oceanplan: Hierarchical planning and replanning for natural language auv piloting in large-scale unexplored ocean environments](https://doi.org/10.1145/3699432.3699496) · `2024` · *WUWNet* · Repository: — · [BibTeX](assets/reference.bib#L3350)
-- [USIM and U0: A vision-language-action dataset and model for general underwater robots](https://arxiv.org/abs/2510.07869) · `2025` · *arXiv preprint arXiv:2510.07869* · Repository: — · [BibTeX](assets/reference.bib#L3964)
-- [The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation](https://doi.org/10.1038/s41598-026-63051-8) · `2026` · *Sci. Rep.* · Repository: — · [BibTeX](assets/reference.bib#L3148)
-- [NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864) · `2026` · *arXiv preprint arXiv:2611.24864* · Repository: — · [BibTeX](assets/reference.bib#L3141)
-- [AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents](https://arxiv.org/abs/2609.33299) · `2026` · *arXiv preprint arXiv:2609.33299* · Repository: — · [BibTeX](assets/reference.bib#L3134)
-- [World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms](https://arxiv.org/abs/2608.19661) · `2026` · *arXiv preprint arXiv:2608.19661* · Repository: — · [BibTeX](assets/reference.bib#L3358)
+* Underwater robots: From remotely operated vehicles to intervention-autonomous underwater vehicles [[Paper]](https://doi.org/10.1109/mra.2019.2908063)<span style="color:#b39ddb"> · 2019</span>
+* A survey on path planning for persistent autonomy of autonomous underwater vehicles [[Paper]](https://doi.org/10.1016/j.oceaneng.2015.10.007)<span style="color:#b39ddb"> · 2015</span>
+* AUV navigation and localization: A review [[Paper]](https://doi.org/10.1109/joe.2013.2278891)<span style="color:#b39ddb"> · 2013</span>
+* A review of path following, trajectory tracking, and formation control for autonomous underwater vehicles [[Paper]](https://doi.org/10.3390/drones9040286)<span style="color:#b39ddb"> · 2025</span>
+* Underwater acoustic communications: Design considerations on the physical layer [[Paper]](https://doi.org/10.1109/wons.2008.4459349)<span style="color:#b39ddb"> · 2008</span>
+* Advances in single-beacon one-way-travel-time acoustic navigation for underwater vehicles [[Paper]](https://doi.org/10.1177/0278364912446166)<span style="color:#b39ddb"> · 2012</span>
+* Bathymetric particle filter SLAM using trajectory maps [[Paper]](https://doi.org/10.1177/0278364912459666)<span style="color:#b39ddb"> · 2012</span>
+* Real-time visual SLAM for autonomous underwater hull inspection using visual saliency [[Paper]](https://doi.org/10.1109/tro.2012.2235699)<span style="color:#b39ddb"> · 2013</span>
+* Nonlinear model predictive control applied to an autonomous underwater vehicle [[Paper]](https://doi.org/10.1109/joe.2019.2919860)<span style="color:#b39ddb"> · 2019</span>
+* Lagrangian coherent structure assisted path planning for transoceanic autonomous underwater vehicle missions [[Paper]](https://doi.org/10.1038/s41598-018-23028-8)<span style="color:#b39ddb"> · 2018</span>
+* Online motion planning for unexplored underwater environments using autonomous underwater vehicles [[Paper]](https://doi.org/10.1002/rob.21827)<span style="color:#b39ddb"> · 2019</span>
+* Multisensor online 3D view planning for autonomous underwater exploration [[Paper]](https://doi.org/10.1002/rob.21951)<span style="color:#b39ddb"> · 2020</span>
+* Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning [[Paper]](https://doi.org/10.1016/j.robot.2018.05.016)<span style="color:#b39ddb"> · 2018</span>
+* AUV position tracking control using end-to-end deep reinforcement learning [[Paper]](https://doi.org/10.1109/oceans.2018.8604791)<span style="color:#b39ddb"> · 2018</span>
+* AUV 3D Path Planning Based on the Improved Hierarchical Deep Q Network. [[Paper]](https://doi.org/10.3390/jmse8020145)<span style="color:#b39ddb"> · 2020</span>
+* Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles [[Paper]](https://arxiv.org/abs/2006.16235)<span style="color:#b39ddb"> · 2020</span>
+* Deep reinforcement learning controller for 3D path following and collision avoidance by autonomous underwater vehicles [[Paper]](https://doi.org/10.3389/frobt.2020.566037)<span style="color:#b39ddb"> · 2021</span>
+* Path planning based on deep reinforcement learning for autonomous underwater vehicles under ocean current disturbance [[Paper]](https://doi.org/10.1109/tiv.2022.3153352)<span style="color:#b39ddb"> · 2022</span>
+* AUV path tracking with real-time obstacle avoidance via reinforcement learning under adaptive constraints [[Paper]](https://doi.org/10.1016/j.oceaneng.2022.111453)<span style="color:#b39ddb"> · 2022</span>
+* Generative adversarial interactive imitation learning for path following of autonomous underwater vehicle [[Paper]](https://doi.org/10.1016/j.oceaneng.2022.111971)<span style="color:#b39ddb"> · 2022</span>
+* Intelligent path planning of underwater robot based on reinforcement learning [[Paper]](https://doi.org/10.1109/tase.2022.3190901)<span style="color:#b39ddb"> · 2022</span>
+* AUV 3D docking control using deep reinforcement learning [[Paper]](https://doi.org/10.1016/j.oceaneng.2023.115021)<span style="color:#b39ddb"> · 2023</span>
+* Imitation learning from imperfect demonstrations for AUV path tracking and obstacle avoidance [[Paper]](https://doi.org/10.1016/j.oceaneng.2024.117287)<span style="color:#b39ddb"> · 2024</span>
+* Path planning of autonomous underwater vehicle in unknown environment based on improved deep reinforcement learning [[Paper]](https://doi.org/10.1016/j.oceaneng.2024.117547)<span style="color:#b39ddb"> · 2024</span>
+* Uivnav: Underwater information-driven vision-based navigation via imitation learning [[Paper]](https://doi.org/10.1109/icra57147.2024.10611203)<span style="color:#b39ddb"> · 2024</span>
+* Oceanplan: Hierarchical planning and replanning for natural language auv piloting in large-scale unexplored ocean environments [[Paper]](https://doi.org/10.1145/3699432.3699496)<span style="color:#b39ddb"> · 2024</span>
+* USIM and U0: A vision-language-action dataset and model for general underwater robots [[Paper]](https://arxiv.org/abs/2510.07869)<span style="color:#b39ddb"> · 2025</span>
+* The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation [[Paper]](https://doi.org/10.1038/s41598-026-63051-8)<span style="color:#b39ddb"> · 2026</span>
+* NereidVLA: Learning to Understand and Navigate the Underwater World [[Paper]](https://arxiv.org/abs/2611.24864)<span style="color:#b39ddb"> · 2026</span>
+* AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents [[Paper]](https://arxiv.org/abs/2609.33299)<span style="color:#b39ddb"> · 2026</span>
+* World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms [[Paper]](https://arxiv.org/abs/2608.19661)<span style="color:#b39ddb"> · 2026</span>
 
 ## Part 4. Underwater Manipulation
 
 **53 references** extracted from the corresponding survey section.
 
-- [Experiments in the coordinated control of an underwater arm/vehicle system](https://doi.org/10.1007/BF00141156) · `1996` · *Auton. Robots* · Repository: — · [BibTeX](assets/reference.bib#L2733)
-- [Toward persistent autonomous intervention in a subsea panel](https://doi.org/10.1007/s10514-015-9511-7) · `2016` · *Auton. Robots* · Repository: — · [BibTeX](assets/reference.bib#L1103)
-- [I-AUV docking and panel intervention at sea](https://pmc.ncbi.nlm.nih.gov/articles/PMC5087461/) · `2016` · *Sensors* · Repository: — · [BibTeX](assets/reference.bib#L2482)
-- [Ocean one: A robotic avatar for oceanic discovery](https://doi.org/10.1109/mra.2016.2613281) · `2016` · *IEEE Robot. Autom. Mag.* · Repository: — · [BibTeX](assets/reference.bib#L1969)
-- [MR-UBi: Mixed Reality-Based Underwater Robot Arm Teleoperation System with Reaction Torque Indicator via Bilateral Control](https://arxiv.org/abs/2510.20407) · `2026` · *IEEE Access* · Repository: — · [BibTeX](assets/reference.bib#L3020)
-- [Underwater intervention with remote supervision via satellite communication: Developed control architecture and experimental results within the dexrov project](https://doi.org/10.1109/tcst.2020.2971440) · `2020` · *IEEE Trans. Control Syst. Technol.* · Repository: — · [BibTeX](assets/reference.bib#L2769)
-- [A shared autonomy system for precise and efficient remote underwater manipulation](https://doi.org/10.1109/tro.2024.3431830) · `2024` · *IEEE Trans. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L2781)
-- [Towards automated sample collection and return in extreme underwater environments](https://doi.org/10.55417/fr.2022045) · `2022` · *Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L2792)
-- [Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping](https://doi.org/10.1038/s42256-026-01230-y) · `2026` · *Nat. Mach. Intell.* · Repository: — · [BibTeX](assets/reference.bib#L1376)
-- [Floating underwater manipulation: Developed control methodology and experimental validation within the trident project](https://doi.org/10.1002/rob.21497) · `2014` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1092)
-- [Twinbot: Autonomous underwater cooperative transportation](https://doi.org/10.1109/access.2021.3063669) · `2021` · *IEEE Access* · Repository: — · [BibTeX](assets/reference.bib#L2837)
-- [Multirepresentation, multiheuristic A* search-based motion planning for a free-floating underwater vehicle-manipulator system in unknown environment](https://doi.org/10.1002/rob.21923) · `2020` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L2825)
-- [Dynamic end effector trajectory tracking for small-scale underwater vehicle-manipulator systems (uvms): Modeling, control, and experimental validation](https://doi.org/10.1109/ICRA55743.2025.11128667) · `2025` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L2858)
-- [Adaptive admittance control in task-priority framework for contact force control in autonomous underwater floating manipulation](https://doi.org/10.1109/IROS.2018.8593542) · `2018` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L2848)
-- [Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots](https://arxiv.org/abs/2611.25373) · `2026` · *arXiv preprint arXiv:2611.25373* · Repository: — · [BibTeX](assets/reference.bib#L2868)
-- [Learning multiple strategies to perform a valve turning with underwater currents using an I-AUV](https://doi.org/10.1109/oceans-genova.2015.7271609) · `2015` · *OCEANS 2015-Genova* · Repository: — · [BibTeX](assets/reference.bib#L2876)
-- [Learning from demonstration for semi-autonomous teleoperation](https://doi.org/10.1007/s10514-018-9745-2) · `2019` · *Auton. Robots* · Repository: — · [BibTeX](assets/reference.bib#L2886)
-- [A synchronous multi-agent reinforcement learning framework for UVMS grasping](https://doi.org/10.1016/j.oceaneng.2024.118155) · `2024` · *Ocean Eng.* · Repository: — · [BibTeX](assets/reference.bib#L2898)
-- [Planning and motion control for underwater bimanual soft manipulator in underwater grasping task](https://doi.org/10.1109/TMECH.2023.3333317) · `2023` · *IEEE/ASME Trans. Mechatronics* · Repository: — · [BibTeX](assets/reference.bib#L3041)
-- [Learning-based underwater autonomous grasping via 3D point cloud](https://doi.org/10.23919/oceans44145.2021.9706035) · `2021` · *OCEANS 2021: San Diego--Porto* · Repository: — · [BibTeX](assets/reference.bib#L2909)
-- [Pugs: Perceptual uncertainty for grasp selection in underwater environments](https://doi.org/10.1109/icra55743.2025.11128019) · `2025` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L2919)
-- [An improved SAC-based deep reinforcement learning framework for collaborative pushing and grasping in underwater environments](https://doi.org/10.1109/tim.2024.3379048) · `2024` · *IEEE Trans. Instrum. Meas.* · Repository: — · [BibTeX](assets/reference.bib#L3053)
-- [Underwater perception and autonomous operation for underwater vehicle-manipulator systems: Methodology and experiment](https://doi.org/10.1109/TMECH.2025.3563632) · `2025` · *IEEE/ASME Trans. Mechatronics* · Repository: — · [BibTeX](assets/reference.bib#L3029)
-- [An Adaptive Visual--Tactile Fusion Reinforcement Learning Method for Underwater Manipulator Grasping](https://doi.org/10.3390/jmse14111027) · `2026` · *J. Mar. Sci. Eng.* · Repository: — · [BibTeX](assets/reference.bib#L3008)
-- [Force-aware imitation learning for subsea robotic jumper pipe installation](https://doi.org/10.1016/j.autcon.2026.107027) · `2026` · *Autom. Constr.* · Repository: — · [BibTeX](assets/reference.bib#L2928)
-- [Bi-aqua: Bilateral control-based imitation learning for underwater robot arms via lighting-aware action chunking with transformers](https://doi.org/10.1109/iros61738.2026.11776730) · `2026` · *IROS* · Repository: — · [BibTeX](assets/reference.bib#L2939)
-- [Self-improving autonomous underwater manipulation](https://doi.org/10.1109/icra55743.2025.11128759) · `2025` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L1764)
-- [UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation](https://arxiv.org/abs/2603.27012) · `2026` · *arXiv preprint arXiv:2603.27012* · Repository: — · [BibTeX](assets/reference.bib#L1385)
-- [Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller](https://arxiv.org/abs/2612.09232) · `2026` · *arXiv preprint arXiv:2612.09232* · Repository: — · [BibTeX](assets/reference.bib#L2992)
-- [ULOHA: An Underwater Bimanual Robot System for Robot Learning](https://arxiv.org/abs/2609.19200) · `2026` · *arXiv preprint arXiv:2609.19200* · Repository: — · [BibTeX](assets/reference.bib#L2949)
-- [WasserMan: Benchmark for Underwater Manipulation Policy Learning](https://arxiv.org/abs/2610.04536) · `2026` · *arXiv preprint arXiv:2610.04536* · Repository: — · [BibTeX](assets/reference.bib#L2957)
-- [Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation](https://arxiv.org/abs/2610.38199) · `2026` · *arXiv preprint arXiv:2610.38199* · Repository: — · [BibTeX](assets/reference.bib#L2966)
-- [USIM and U0: A vision-language-action dataset and model for general underwater robots](https://arxiv.org/abs/2510.07869) · `2025` · *arXiv preprint arXiv:2510.07869* · Repository: — · [BibTeX](assets/reference.bib#L3964)
-- [AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents](https://arxiv.org/abs/2609.33299) · `2026` · *arXiv preprint arXiv:2609.33299* · Repository: — · [BibTeX](assets/reference.bib#L3134)
-- [Towards Autonomous Underwater Intervention through LLM-Generated Behavior Trees for Adaptive Task-Priority Control](https://doi.org/10.1109/MetroSea71084.2026.11802437) · `2026` · *Workshop MetroSea* · Repository: — · [BibTeX](assets/reference.bib#L2982)
-- [AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy](https://arxiv.org/abs/2609.23133) · `2026` · *arXiv preprint arXiv:2609.23133* · Repository: — · [BibTeX](assets/reference.bib#L2974)
-- [BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation](https://doi.org/10.1016/j.engappai.2022.105216) · `2022` · *Engineering Applications of Artificial Intelligence* · Repository: — · [BibTeX](assets/reference.bib#L4046)
-- [OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles](https://doi.org/10.1109/lra.2025.3605091) · `2025` · *IEEE Robot. Autom. Lett.* · Repository: — · [BibTeX](assets/reference.bib#L3519)
-- [Online discovery of AUV control policies to overcome thruster failures](https://eprints.whiterose.ac.uk/id/eprint/101402/) · `2014` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L3865)
-- [Autonomous four-dimensional mapping and tracking of a coastal upwelling front by an autonomous underwater vehicle](https://doi.org/10.1002/rob.21617) · `2016` · *J. Field Robot.* · Repository: — · [BibTeX](assets/reference.bib#L2471)
-- [Teleoperation and robotics under ice: Implications for planetary exploration](https://doi.org/10.1109/aero.2018.8396587) · `2018` · *AeroConf* · Repository: — · [BibTeX](assets/reference.bib#L847)
-- [Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing](https://doi.org/10.1126/scirobotics.abf6354) · `2021` · *Sci. Robot.* · Repository: — · [BibTeX](assets/reference.bib#L1500)
-- [Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles](https://arxiv.org/abs/2006.16235) · `2020` · *arXiv preprint arXiv:2006.16235* · Repository: — · [BibTeX](assets/reference.bib#L3195)
-- [Deep reinforcement learning controller for 3D path following and collision avoidance by autonomous underwater vehicles](https://doi.org/10.3389/frobt.2020.566037) · `2021` · *Front. Robot. AI* · Repository: — · [BibTeX](assets/reference.bib#L3299)
-- [Uivnav: Underwater information-driven vision-based navigation via imitation learning](https://doi.org/10.1109/icra57147.2024.10611203) · `2024` · *ICRA* · Repository: — · [BibTeX](assets/reference.bib#L3186)
-- [Oceanplan: Hierarchical planning and replanning for natural language auv piloting in large-scale unexplored ocean environments](https://doi.org/10.1145/3699432.3699496) · `2024` · *WUWNet* · Repository: — · [BibTeX](assets/reference.bib#L3350)
-- [The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation](https://doi.org/10.1038/s41598-026-63051-8) · `2026` · *Sci. Rep.* · Repository: — · [BibTeX](assets/reference.bib#L3148)
-- [NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864) · `2026` · *arXiv preprint arXiv:2611.24864* · Repository: — · [BibTeX](assets/reference.bib#L3141)
-- [World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms](https://arxiv.org/abs/2608.19661) · `2026` · *arXiv preprint arXiv:2608.19661* · Repository: — · [BibTeX](assets/reference.bib#L3358)
-- [UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control](https://arxiv.org/abs/2612.23990) · `2026` · *arXiv preprint arXiv:2612.23990* · Repository: — · [BibTeX](assets/reference.bib#L3858)
-- [Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning](https://doi.org/10.1016/j.robot.2018.05.016) · `2018` · *Robot. Auton. Syst.* · Repository: — · [BibTeX](assets/reference.bib#L3156)
-- [Lifelong language-conditioned robotic manipulation learning](https://doi.org/10.1609/aaai.v40i22.38930) · `2026` · *AAAI* · Repository: — · [BibTeX](assets/reference.bib#L2672)
-- [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) · `2026` · *—* · Repository: — · [BibTeX](assets/reference.bib#L3874)
+### References
 
-## Citation
+* Experiments in the coordinated control of an underwater arm/vehicle system [[Paper]](https://doi.org/10.1007/BF00141156)<span style="color:#b39ddb"> · 1996</span>
+* Toward persistent autonomous intervention in a subsea panel [[Paper]](https://doi.org/10.1007/s10514-015-9511-7)<span style="color:#b39ddb"> · 2016</span>
+* I-AUV docking and panel intervention at sea [[Paper]](https://pmc.ncbi.nlm.nih.gov/articles/PMC5087461/)<span style="color:#b39ddb"> · 2016</span>
+* Ocean one: A robotic avatar for oceanic discovery [[Paper]](https://doi.org/10.1109/mra.2016.2613281)<span style="color:#b39ddb"> · 2016</span>
+* MR-UBi: Mixed Reality-Based Underwater Robot Arm Teleoperation System with Reaction Torque Indicator via Bilateral Control [[Paper]](https://arxiv.org/abs/2510.20407)<span style="color:#b39ddb"> · 2026</span>
+* Underwater intervention with remote supervision via satellite communication: Developed control architecture and experimental results within the dexrov project [[Paper]](https://doi.org/10.1109/tcst.2020.2971440)<span style="color:#b39ddb"> · 2020</span>
+* A shared autonomy system for precise and efficient remote underwater manipulation [[Paper]](https://doi.org/10.1109/tro.2024.3431830)<span style="color:#b39ddb"> · 2024</span>
+* Towards automated sample collection and return in extreme underwater environments [[Paper]](https://doi.org/10.55417/fr.2022045)<span style="color:#b39ddb"> · 2022</span>
+* Peripheral control enabled by distributed sensing in an octopus-inspired soft robotic arm for autonomous underwater grasping [[Paper]](https://doi.org/10.1038/s42256-026-01230-y)<span style="color:#b39ddb"> · 2026</span>
+* Floating underwater manipulation: Developed control methodology and experimental validation within the trident project [[Paper]](https://doi.org/10.1002/rob.21497)<span style="color:#b39ddb"> · 2014</span>
+* Twinbot: Autonomous underwater cooperative transportation [[Paper]](https://doi.org/10.1109/access.2021.3063669)<span style="color:#b39ddb"> · 2021</span>
+* Multirepresentation, multiheuristic A* search-based motion planning for a free-floating underwater vehicle-manipulator system in unknown environment [[Paper]](https://doi.org/10.1002/rob.21923)<span style="color:#b39ddb"> · 2020</span>
+* Dynamic end effector trajectory tracking for small-scale underwater vehicle-manipulator systems (uvms): Modeling, control, and experimental validation [[Paper]](https://doi.org/10.1109/ICRA55743.2025.11128667)<span style="color:#b39ddb"> · 2025</span>
+* Adaptive admittance control in task-priority framework for contact force control in autonomous underwater floating manipulation [[Paper]](https://doi.org/10.1109/IROS.2018.8593542)<span style="color:#b39ddb"> · 2018</span>
+* Differentiable Hydrodynamics for Whole-Body MPC of Underwater Robots [[Paper]](https://arxiv.org/abs/2611.25373)<span style="color:#b39ddb"> · 2026</span>
+* Learning multiple strategies to perform a valve turning with underwater currents using an I-AUV [[Paper]](https://doi.org/10.1109/oceans-genova.2015.7271609)<span style="color:#b39ddb"> · 2015</span>
+* Learning from demonstration for semi-autonomous teleoperation [[Paper]](https://doi.org/10.1007/s10514-018-9745-2)<span style="color:#b39ddb"> · 2019</span>
+* A synchronous multi-agent reinforcement learning framework for UVMS grasping [[Paper]](https://doi.org/10.1016/j.oceaneng.2024.118155)<span style="color:#b39ddb"> · 2024</span>
+* Planning and motion control for underwater bimanual soft manipulator in underwater grasping task [[Paper]](https://doi.org/10.1109/TMECH.2023.3333317)<span style="color:#b39ddb"> · 2023</span>
+* Learning-based underwater autonomous grasping via 3D point cloud [[Paper]](https://doi.org/10.23919/oceans44145.2021.9706035)<span style="color:#b39ddb"> · 2021</span>
+* Pugs: Perceptual uncertainty for grasp selection in underwater environments [[Paper]](https://doi.org/10.1109/icra55743.2025.11128019)<span style="color:#b39ddb"> · 2025</span>
+* An improved SAC-based deep reinforcement learning framework for collaborative pushing and grasping in underwater environments [[Paper]](https://doi.org/10.1109/tim.2024.3379048)<span style="color:#b39ddb"> · 2024</span>
+* Underwater perception and autonomous operation for underwater vehicle-manipulator systems: Methodology and experiment [[Paper]](https://doi.org/10.1109/TMECH.2025.3563632)<span style="color:#b39ddb"> · 2025</span>
+* An Adaptive Visual--Tactile Fusion Reinforcement Learning Method for Underwater Manipulator Grasping [[Paper]](https://doi.org/10.3390/jmse14111027)<span style="color:#b39ddb"> · 2026</span>
+* Force-aware imitation learning for subsea robotic jumper pipe installation [[Paper]](https://doi.org/10.1016/j.autcon.2026.107027)<span style="color:#b39ddb"> · 2026</span>
+* Bi-aqua: Bilateral control-based imitation learning for underwater robot arms via lighting-aware action chunking with transformers [[Paper]](https://doi.org/10.1109/iros61738.2026.11776730)<span style="color:#b39ddb"> · 2026</span>
+* Self-improving autonomous underwater manipulation [[Paper]](https://doi.org/10.1109/icra55743.2025.11128759)<span style="color:#b39ddb"> · 2025</span>
+* UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation [[Paper]](https://arxiv.org/abs/2603.27012)<span style="color:#b39ddb"> · 2026</span>
+* Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller [[Paper]](https://arxiv.org/abs/2612.09232)<span style="color:#b39ddb"> · 2026</span>
+* ULOHA: An Underwater Bimanual Robot System for Robot Learning [[Paper]](https://arxiv.org/abs/2609.19200)<span style="color:#b39ddb"> · 2026</span>
+* WasserMan: Benchmark for Underwater Manipulation Policy Learning [[Paper]](https://arxiv.org/abs/2610.04536)<span style="color:#b39ddb"> · 2026</span>
+* Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation [[Paper]](https://arxiv.org/abs/2610.38199)<span style="color:#b39ddb"> · 2026</span>
+* USIM and U0: A vision-language-action dataset and model for general underwater robots [[Paper]](https://arxiv.org/abs/2510.07869)<span style="color:#b39ddb"> · 2025</span>
+* AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents [[Paper]](https://arxiv.org/abs/2609.33299)<span style="color:#b39ddb"> · 2026</span>
+* Towards Autonomous Underwater Intervention through LLM-Generated Behavior Trees for Adaptive Task-Priority Control [[Paper]](https://doi.org/10.1109/MetroSea71084.2026.11802437)<span style="color:#b39ddb"> · 2026</span>
+* AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy [[Paper]](https://arxiv.org/abs/2609.23133)<span style="color:#b39ddb"> · 2026</span>
+* BeamsNet: A data-driven approach enhancing Doppler velocity log measurements for autonomous underwater vehicle navigation [[Paper]](https://doi.org/10.1016/j.engappai.2022.105216)<span style="color:#b39ddb"> · 2022</span>
+* OA-Stereo: Self-Supervised Opti-Acoustic Stereo for Robust 3D Perception of Underwater Vehicles [[Paper]](https://doi.org/10.1109/lra.2025.3605091)<span style="color:#b39ddb"> · 2025</span>
+* Online discovery of AUV control policies to overcome thruster failures [[Paper]](https://eprints.whiterose.ac.uk/id/eprint/101402/)<span style="color:#b39ddb"> · 2014</span>
+* Autonomous four-dimensional mapping and tracking of a coastal upwelling front by an autonomous underwater vehicle [[Paper]](https://doi.org/10.1002/rob.21617)<span style="color:#b39ddb"> · 2016</span>
+* Teleoperation and robotics under ice: Implications for planetary exploration [[Paper]](https://doi.org/10.1109/aero.2018.8396587)<span style="color:#b39ddb"> · 2018</span>
+* Emergence of robust self-organized undulatory swimming based on local hydrodynamic force sensing [[Paper]](https://doi.org/10.1126/scirobotics.abf6354)<span style="color:#b39ddb"> · 2021</span>
+* Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles [[Paper]](https://arxiv.org/abs/2006.16235)<span style="color:#b39ddb"> · 2020</span>
+* Deep reinforcement learning controller for 3D path following and collision avoidance by autonomous underwater vehicles [[Paper]](https://doi.org/10.3389/frobt.2020.566037)<span style="color:#b39ddb"> · 2021</span>
+* Uivnav: Underwater information-driven vision-based navigation via imitation learning [[Paper]](https://doi.org/10.1109/icra57147.2024.10611203)<span style="color:#b39ddb"> · 2024</span>
+* Oceanplan: Hierarchical planning and replanning for natural language auv piloting in large-scale unexplored ocean environments [[Paper]](https://doi.org/10.1145/3699432.3699496)<span style="color:#b39ddb"> · 2024</span>
+* The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation [[Paper]](https://doi.org/10.1038/s41598-026-63051-8)<span style="color:#b39ddb"> · 2026</span>
+* NereidVLA: Learning to Understand and Navigate the Underwater World [[Paper]](https://arxiv.org/abs/2611.24864)<span style="color:#b39ddb"> · 2026</span>
+* World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms [[Paper]](https://arxiv.org/abs/2608.19661)<span style="color:#b39ddb"> · 2026</span>
+* UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control [[Paper]](https://arxiv.org/abs/2612.23990)<span style="color:#b39ddb"> · 2026</span>
+* Adaptive low-level control of autonomous underwater vehicles using deep reinforcement learning [[Paper]](https://doi.org/10.1016/j.robot.2018.05.016)<span style="color:#b39ddb"> · 2018</span>
+* Lifelong language-conditioned robotic manipulation learning [[Paper]](https://doi.org/10.1609/aaai.v40i22.38930)<span style="color:#b39ddb"> · 2026</span>
+* RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution [[Paper]](https://arxiv.org/abs/2611.34675)<span style="color:#b39ddb"> · 2026</span>
 
-The complete bibliography is maintained in [`assets/reference.bib`](assets/reference.bib).
+## *Why Embodied Intelligence Now?*
+
+### References
+
+* Autonomous four-dimensional mapping and tracking of a coastal upwelling front by an autonomous underwater vehicle [[Paper]](https://doi.org/10.1002/rob.21617)<span style="color:#b39ddb"> · 2016</span>
+* All-day multi-scenes lifelong vision-and-language navigation with tucker adaptation [[Paper]](https://arxiv.org/abs/2603.14276)<span style="color:#b39ddb"> · 2026</span>
+* Lifelong Learning-Based MPC for Uncertain Multi-Task Manipulation [[Paper]](https://doi.org/10.1109/LRA.2026.3668586)<span style="color:#b39ddb"> · 2026</span>
+* Lifelong embodied navigation learning [[Paper]](https://arxiv.org/abs/2603.06073)<span style="color:#b39ddb"> · 2026</span>
+* Lifelong language-conditioned robotic manipulation learning [[Paper]](https://doi.org/10.1609/aaai.v40i22.38930)<span style="color:#b39ddb"> · 2026</span>
+* The Trans-Atlantic Slocum glider expeditions: A catalyst for undergraduate participation in ocean science and technology [[Paper]](https://doi.org/10.4031/MTSJ.45.1.12)<span style="color:#b39ddb"> · 2011</span>
+* Tethys-class long range AUVs-extending the endurance of propeller-driven cruising AUVs from days to weeks [[Paper]](https://doi.org/10.1109/AUV.2012.6380735)<span style="color:#b39ddb"> · 2012</span>
+* Distributed flow estimation and closed-loop control of an underwater vehicle with a multi-modal artificial lateral line [[Paper]](https://doi.org/10.1088/1748-3190/10/2/025002)<span style="color:#b39ddb"> · 2015</span>
+* Compliant underwater manipulator with integrated tactile sensor for nonlinear force feedback control of an SMA actuation system [[Paper]](https://doi.org/10.1016/j.sna.2020.112221)<span style="color:#b39ddb"> · 2020</span>
+* A bioinspired deep-sea iontronic skin for underwater robotic tactile sensing [[Paper]](https://doi.org/10.1038/s41528-025-00508-2)<span style="color:#b39ddb"> · 2025</span>
+* Vision-based goal-conditioned policies for underwater navigation in the presence of obstacles [[Paper]](https://arxiv.org/abs/2006.16235)<span style="color:#b39ddb"> · 2020</span>
+* Uivnav: Underwater information-driven vision-based navigation via imitation learning [[Paper]](https://doi.org/10.1109/icra57147.2024.10611203)<span style="color:#b39ddb"> · 2024</span>
+* The UnderwaterVLA dual-brain vision-language-action architecture enables robust autonomous underwater navigation [[Paper]](https://doi.org/10.1038/s41598-026-63051-8)<span style="color:#b39ddb"> · 2026</span>
+* Open X-Embodiment: Robotic learning datasets and RT-X models [[Paper]](https://arxiv.org/abs/2310.08864)<span style="color:#b39ddb"> · 2023</span>
+* Rt-2: Vision-language-action models transfer web knowledge to robotic control [[Paper]](https://arxiv.org/abs/2307.15818)<span style="color:#b39ddb"> · 2023</span>
+
+## *Towards New Underwater Embodied AI*
+
+### References
+
+* Self-improving autonomous underwater manipulation [[Paper]](https://doi.org/10.1109/icra55743.2025.11128759)<span style="color:#b39ddb"> · 2025</span>
+* UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation [[Paper]](https://arxiv.org/abs/2603.27012)<span style="color:#b39ddb"> · 2026</span>
+* UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control [[Paper]](https://arxiv.org/abs/2612.23990)<span style="color:#b39ddb"> · 2026</span>
+* Online discovery of AUV control policies to overcome thruster failures [[Paper]](https://eprints.whiterose.ac.uk/id/eprint/101402/)<span style="color:#b39ddb"> · 2014</span>
+
+<!-- ## Citation
+
+The complete bibliography is maintained in [`assets/reference.bib`](assets/reference.bib). -->
