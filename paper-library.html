@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <meta name="description" content="A searchable paper library for underwater embodied intelligence and underwater robotics." />
+  <title>Paper Library — Underwater Embodied AI</title>
+  <link rel="stylesheet" href="paper-library.css" />
+</head>
+<body>
+  <div class="library-shell">
+    <header class="library-header">
+      <a class="library-brand" href="index.html" aria-label="Back to survey homepage">
+        <span class="brand-mark">UEAI</span>
+        <span>UNDERWATER EMBODIED AI</span>
+      </a>
+      <nav class="library-nav" aria-label="Library navigation">
+        <a href="index.html">Survey</a>
+        <a class="active" href="paper-library.html" aria-current="page">Paper library</a>
+        <a href="index.html#bibtex">BibTeX</a>
+        <a href="https://github.com/oceanembodiedai/oceanembodiedai.github.io" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="library-hero" aria-labelledby="library-title">
+        <p class="eyebrow">03 / BIBLIOGRAPHY</p>
+        <h1 id="library-title">Paper library</h1>
+        <p class="hero-copy">A searchable collection of papers, preprints, datasets, simulators, and supporting methods for underwater embodied intelligence. Browse by research track, publication year, or available resource links.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="index.html">Back to survey</a>
+          <a class="button button-light" href="index.html#bibtex">Open BibTeX</a>
+        </div>
+      </section>
+
+      <section class="library-stats" aria-label="Library statistics">
+        <article class="stat-card"><span class="stat-label">Library entries</span><strong id="statEntries">—</strong><span class="stat-note">unique references</span></article>
+        <article class="stat-card"><span class="stat-label">Research tracks</span><strong id="statTracks">—</strong><span class="stat-note">survey sections</span></article>
+        <article class="stat-card"><span class="stat-label">With code links</span><strong id="statCode">—</strong><span class="stat-note">repositories available</span></article>
+        <article class="stat-card"><span class="stat-label">Latest additions</span><strong id="statLatest">—</strong><span class="stat-note">newest publication year</span></article>
+      </section>
+
+      <section class="library-panel" aria-labelledby="browse-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">RESEARCH TRACKS</p>
+            <h2 id="browse-title">Browse the collection</h2>
+          </div>
+          <p class="panel-description">Select a track to focus on embodiment, perception, navigation, manipulation, or the survey roadmap.</p>
+        </div>
+        <div class="track-chips" id="trackChips" aria-label="Research track filters"></div>
+      </section>
+
+      <section class="library-panel" aria-labelledby="entries-title">
+        <div class="library-tabs" role="tablist" aria-label="Library views">
+          <button class="tab-button active" type="button" role="tab" aria-selected="true" data-view="all">All <span id="allCount">0</span></button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-view="new">New <span id="newCount">0</span></button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-view="reading">Reading list <span id="readingCount">0</span></button>
+        </div>
+
+        <div class="filter-grid">
+          <label class="search-field">
+            <span class="sr-only">Search papers, topics, or venues</span>
+            <input id="searchInput" type="search" placeholder="Search papers, topics, or venues…" autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <label>
+            <span class="sr-only">Publication year</span>
+            <select id="yearFilter"><option value="all">Publication year</option></select>
+          </label>
+          <label>
+            <span class="sr-only">Resource links</span>
+            <select id="resourceFilter">
+              <option value="all">Resource links</option>
+              <option value="code">With code</option>
+              <option value="paper">With paper link</option>
+              <option value="bib">With BibTeX</option>
+            </select>
+          </label>
+          <label>
+            <span class="sr-only">Research track</span>
+            <select id="trackFilter"><option value="all">Research track</option></select>
+          </label>
+          <label>
+            <span class="sr-only">Sort papers</span>
+            <select id="sortFilter">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+          <button class="button button-reset" id="resetButton" type="button">Reset filters</button>
+          <button class="button button-export" id="exportButton" type="button">Export list</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite"></p>
+        <div class="paper-list" id="paperList" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matches yet.</h3>
+          <p>Try a broader search or adjust the filters.</p>
+          <button class="button button-reset" id="clearButton" type="button">Clear filters</button>
+        </div>
+        <button class="show-more" id="showMoreButton" type="button">Show more papers</button>
+      </section>
+    </main>
+
+    <footer class="library-footer">
+      <div><strong>Underwater Embodied AI</strong><span>An open reading map for underwater robotics.</span></div>
+      <div><a href="index.html">Survey homepage</a><a href="https://github.com/oceanembodiedai/oceanembodiedai.github.io" target="_blank" rel="noreferrer">Source repository</a></div>
+    </footer>
+  </div>
+  <script src="assets/reference-data.js"></script>
+  <script src="assets/paper-library-data.js"></script>
+  <script src="paper-library.js"></script>
+</body>
+</html>

@@ -4,6 +4,8 @@
 
 Underwater robots have progressed from tethered observation to autonomous mapping, adaptive exploration, multimodal perception, and physical manipulation. This survey traces that evolution toward underwater embodied intelligence, where robots use sensing, movement, and physical interaction to acquire and refine capabilities in unknown marine environments. It also outlines the role of real-to-sim-to-real learning, lifelong self-evolution, and resilient policy learning in future underwater systems.
 
+> Browse the searchable [Paper library](paper-library.html) to filter the survey bibliography by research track, publication year, resource links, or reading-list status.
+
 <picture>
   <source srcset="assets/abstract.png" type="image/png">
   <img src="assets/abstract.png" alt="Survey overview of underwater embodied intelligence" width="100%">
