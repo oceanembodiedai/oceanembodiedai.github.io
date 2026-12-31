@@ -10,7 +10,8 @@
   const newestYear = years[0] || new Date().getFullYear();
   let activeView = 'all';
   let activeTrackChip = 'all';
-  let visibleCount = 30;
+  const pageSize = 7;
+  let visibleCount = pageSize;
   let reading = new Set(JSON.parse(localStorage.getItem('underwater-library-reading') || '[]'));
 
   const esc = value => String(value ?? '').replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[char]));
@@ -47,12 +48,12 @@
   const makeTrackControls = () => {
     const all = document.createElement('button'); all.className = 'track-chip active'; all.type = 'button'; all.dataset.track = 'all'; all.textContent = 'All tracks'; els.trackChips.append(all);
     tracks.forEach(track => { const button = document.createElement('button'); button.className = 'track-chip'; button.type = 'button'; button.dataset.track = track; button.textContent = track; els.trackChips.append(button); });
-    els.track.innerHTML = '<option value="all">Research track</option>' + tracks.map(track => `<option value="${esc(track)}">${esc(track)}</option>`).join('');
-    els.trackChips.addEventListener('click', event => { const button = event.target.closest('[data-track]'); if (!button) return; activeTrackChip = button.dataset.track; els.track.value = activeTrackChip; els.trackChips.querySelectorAll('.track-chip').forEach(item => item.classList.toggle('active', item === button)); render(); });
+    if (els.track) els.track.innerHTML = '<option value="all">Research track</option>' + tracks.map(track => `<option value="${esc(track)}">${esc(track)}</option>`).join('');
+    els.trackChips.addEventListener('click', event => { const button = event.target.closest('[data-track]'); if (!button) return; activeTrackChip = button.dataset.track; if (els.track) els.track.value = activeTrackChip; els.trackChips.querySelectorAll('.track-chip').forEach(item => item.classList.toggle('active', item === button)); render(); });
   };
   const makeYears = () => { els.year.innerHTML = '<option value="all">Publication year</option>' + years.map(year => `<option value="${year}">${year}</option>`).join(''); };
   const filtered = () => {
-    const query = els.search.value.trim().toLowerCase(), year = els.year.value, resource = els.resource.value, track = els.track.value;
+    const query = els.search.value.trim().toLowerCase(), year = els.year.value, resource = els.resource.value, track = els.track?.value || activeTrackChip;
     let result = records.filter(record => {
       if (activeView === 'new' && record.year !== newestYear) return false;
       if (activeView === 'reading' && !reading.has(record.key)) return false;
@@ -64,8 +65,8 @@
       if (query && ![record.title, record.venue, ...(record.tracks || [])].join(' ').toLowerCase().includes(query)) return false;
       return true;
     });
-    if (els.sort.value === 'oldest') result.sort((a, b) => (a.year || 0) - (b.year || 0) || a.title.localeCompare(b.title));
-    else if (els.sort.value === 'title') result.sort((a, b) => a.title.localeCompare(b.title));
+    if (els.sort?.value === 'oldest') result.sort((a, b) => (a.year || 0) - (b.year || 0) || a.title.localeCompare(b.title));
+    else if (els.sort?.value === 'title') result.sort((a, b) => a.title.localeCompare(b.title));
     else result.sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
     return result;
   };
@@ -86,10 +87,10 @@
     els.list.querySelectorAll('[data-reading]').forEach(button => button.addEventListener('click', () => { const key = button.dataset.reading; if (reading.has(key)) reading.delete(key); else reading.add(key); saveReading(); updateCounts(); render(); }));
     els.list.querySelectorAll('[data-bib]').forEach(button => button.addEventListener('click', () => copyText(button, parseBib(button.dataset.bib))));
   };
-  const reset = () => { els.search.value = ''; els.year.value = 'all'; els.resource.value = 'all'; els.track.value = 'all'; els.sort.value = 'newest'; activeView = 'all'; activeTrackChip = 'all'; visibleCount = 30; document.querySelectorAll('.tab-button').forEach(button => { const active = button.dataset.view === 'all'; button.classList.toggle('active', active); button.setAttribute('aria-selected', String(active)); }); els.trackChips.querySelectorAll('.track-chip').forEach(button => button.classList.toggle('active', button.dataset.track === 'all')); render(); };
-  [els.search, els.year, els.resource, els.track, els.sort].forEach(control => control.addEventListener(control === els.search ? 'input' : 'change', () => { visibleCount = 30; if (control === els.track) { activeTrackChip = control.value; els.trackChips.querySelectorAll('.track-chip').forEach(button => button.classList.toggle('active', button.dataset.track === activeTrackChip)); } render(); }));
-  document.querySelectorAll('.tab-button').forEach(button => button.addEventListener('click', () => { activeView = button.dataset.view; visibleCount = 30; document.querySelectorAll('.tab-button').forEach(item => { const active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-selected', String(active)); }); render(); }));
-  els.more.addEventListener('click', () => { visibleCount += 30; render(); }); els.reset.addEventListener('click', reset); els.clear.addEventListener('click', reset);
+  const reset = () => { els.search.value = ''; els.year.value = 'all'; els.resource.value = 'all'; if (els.track) els.track.value = 'all'; if (els.sort) els.sort.value = 'newest'; activeView = 'all'; activeTrackChip = 'all'; visibleCount = pageSize; document.querySelectorAll('.tab-button').forEach(button => { const active = button.dataset.view === 'all'; button.classList.toggle('active', active); button.setAttribute('aria-selected', String(active)); }); els.trackChips.querySelectorAll('.track-chip').forEach(button => button.classList.toggle('active', button.dataset.track === 'all')); render(); };
+  [els.search, els.year, els.resource, els.track, els.sort].filter(Boolean).forEach(control => control.addEventListener(control === els.search ? 'input' : 'change', () => { visibleCount = pageSize; if (control === els.track) { activeTrackChip = control.value; els.trackChips.querySelectorAll('.track-chip').forEach(button => button.classList.toggle('active', button.dataset.track === activeTrackChip)); } render(); }));
+  document.querySelectorAll('.tab-button').forEach(button => button.addEventListener('click', () => { activeView = button.dataset.view; visibleCount = pageSize; document.querySelectorAll('.tab-button').forEach(item => { const active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-selected', String(active)); }); render(); }));
+  els.more.addEventListener('click', () => { visibleCount += pageSize; render(); }); els.reset.addEventListener('click', reset); els.clear.addEventListener('click', reset);
   els.export.addEventListener('click', () => { const result = filtered(); const markdown = result.map(record => `- ${record.title} (${record.year || 'n.d.'})${record.venue ? ` — ${record.venue}` : ''}${record.paper_url ? ` [Paper](${record.paper_url})` : ''}${record.code_url ? ` [Code](${record.code_url})` : ''}`).join('\n'); const blob = new Blob([markdown + '\n'], { type: 'text/markdown' }); const url = URL.createObjectURL(blob); const link = document.createElement('a'); link.href = url; link.download = 'underwater-embodied-ai-reading-list.md'; link.click(); URL.revokeObjectURL(url); });
   document.addEventListener('keydown', event => { if (event.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'SELECT') { event.preventDefault(); els.search.focus(); } });
   els.entries.textContent = records.length; els.tracks.textContent = tracks.length; if (els.tracksSidebar) els.tracksSidebar.textContent = tracks.length; els.code.textContent = records.filter(record => record.code_url).length; els.latest.textContent = newestYear; updateCounts(); makeTrackControls(); makeYears(); render();

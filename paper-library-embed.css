@@ -7,6 +7,8 @@
   --library-coral: #d97d55;
   margin-top: 28px;
   color: var(--library-ink);
+  min-width: 0;
+  overflow: hidden;
 }
 .paper-library-embed .library-embed-hero {
   display: grid;
@@ -69,8 +71,12 @@
 .paper-library-embed .tab-button.active { color: var(--library-teal); }
 .paper-library-embed .tab-button.active::after { background: var(--library-teal); }
 .paper-library-embed .tab-button span { display: inline-grid; place-items: center; min-width: 22px; height: 21px; margin-left: 4px; border-radius: 6px; color: var(--library-muted); background: #edf2f8; font-size: 11px; }
-.paper-library-embed .filter-grid { display: grid; grid-template-columns: minmax(190px, 1.6fr) repeat(3, minmax(120px, 1fr)) auto auto; gap: 8px; margin-top: 17px; align-items: center; }
+.paper-library-embed .filter-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 17px; align-items: center; min-width: 0; }
 .paper-library-embed .search-field { position: relative; grid-column: 1 / -1; }
+.paper-library-embed .filter-grid label,
+.paper-library-embed .search-field,
+.paper-library-embed .search-field input,
+.paper-library-embed .filter-grid select { min-width: 0; max-width: 100%; }
 .paper-library-embed .search-field input,
 .paper-library-embed .filter-grid select { width: 100%; height: 42px; border: 1px solid var(--library-line); border-radius: 10px; color: var(--library-ink); background: #fbfcfe; outline: 0; }
 .paper-library-embed .search-field input { padding: 0 38px 0 12px; }
