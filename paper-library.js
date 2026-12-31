@@ -46,8 +46,9 @@
     els.readingCount.textContent = reading.size;
   };
   const makeTrackControls = () => {
-    const all = document.createElement('button'); all.className = 'track-chip active'; all.type = 'button'; all.dataset.track = 'all'; all.textContent = 'All tracks'; els.trackChips.append(all);
-    tracks.forEach(track => { const button = document.createElement('button'); button.className = 'track-chip'; button.type = 'button'; button.dataset.track = track; button.textContent = track; els.trackChips.append(button); });
+    const countForTrack = track => track === 'all' ? records.length : records.filter(record => (record.tracks || []).includes(track)).length;
+    const all = document.createElement('button'); all.className = 'track-chip active'; all.type = 'button'; all.dataset.track = 'all'; all.innerHTML = `<span>All research</span><strong>${countForTrack('all')}</strong>`; els.trackChips.append(all);
+    tracks.forEach(track => { const button = document.createElement('button'); button.className = 'track-chip'; button.type = 'button'; button.dataset.track = track; button.innerHTML = `<span>${esc(track)}</span><strong>${countForTrack(track)}</strong>`; els.trackChips.append(button); });
     if (els.track) els.track.innerHTML = '<option value="all">Research track</option>' + tracks.map(track => `<option value="${esc(track)}">${esc(track)}</option>`).join('');
     els.trackChips.addEventListener('click', event => { const button = event.target.closest('[data-track]'); if (!button) return; activeTrackChip = button.dataset.track; if (els.track) els.track.value = activeTrackChip; els.trackChips.querySelectorAll('.track-chip').forEach(item => item.classList.toggle('active', item === button)); render(); });
   };
