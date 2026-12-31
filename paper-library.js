@@ -2,7 +2,7 @@
   const records = Array.isArray(window.PAPER_LIBRARY_DATA) ? window.PAPER_LIBRARY_DATA : [];
   const bibText = window.__REFERENCE_BIB_TEXT__ || '';
   const els = {
-    entries: document.querySelector('#statEntries'), tracks: document.querySelector('#statTracks'), code: document.querySelector('#statCode'), latest: document.querySelector('#statLatest'),
+    entries: document.querySelector('#statEntries'), tracks: document.querySelector('#statTracks'), tracksSidebar: document.querySelector('#statTracksSidebar'), code: document.querySelector('#statCode'), latest: document.querySelector('#statLatest'),
     trackChips: document.querySelector('#trackChips'), search: document.querySelector('#searchInput'), year: document.querySelector('#yearFilter'), resource: document.querySelector('#resourceFilter'), track: document.querySelector('#trackFilter'), sort: document.querySelector('#sortFilter'), reset: document.querySelector('#resetButton'), clear: document.querySelector('#clearButton'), export: document.querySelector('#exportButton'), list: document.querySelector('#paperList'), empty: document.querySelector('#emptyState'), more: document.querySelector('#showMoreButton'), note: document.querySelector('#filterNote'), allCount: document.querySelector('#allCount'), newCount: document.querySelector('#newCount'), readingCount: document.querySelector('#readingCount'),
   };
   const tracks = [...new Set(records.flatMap(record => record.tracks || []))].sort();
@@ -92,5 +92,5 @@
   els.more.addEventListener('click', () => { visibleCount += 30; render(); }); els.reset.addEventListener('click', reset); els.clear.addEventListener('click', reset);
   els.export.addEventListener('click', () => { const result = filtered(); const markdown = result.map(record => `- ${record.title} (${record.year || 'n.d.'})${record.venue ? ` — ${record.venue}` : ''}${record.paper_url ? ` [Paper](${record.paper_url})` : ''}${record.code_url ? ` [Code](${record.code_url})` : ''}`).join('\n'); const blob = new Blob([markdown + '\n'], { type: 'text/markdown' }); const url = URL.createObjectURL(blob); const link = document.createElement('a'); link.href = url; link.download = 'underwater-embodied-ai-reading-list.md'; link.click(); URL.revokeObjectURL(url); });
   document.addEventListener('keydown', event => { if (event.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'SELECT') { event.preventDefault(); els.search.focus(); } });
-  els.entries.textContent = records.length; els.tracks.textContent = tracks.length; els.code.textContent = records.filter(record => record.code_url).length; els.latest.textContent = newestYear; updateCounts(); makeTrackControls(); makeYears(); render();
+  els.entries.textContent = records.length; els.tracks.textContent = tracks.length; if (els.tracksSidebar) els.tracksSidebar.textContent = tracks.length; els.code.textContent = records.filter(record => record.code_url).length; els.latest.textContent = newestYear; updateCounts(); makeTrackControls(); makeYears(); render();
 })();

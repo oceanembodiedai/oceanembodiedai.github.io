@@ -7,6 +7,7 @@
   <meta name="description" content="From Autonomy to Embodied Intelligence: A Survey for the New Era of Underwater Robots." />
   <title>From Autonomy to Embodied Intelligence — Underwater Robots Survey</title>
   <link rel="stylesheet" href="styles.css?v=20261228-6" />
+  <link rel="stylesheet" href="paper-library-embed.css" />
 </head>
 <body>
   <div class="page" id="top">
@@ -24,13 +25,13 @@
       <div class="links" aria-label="Survey links">
         <a class="button primary" href="#abstract">Read the overview <span>↓</span></a>
         <a class="button" href="https://github.com/oceanembodiedai/oceanembodiedai.github.io" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <a class="button" href="paper-library.html">Paper library</a>
+        <a class="button" href="#paper-library">Paper library</a>
         <a class="button" href="#bibtex">BibTeX</a>
       </div>
     </header>
 
     <nav class="section-nav" aria-label="Survey sections">
-      <a href="#abstract">Abstract</a><a href="#timeline">Timeline</a><a href="#embodiment">Embodiment</a><a href="#perception">Perception</a><a href="#navigation">Navigation</a><a href="#manipulation">Manipulation</a><a href="#why-now">Why now?</a><a href="#outlook">Outlook</a><a href="paper-library.html">Paper library</a><a href="#bibtex">BibTeX</a>
+      <a href="#abstract">Abstract</a><a href="#timeline">Timeline</a><a href="#embodiment">Embodiment</a><a href="#perception">Perception</a><a href="#navigation">Navigation</a><a href="#manipulation">Manipulation</a><a href="#why-now">Why now?</a><a href="#outlook">Outlook</a><a href="#paper-library">Paper library</a><a href="#bibtex">BibTeX</a>
     </nav>
 
     <main>
@@ -2706,6 +2707,53 @@
       </section>
 
 
+      <section class="paper-library-embed" id="paper-library" aria-labelledby="embedded-library-title">
+        <div class="library-embed-hero">
+          <p class="kicker">03 / BIBLIOGRAPHY</p>
+          <h2 id="embedded-library-title">Paper library</h2>
+          <p>The collection includes papers, preprints, datasets, simulators, and supporting methods. Search the survey bibliography by research track, publication year, resource links, or reading-list status.</p>
+        </div>
+        <div class="library-stats" aria-label="Paper library statistics">
+          <article class="stat-card"><span class="stat-label">Library entries</span><strong id="statEntries">—</strong><span class="stat-note">unique references</span></article>
+          <article class="stat-card"><span class="stat-label">Research tracks</span><strong id="statTracks">—</strong><span class="stat-note">survey sections</span></article>
+          <article class="stat-card"><span class="stat-label">With code links</span><strong id="statCode">—</strong><span class="stat-note">repositories available</span></article>
+          <article class="stat-card"><span class="stat-label">Latest additions</span><strong id="statLatest">—</strong><span class="stat-note">newest publication year</span></article>
+        </div>
+        <div class="library-panel" aria-labelledby="embedded-browse-title">
+          <div class="panel-heading">
+            <div><p class="kicker">RESEARCH TRACKS</p><h3 id="embedded-browse-title">Browse the collection</h3></div>
+            <p class="panel-description">Filter the papers by embodiment, perception, navigation, manipulation, or the survey roadmap.</p>
+          </div>
+          <div class="library-workspace">
+            <aside class="track-sidebar" aria-label="Research tracks">
+              <p class="track-sidebar-label">RESEARCH TRACKS <span id="statTracksSidebar">—</span></p>
+              <div class="track-chips" id="trackChips" aria-label="Research track filters"></div>
+              <div class="track-callout"><strong>New to the field?</strong><span>Start with the survey overview and follow the papers by track.</span><a href="#abstract">Start with the overview →</a></div>
+            </aside>
+            <div class="library-results">
+              <div class="library-tabs" role="tablist" aria-label="Library views">
+                <button class="tab-button active" type="button" role="tab" aria-selected="true" data-view="all">All <span id="allCount">0</span></button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-view="new">New <span id="newCount">0</span></button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-view="reading">Reading list <span id="readingCount">0</span></button>
+              </div>
+              <div class="filter-grid">
+                <label class="search-field"><span class="sr-only">Search papers, topics, or venues</span><input id="searchInput" type="search" placeholder="Search papers, topics, or venues…" autocomplete="off" /><kbd>/</kbd></label>
+                <label><span class="sr-only">Publication year</span><select id="yearFilter"><option value="all">Publication year</option></select></label>
+                <label><span class="sr-only">Resource links</span><select id="resourceFilter"><option value="all">Resource links</option><option value="code">With code</option><option value="paper">With paper link</option><option value="bib">With BibTeX</option></select></label>
+                <label><span class="sr-only">Research track</span><select id="trackFilter"><option value="all">Research track</option></select></label>
+                <label><span class="sr-only">Sort papers</span><select id="sortFilter"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+                <button class="button button-reset" id="resetButton" type="button">Reset filters</button>
+                <button class="button button-export" id="exportButton" type="button">Export list</button>
+              </div>
+              <p class="filter-note" id="filterNote" aria-live="polite"></p>
+              <div class="paper-list" id="paperList" aria-live="polite"></div>
+              <div class="empty-state" id="emptyState" hidden><h3>No matches yet.</h3><p>Try a broader search or adjust the filters.</p><button class="button button-reset" id="clearButton" type="button">Clear filters</button></div>
+              <button class="show-more" id="showMoreButton" type="button">Show more papers</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="card" id="bibtex">
         <div class="section-title">
           <div><p class="kicker">Citation</p><h2>BibTeX</h2></div>
@@ -2717,6 +2765,8 @@
 
   </div>
   <script src="assets/reference-data.js"></script>
+  <script src="assets/paper-library-data.js"></script>
+  <script src="paper-library.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
